@@ -1,0 +1,1196 @@
+{
+  "meta": {
+    "synthetic": true,
+    "disclaimer": "ALL DATA IN THIS FILE IS SYNTHETIC. Rahul is a fictional person. Marks, scores, dates, journal text, organisations and conversations are invented for testing ACIS. Real exams, boards, institutions and dataset slugs are used only as reference points and imply nothing about real admissions, cut-offs or employment outcomes.",
+    "schema_note": "Structure intentionally follows riya.json for consistency across synthetic student demonstrations. Keys are grouped like ACIS table groups. Backend code was not available when written, so column names may need mapping before import. Dataset references use slugs or titles from the enhanced datasets where applicable.",
+    "profile_id": "synthetic-rahul-0001",
+    "generated_on": "2026-12-01",
+    "data_as_of": "2026-12-01",
+    "acis_timeline": {
+      "joined": "2020-07-15",
+      "joined_at": "Class 10",
+      "current_or_end_date": "2026-12-01",
+      "current_stage_at_end": "grow",
+      "end_status": "Graduated from B.Com in 2025/2026 timeline and currently working as a junior finance analyst while continuing professional upskilling through ACIS.",
+      "years_on_acis": 6.4
+    }
+  },
+  "user": {
+    "id": "synthetic-user-rahul-0001",
+    "email": "rahul.synthetic@example.com",
+    "role": "student",
+    "created_at": "2020-07-15",
+    "guardian_consent": {
+      "required_at_signup": true,
+      "given_by": "Father (synthetic)",
+      "date": "2020-07-15",
+      "reconfirmed_on_turning_18": "2024-01-09"
+    },
+    "research_export_opt_in": true
+  },
+  "student_profile": {
+    "full_name": "Rahul Mehta",
+    "date_of_birth": "2004-01-09",
+    "gender": "male",
+    "city": "Vadodara",
+    "state": "Gujarat",
+    "home_language": "Gujarati",
+    "languages": [
+      "Gujarati",
+      "Hindi",
+      "English"
+    ],
+    "family_context": "Father runs a small wholesale business and mother manages the accounts at home. Rahul grew up helping organise invoices and comparing prices, but his family encouraged him to choose a career based on his own interests.",
+    "first_generation_graduate": true,
+    "accessibility_needs": null,
+    "current_education": {
+      "degree_slug": "bcom_ca",
+      "institution_slug": "du",
+      "programme": "B.Com completed; currently working as a junior finance analyst and preparing/upskilling in finance, accounting and data analysis",
+      "start_year": 2022,
+      "expected_end_year": 2026,
+      "current_year": null,
+      "current_semester": null,
+      "cgpa_scale_10": 8.1,
+      "cgpa_as_of": "Graduation (June 2026)"
+    },
+    "acis_life_stage_history": [
+      {
+        "stage": "explore",
+        "from": "2020-07-15",
+        "to": "2021-05-31"
+      },
+      {
+        "stage": "decide",
+        "from": "2021-06-01",
+        "to": "2022-06-30"
+      },
+      {
+        "stage": "learn",
+        "from": "2022-07-01",
+        "to": "2024-12-31"
+      },
+      {
+        "stage": "build",
+        "from": "2025-01-01",
+        "to": "2025-08-31"
+      },
+      {
+        "stage": "grow",
+        "from": "2025-09-01",
+        "to": null
+      }
+    ],
+    "current_status": {
+      "as_of": "2026-12-01",
+      "education": "B.Com completed",
+      "employment": "Junior finance analyst at fictional FinBridge Services",
+      "acis_status": "Continues using ACIS for upskilling and career growth",
+      "started_acis_in": "Class 10 (2020)"
+    }
+  },
+  "education_history": {
+    "schools": [
+      {
+        "name": "Shree Narmada Vidyalaya",
+        "fictional": true,
+        "city": "Vadodara",
+        "board": "GSEB",
+        "classes": "Class 1-12",
+        "years": "2010-2022"
+      }
+    ],
+    "board_exams": [
+      {
+        "exam_slug": "state_board",
+        "level": "GSEB Class 10",
+        "year": 2020,
+        "note": "Synthetic score for profile demonstration.",
+        "percentage": 88.6,
+        "subjects": {
+          "Gujarati": 91,
+          "English": 84,
+          "Mathematics": 93,
+          "Science": 86,
+          "Social Science": 89
+        }
+      },
+      {
+        "exam_slug": "state_board",
+        "level": "GSEB Class 12",
+        "year": 2022,
+        "stream": "Commerce with Mathematics",
+        "percentage": 87.2,
+        "subjects": {
+          "English": 86,
+          "Accountancy": 94,
+          "Business Studies": 89,
+          "Economics": 90,
+          "Mathematics": 82
+        },
+        "note": "Accountancy was his strongest subject; mathematics was good but he needed more practice with timed questions."
+      }
+    ],
+    "class_9_10_subjects": [
+      "Gujarati",
+      "English",
+      "Mathematics",
+      "Science",
+      "Social Science"
+    ],
+    "class_11_12_subjects": [
+      "English",
+      "Accountancy",
+      "Business Studies",
+      "Economics",
+      "Mathematics"
+    ],
+    "stream_chosen": {
+      "stream": "Commerce with Mathematics",
+      "decided_on": "2021-06-15",
+      "alternatives_considered": [
+        "Science with Mathematics",
+        "Humanities"
+      ],
+      "school_stream_slug": "commerce"
+    },
+    "degrees": [
+      {
+        "degree_slug": "bcom_ca",
+        "institution_slug": "du",
+        "start": "2022",
+        "expected_end": "2026",
+        "status": "completed",
+        "admission_route": "Synthetic education pathway reference; details are illustrative."
+      }
+    ],
+    "entrance_exams": [
+      {
+        "exam_slug": "ca_foundation",
+        "year": 2022,
+        "outcome": "Passed (synthetic)",
+        "attempt_status": "attempted"
+      },
+      {
+        "exam_slug": "ca_foundation",
+        "year": 2022,
+        "outcome": "Passed; began CA Intermediate preparation",
+        "attempt_status": "completed"
+      }
+    ]
+  },
+  "academic_records": [
+    {
+      "period": "Class 10 (2019-20)",
+      "overall": "88.6%",
+      "strong": [
+        "Mathematics",
+        "Social Science"
+      ],
+      "weak": [
+        "English writing"
+      ]
+    },
+    {
+      "period": "Class 11 (2020-21)",
+      "overall": "School assessment: 86%",
+      "strong": [
+        "Accountancy",
+        "Business Studies"
+      ],
+      "weak": [
+        "Mathematics"
+      ]
+    },
+    {
+      "period": "Class 12 (2021-22)",
+      "overall": "87.2%",
+      "strong": [
+        "Accountancy",
+        "Economics"
+      ],
+      "weak": [
+        "Timed Mathematics"
+      ]
+    },
+    {
+      "period": "B.Com Year 1 (2022-23)",
+      "overall": "8.0/10",
+      "strong": [
+        "Financial accounting",
+        "Business law"
+      ],
+      "weak": [
+        "Statistics"
+      ]
+    },
+    {
+      "period": "B.Com Year 2 (2023-24)",
+      "overall": "8.2/10",
+      "strong": [
+        "Cost accounting",
+        "Tax basics"
+      ],
+      "weak": [
+        "Presentation confidence"
+      ]
+    },
+    {
+      "period": "B.Com Year 3 (2025-26)",
+      "overall": "8.1/10",
+      "strong": [
+        "Auditing basics",
+        "Financial management"
+      ],
+      "weak": [
+        "Advanced Excel automation"
+      ]
+    }
+  ],
+  "interests_timeline": [
+    {
+      "date": "2020-07-20",
+      "stage": "explore",
+      "source": "Class 10 onboarding quiz",
+      "scores": {
+        "technology": 0.25,
+        "engineering": 0.2,
+        "mathematics": 0.65,
+        "science": 0.25,
+        "healthcare": 0.1,
+        "arts_design": 0.2,
+        "business": 0.8,
+        "social_impact": 0.35,
+        "law_governance": 0.45,
+        "writing_media": 0.25
+      }
+    },
+    {
+      "date": "2021-11-18",
+      "stage": "decide",
+      "source": "Commerce subject reflections",
+      "scores": {
+        "technology": 0.3,
+        "engineering": 0.15,
+        "mathematics": 0.7,
+        "science": 0.2,
+        "healthcare": 0.1,
+        "arts_design": 0.2,
+        "business": 0.9,
+        "social_impact": 0.35,
+        "law_governance": 0.55,
+        "writing_media": 0.3
+      }
+    },
+    {
+      "date": "2023-08-22",
+      "stage": "learn",
+      "source": "First-year college feedback",
+      "scores": {
+        "technology": 0.4,
+        "engineering": 0.15,
+        "mathematics": 0.75,
+        "science": 0.2,
+        "healthcare": 0.1,
+        "arts_design": 0.25,
+        "business": 0.95,
+        "social_impact": 0.4,
+        "law_governance": 0.65,
+        "writing_media": 0.35
+      }
+    },
+    {
+      "date": "2025-04-10",
+      "stage": "build",
+      "source": "Internship and CA study review",
+      "scores": {
+        "technology": 0.55,
+        "engineering": 0.15,
+        "mathematics": 0.8,
+        "science": 0.15,
+        "healthcare": 0.1,
+        "arts_design": 0.2,
+        "business": 0.95,
+        "social_impact": 0.45,
+        "law_governance": 0.7,
+        "writing_media": 0.35
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "stage": "grow",
+      "source": "Work reflection and upskilling review",
+      "scores": {
+        "technology": 0.7,
+        "engineering": 0.15,
+        "mathematics": 0.85,
+        "science": 0.15,
+        "healthcare": 0.1,
+        "arts_design": 0.25,
+        "business": 0.95,
+        "social_impact": 0.5,
+        "law_governance": 0.75,
+        "writing_media": 0.4
+      }
+    }
+  ],
+  "interest_overlap_notes": "Business and mathematics were consistently high together. Accountancy assignments and helping with the family business made him interested in finance, audit and tax. Technology rose later after he started using spreadsheets and simple automation at work. Law/governance interest grew from learning about GST and company compliance, making the finance + maths + rules overlap a strong fit for tax/audit and financial analysis.",
+  "aptitude_results": [
+    {
+      "date": "2020-08-03",
+      "stage": "explore",
+      "instrument": "ACIS age-adapted number and logic tasks",
+      "scores": {
+        "logical": 0.68,
+        "verbal": 0.52,
+        "numerical": 0.78,
+        "spatial": 0.4,
+        "creative": 0.48
+      },
+      "note": "Strong numerical reasoning; confidence Emerging."
+    },
+    {
+      "date": "2022-08-12",
+      "stage": "learn",
+      "instrument": "ACIS study and case-based assessment",
+      "scores": {
+        "logical": 0.72,
+        "verbal": 0.6,
+        "numerical": 0.82,
+        "spatial": 0.42,
+        "creative": 0.5
+      },
+      "note": "Numerical accuracy improved with practice; case reading is a developing strength."
+    },
+    {
+      "date": "2025-09-10",
+      "stage": "grow",
+      "instrument": "ACIS work-task reflection",
+      "scores": {
+        "logical": 0.8,
+        "verbal": 0.68,
+        "numerical": 0.86,
+        "spatial": 0.4,
+        "creative": 0.58
+      },
+      "note": "Good at checking patterns and finding discrepancies; needs confidence explaining findings to clients."
+    }
+  ],
+  "personality_results": [
+    {
+      "date": "2020-08-03",
+      "scores": {
+        "openness": 0.58,
+        "conscientiousness": 0.62,
+        "extraversion": 0.4,
+        "agreeableness": 0.68,
+        "emotional_stability": 0.55
+      }
+    },
+    {
+      "date": "2023-09-01",
+      "scores": {
+        "openness": 0.65,
+        "conscientiousness": 0.72,
+        "extraversion": 0.45,
+        "agreeableness": 0.7,
+        "emotional_stability": 0.62
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "scores": {
+        "openness": 0.72,
+        "conscientiousness": 0.82,
+        "extraversion": 0.5,
+        "agreeableness": 0.72,
+        "emotional_stability": 0.68
+      }
+    }
+  ],
+  "personality_summary": "Practical, careful and dependable. Likes clear goals and solving concrete problems, and prefers to prepare before speaking. He can over-check work and hesitate to ask questions when unsure. Work experience has made him more comfortable communicating and taking ownership.",
+  "learning_preferences": [
+    {
+      "date": "2020-07-20",
+      "preferred_formats": [
+        "worked_examples",
+        "short_video",
+        "practice_questions"
+      ],
+      "session_minutes": 30,
+      "theory_tolerance": 0.45,
+      "prefers_projects": true,
+      "notes": "Likes examples with real money or business situations; long theory chapters feel hard to start."
+    },
+    {
+      "date": "2022-08-15",
+      "preferred_formats": [
+        "case_studies",
+        "practice_questions",
+        "spreadsheets"
+      ],
+      "session_minutes": 40,
+      "theory_tolerance": 0.55,
+      "prefers_projects": true,
+      "notes": "Learns accounting best by solving a full transaction set and checking the answer."
+    },
+    {
+      "date": "2026-10-20",
+      "preferred_formats": [
+        "short_video",
+        "interactive",
+        "templates"
+      ],
+      "session_minutes": 35,
+      "theory_tolerance": 0.5,
+      "prefers_projects": true,
+      "notes": "Fits learning around work; prefers small modules he can apply immediately."
+    }
+  ],
+  "skills": [
+    {
+      "skill_slug": "accounting",
+      "level_history": [
+        {
+          "date": "2020-07",
+          "level": 1
+        },
+        {
+          "date": "2022-07",
+          "level": 2
+        },
+        {
+          "date": "2024-07",
+          "level": 3
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Commerce subjects, B.Com assignments, internship and junior finance analyst tasks."
+    },
+    {
+      "skill_slug": "financial_analysis",
+      "level_history": [
+        {
+          "date": "2021-08",
+          "level": 1
+        },
+        {
+          "date": "2023-08",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Budget comparisons, financial statement assignments and work reporting."
+    },
+    {
+      "skill_slug": "statistics",
+      "level_history": [
+        {
+          "date": "2021-08",
+          "level": 1
+        },
+        {
+          "date": "2024-08",
+          "level": 2
+        }
+      ],
+      "evidence": "College coursework and basic trend analysis."
+    },
+    {
+      "skill_slug": "data_cleaning",
+      "level_history": [
+        {
+          "date": "2022-08",
+          "level": 1
+        },
+        {
+          "date": "2024-08",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Spreadsheet trackers and work reporting; learning pivot tables and automation."
+    },
+    {
+      "skill_slug": "communication",
+      "level_history": [
+        {
+          "date": "2020-08",
+          "level": 1
+        },
+        {
+          "date": "2023-08",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 2
+        }
+      ],
+      "evidence": "Class presentations, team assignments and client-facing support tasks."
+    },
+    {
+      "skill_slug": "critical_thinking",
+      "level_history": [
+        {
+          "date": "2020-08",
+          "level": 1
+        },
+        {
+          "date": "2023-08",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Checking reconciliations, identifying inconsistencies and comparing business cases."
+    },
+    {
+      "skill_slug": "problem_solving",
+      "level_history": [
+        {
+          "date": "2020-08",
+          "level": 1
+        },
+        {
+          "date": "2023-08",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Accounting practice, work tasks and troubleshooting spreadsheet errors."
+    }
+  ],
+  "weaknesses_and_gaps": [
+    "Advanced Excel automation and dashboarding (working toward Level 3 confidence in independent automation).",
+    "Speaking up during meetings and explaining financial findings in simple language.",
+    "Timed quantitative questions; accuracy is good but speed can drop under pressure.",
+    "Needs deeper understanding of audit procedures, tax updates and compliance changes before taking independent responsibility."
+  ],
+  "projects": [
+    {
+      "title": "Family business expense tracker",
+      "project_idea_ref": "Personal expense tracker",
+      "year": 2021,
+      "class_or_year": "Class 12",
+      "difficulty": 1,
+      "hours": 12,
+      "description": "Created a simple spreadsheet to group shop expenses, record weekly totals and compare months. It started as a family task and became a commerce project.",
+      "skills": [
+        "accounting",
+        "excel"
+      ],
+      "status": "completed",
+      "outcome": "Family used the sheet for a few months; Rahul learned how small changes affect cash flow."
+    },
+    {
+      "title": "Mock company financial statement analysis",
+      "project_idea_ref": "Stock-valuation case study",
+      "year": 2023,
+      "class_or_year": "B.Com Year 1",
+      "difficulty": 2,
+      "hours": 20,
+      "description": "Compared the income statement and balance sheet of a publicly available company and wrote a short note on its performance.",
+      "skills": [
+        "financial_analysis",
+        "accounting",
+        "critical_thinking"
+      ],
+      "status": "completed",
+      "outcome": "Presented a five-slide summary in class."
+    },
+    {
+      "title": "GST invoice and compliance checklist",
+      "project_idea_ref": null,
+      "year": 2024,
+      "class_or_year": "B.Com Year 2",
+      "difficulty": 2,
+      "hours": 18,
+      "description": "Made a checklist to review sample invoices and organise supporting documents for a mock monthly compliance workflow.",
+      "skills": [
+        "accounting",
+        "legal_reasoning",
+        "critical_thinking"
+      ],
+      "status": "completed",
+      "outcome": "Used during internship practice; mentor suggested improving the exception notes."
+    },
+    {
+      "title": "Monthly finance dashboard",
+      "project_idea_ref": null,
+      "year": 2026,
+      "class_or_year": "Working",
+      "difficulty": 2,
+      "hours": 25,
+      "description": "Building a spreadsheet dashboard that summarises monthly expense categories and highlights unusual changes using charts and conditional formatting.",
+      "skills": [
+        "excel",
+        "data_analysis",
+        "data_visualization"
+      ],
+      "status": "in_progress",
+      "outcome": "Personal upskilling project; planned to add automation after learning formulas and pivot tables."
+    }
+  ],
+  "activities_and_achievements": [
+    {
+      "type": "school_activity",
+      "name": "Commerce club",
+      "years": "2021-2022",
+      "role": "Member; helped prepare a mock budget for the school event."
+    },
+    {
+      "type": "volunteer",
+      "name": "Family shop record keeping",
+      "years": "2020-2022",
+      "role": "Helped organise sample bills and weekly expense totals during school holidays."
+    },
+    {
+      "type": "internship",
+      "name": "Shree Ledger Associates (fictional)",
+      "years": "2024-2025",
+      "role": "Intern; organised supporting documents and prepared supervised spreadsheet summaries."
+    },
+    {
+      "type": "employment",
+      "name": "FinBridge Services (fictional)",
+      "years": "2025-2026",
+      "role": "Junior finance analyst; supports reconciliations, reporting and document checks under supervision."
+    },
+    {
+      "type": "achievement",
+      "name": "College case-study presentation",
+      "years": "2024",
+      "role": "Team received a class commendation for a clear financial comparison and practical recommendations."
+    }
+  ],
+  "resource_feedback": [
+    {
+      "resource_slug": "khan_stats",
+      "date": "2022-09-05",
+      "rating": 4,
+      "completed": true,
+      "comment": "Short practice questions helped make statistics less intimidating."
+    },
+    {
+      "resource_slug": "kaggle_sql",
+      "date": "2026-09-15",
+      "rating": 3,
+      "completed": false,
+      "comment": "Started SQL basics for reporting; wants more finance-related examples."
+    },
+    {
+      "resource_slug": "google_skillshop",
+      "date": "2026-10-02",
+      "rating": 4,
+      "completed": true,
+      "comment": "Liked the short lessons and checklists."
+    },
+    {
+      "resource_slug": "purdue_owl",
+      "date": "2023-11-12",
+      "rating": 3,
+      "completed": true,
+      "comment": "Useful for making assignment reports more structured."
+    }
+  ],
+  "career_exploration": {
+    "recommendation_snapshots": [
+      {
+        "date": "2020-07-20",
+        "stage": "explore",
+        "top_careers": [
+          {
+            "career_slug": "chartered_accountant",
+            "score": 0.62,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "business_analyst",
+            "score": 0.58,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "economist",
+            "score": 0.5,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "Business interest and numerical aptitude are stronger than the other domains; career options are still broad at Class 10.",
+        "what_could_change_it": "Commerce subjects, case studies and exposure to different business roles would clarify the match."
+      },
+      {
+        "date": "2022-08-15",
+        "stage": "decide",
+        "top_careers": [
+          {
+            "career_slug": "chartered_accountant",
+            "score": 0.72,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "investment_analyst",
+            "score": 0.64,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "business_analyst",
+            "score": 0.61,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "tax_consultant_auditor",
+            "score": 0.6,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "Accountancy became a repeated strength, while business and maths remained high.",
+        "what_could_change_it": "CA foundation experience and practical exposure to finance or tax would help compare options."
+      },
+      {
+        "date": "2024-10-05",
+        "stage": "learn",
+        "top_careers": [
+          {
+            "career_slug": "chartered_accountant",
+            "score": 0.78,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "tax_consultant_auditor",
+            "score": 0.7,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "investment_analyst",
+            "score": 0.65,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "business_analyst",
+            "score": 0.62,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "B.Com coursework, CA preparation and internship feedback strengthened accounting, audit and tax options.",
+        "what_could_change_it": "Feedback from supervised work and preference for compliance versus analysis."
+      },
+      {
+        "date": "2026-10-20",
+        "stage": "grow",
+        "top_careers": [
+          {
+            "career_slug": "tax_consultant_auditor",
+            "score": 0.82,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "chartered_accountant",
+            "score": 0.78,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "financial_planner",
+            "score": 0.68,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "data_analyst",
+            "score": 0.65,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "Work experience makes tax/audit tasks feel meaningful; technology interest is growing because he wants to automate repetitive reporting.",
+        "what_could_change_it": "Completing CA Intermediate, taking ownership of a reporting project and trying client communication tasks."
+      }
+    ],
+    "career_history": [
+      {
+        "date": "2022-08-15",
+        "change": "Recommendation ranking updated: chartered_accountant leads",
+        "trigger": "Accountancy became a repeated strength, while business and maths remained high."
+      },
+      {
+        "date": "2024-10-05",
+        "change": "Recommendation ranking updated: chartered_accountant leads",
+        "trigger": "B.Com coursework, CA preparation and internship feedback strengthened accounting, audit and tax options."
+      },
+      {
+        "date": "2026-10-20",
+        "change": "Recommendation ranking updated: tax_consultant_auditor leads",
+        "trigger": "Work experience makes tax/audit tasks feel meaningful; technology interest is growing because he wants to automate repetitive reporting."
+      }
+    ],
+    "recommendation_feedback": [
+      {
+        "date": "2020-07-20",
+        "career_slug": "chartered_accountant",
+        "reaction": "neutral",
+        "comment": "Business interest and numerical aptitude are stronger than the other domains; career options are still broad at Class 10."
+      },
+      {
+        "date": "2022-08-15",
+        "career_slug": "chartered_accountant",
+        "reaction": "interested",
+        "comment": "Accountancy became a repeated strength, while business and maths remained high."
+      },
+      {
+        "date": "2024-10-05",
+        "career_slug": "chartered_accountant",
+        "reaction": "interested",
+        "comment": "B.Com coursework, CA preparation and internship feedback strengthened accounting, audit and tax options."
+      },
+      {
+        "date": "2026-10-20",
+        "career_slug": "tax_consultant_auditor",
+        "reaction": "interested",
+        "comment": "Work experience makes tax/audit tasks feel meaningful; technology interest is growing because he wants to automate repetitive reporting."
+      }
+    ],
+    "opportunities_tracked": []
+  },
+  "goals": {
+    "short_term": [
+      {
+        "goal": "Complete CA Intermediate preparation plan and revise weak audit topics",
+        "target": "2027-06"
+      },
+      {
+        "goal": "Finish a finance dashboard with a documented workflow",
+        "target": "2027-02"
+      },
+      {
+        "goal": "Improve meeting confidence by presenting one monthly report",
+        "target": "2027-03"
+      }
+    ],
+    "medium_term": [
+      {
+        "goal": "Pass remaining CA Intermediate groups and gain broader supervised audit experience",
+        "target": "2028-12"
+      },
+      {
+        "goal": "Build practical skills in Excel automation and SQL for finance",
+        "target": "2027-12"
+      }
+    ],
+    "long_term": [
+      {
+        "goal": "Become a qualified finance professional specialising in audit, tax or financial advisory",
+        "target": "2031"
+      }
+    ],
+    "parent_expectation_note": "Family values stable work; Rahul wants to qualify professionally but is also interested in using technology to make finance work more efficient."
+  },
+  "roadmaps": [
+    {
+      "id": "rahul-road-2022",
+      "created": "2022-06-20",
+      "stage": "decide",
+      "target_career_slug": "chartered_accountant",
+      "status": "completed",
+      "items": [
+        {
+          "title": "Complete B.Com with Mathematics and Accountancy focus",
+          "type": "milestone",
+          "status": "done"
+        },
+        {
+          "title": "Prepare for and attempt CA Foundation",
+          "type": "exam",
+          "exam_slug": "ca_foundation",
+          "status": "done"
+        },
+        {
+          "title": "Build a small business expense tracker",
+          "type": "project",
+          "status": "done"
+        },
+        {
+          "title": "Start supervised internship exposure",
+          "type": "milestone",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "rahul-road-2026",
+      "created": "2026-09-01",
+      "stage": "grow",
+      "target_career_slug": "tax_consultant_auditor",
+      "status": "in_progress",
+      "items": [
+        {
+          "title": "Continue CA Intermediate study alongside work",
+          "type": "milestone",
+          "status": "in_progress"
+        },
+        {
+          "title": "Learn Excel pivot tables and dashboard basics",
+          "type": "resource",
+          "resource_slug": "google_skillshop",
+          "status": "in_progress"
+        },
+        {
+          "title": "Build a finance dashboard using synthetic data",
+          "type": "project",
+          "status": "in_progress"
+        },
+        {
+          "title": "Learn basic SQL queries for reporting",
+          "type": "resource",
+          "resource_slug": "kaggle_sql",
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "journal_entries": [
+    {
+      "date": "2020-08-02",
+      "stage": "explore",
+      "text": "I like maths but I do not want a career where I only solve textbook questions. I enjoy seeing how a shop or company actually works."
+    },
+    {
+      "date": "2021-12-10",
+      "stage": "decide",
+      "text": "Accountancy feels like solving a puzzle. I like when the final totals match and I can explain where the numbers came from."
+    },
+    {
+      "date": "2022-07-20",
+      "stage": "learn",
+      "text": "Starting college and CA preparation together is a lot. I need a routine that does not make me burn out."
+    },
+    {
+      "date": "2023-11-05",
+      "stage": "learn",
+      "text": "The stock analysis assignment was interesting because we had to explain what the numbers meant, not just calculate them."
+    },
+    {
+      "date": "2024-08-22",
+      "stage": "learn",
+      "text": "Internship work is repetitive sometimes, but I am learning why the documents matter and what happens when something is missing."
+    },
+    {
+      "date": "2025-10-12",
+      "stage": "build",
+      "text": "I am earning now, which feels good. I still want to finish my professional qualification, and I want to learn tools that make my work faster."
+    },
+    {
+      "date": "2026-10-20",
+      "stage": "grow",
+      "text": "I do not need to learn everything at once. If I improve Excel, then SQL, and keep studying for CA, I can make steady progress."
+    }
+  ],
+  "reflections": [
+    {
+      "date": "2021-05-20",
+      "period": "Class 10 review",
+      "prompts_answered": {
+        "what_energised_me": "Business examples, maths puzzles and helping organise family records",
+        "what_drained_me": "Long theory answers and timed maths papers",
+        "what_i_will_try_next": "Choose Commerce with Mathematics and explore accounting through real examples"
+      }
+    },
+    {
+      "date": "2022-06-20",
+      "period": "Class 12 and stream decision",
+      "prompts_answered": {
+        "what_energised_me": "Accountancy and Economics",
+        "what_drained_me": "Studying several subjects without practice",
+        "what_i_will_try_next": "B.Com with CA preparation and a weekly practice plan"
+      }
+    },
+    {
+      "date": "2024-12-20",
+      "period": "Internship review",
+      "prompts_answered": {
+        "what_energised_me": "Finding errors and understanding how records connect",
+        "what_drained_me": "Repetitive document sorting and asking for help late",
+        "what_i_will_try_next": "Use checklists and ask questions earlier"
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "period": "Work and upskilling review",
+      "prompts_answered": {
+        "what_energised_me": "Financial reporting, reconciling numbers and improving spreadsheets",
+        "what_drained_me": "Unclear tasks and study after long workdays",
+        "what_i_will_try_next": "Short study sessions, dashboard project and CA Intermediate revision"
+      }
+    }
+  ],
+  "memories": [
+    {
+      "category": "preference",
+      "content": "Learns accounting and finance concepts best through worked examples and real business cases.",
+      "first_seen": "2020-08-03",
+      "confidence": "High"
+    },
+    {
+      "category": "goal",
+      "content": "Wants to complete CA qualification while gaining work experience.",
+      "first_seen": "2022-06-20",
+      "confidence": "High"
+    },
+    {
+      "category": "learning",
+      "content": "Short focused study sessions fit better around work than long uninterrupted sessions.",
+      "first_seen": "2026-10-20",
+      "confidence": "High"
+    },
+    {
+      "category": "skill_gap",
+      "content": "Needs practice explaining findings aloud and automating spreadsheets.",
+      "first_seen": "2025-09-10",
+      "confidence": "Moderate"
+    },
+    {
+      "category": "interest",
+      "content": "Finance, mathematics, business rules and practical technology form his strongest interest overlap.",
+      "first_seen": "2026-10-20",
+      "confidence": "High"
+    }
+  ],
+  "mentor_conversations": [
+    {
+      "date": "2022-06-18",
+      "topic": "B.Com, CA or BBA?",
+      "messages": [
+        {
+          "role": "student",
+          "text": "Accountancy is my favourite but I also like business. Is CA the only option? I am worried it will be too difficult."
+        },
+        {
+          "role": "mentor",
+          "text": "CA is one strong option, but not the only one. Your interest in numbers and business can also lead to financial analysis, tax, banking or business analysis. Try the CA Foundation route and a practical finance project before making it your only plan."
+        }
+      ]
+    },
+    {
+      "date": "2025-09-05",
+      "topic": "Working while studying",
+      "messages": [
+        {
+          "role": "student",
+          "text": "I have started working and I still want to study for CA. I am tired after work and feel behind."
+        },
+        {
+          "role": "mentor",
+          "text": "Your plan should fit your real schedule. Start with shorter sessions on weekdays and a longer review on one weekend day. Keep one task for work upskilling, such as Excel, and avoid trying to learn several tools at once."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-20",
+      "topic": "Finance plus technology",
+      "messages": [
+        {
+          "role": "student",
+          "text": "I like finance but I keep seeing data analyst jobs. Should I switch? I am not very technical yet."
+        },
+        {
+          "role": "mentor",
+          "text": "You do not need to switch immediately. Finance knowledge is valuable in analytics. Try a small dashboard and basic SQL project using finance data. ACIS can track whether the technology side becomes a stronger interest over time."
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2020,
+      "date": "2020-07-15",
+      "event": "Started his ACIS journey in Class 10; initial exploration focused on maths, business and practical problem-solving.",
+      "stage": "explore"
+    },
+    {
+      "year": 2020,
+      "date": "2020-08-03",
+      "event": "Completed age-adapted numerical and logic assessment.",
+      "stage": "explore"
+    },
+    {
+      "year": 2021,
+      "date": "2021-06-15",
+      "event": "Selected Commerce with Mathematics after comparing business and finance options.",
+      "stage": "decide"
+    },
+    {
+      "year": 2022,
+      "date": "2022-06-20",
+      "event": "Started B.Com and CA Foundation route.",
+      "stage": "learn"
+    },
+    {
+      "year": 2022,
+      "date": "2022-11-10",
+      "event": "Completed family expense tracker project and used it as a commerce practical.",
+      "stage": "learn"
+    },
+    {
+      "year": 2023,
+      "date": "2023-08-22",
+      "event": "College reflection strengthened finance and accounting recommendation.",
+      "stage": "learn"
+    },
+    {
+      "year": 2024,
+      "date": "2024-06-15",
+      "event": "Started supervised internship at fictional accounting firm.",
+      "stage": "learn"
+    },
+    {
+      "year": 2024,
+      "date": "2024-12-20",
+      "event": "Internship reflection identified document checking and reconciliation as energising tasks.",
+      "stage": "learn"
+    },
+    {
+      "year": 2025,
+      "date": "2025-08-30",
+      "event": "Completed B.Com and moved from student life into professional work while continuing CA/professional study.",
+      "stage": "build"
+    },
+    {
+      "year": 2025,
+      "date": "2025-09-01",
+      "event": "Started junior finance analyst role at fictional FinBridge Services.",
+      "stage": "grow"
+    },
+    {
+      "year": 2026,
+      "date": "2026-10-20",
+      "event": "Upskilling review added Excel automation, SQL and data-analysis options to recommendations.",
+      "stage": "grow"
+    }
+  ],
+  "adaptation_summary": {
+    "start_state": "A Class 10 student with strong business and numerical interests; ACIS showed a broad set of commerce careers with Emerging confidence.",
+    "major_shifts": [
+      "Accountancy and Economics became repeated strengths, moving CA and financial analysis higher.",
+      "CA preparation and internship exposure increased tax/audit recommendations.",
+      "Work experience made practical finance and compliance tasks more concrete.",
+      "Technology interest rose after spreadsheets and reporting; ACIS added data analysis and financial planning as adjacent options rather than forcing a career switch."
+    ],
+    "what_stayed_stable": "Business and numerical reasoning remained consistently strong; recommendations changed gradually as he gained evidence.",
+    "models_separation_example": {
+      "career_model": "Keeps finance, accounting and business-rule interests; recommends audit/tax and finance-related paths.",
+      "learning_model": "Moves toward short, example-based sessions and practical cases that fit around employment.",
+      "growth_model": "Tracks accounting, financial analysis, Excel, statistics and communication; flags automation and presentation gaps."
+    }
+  }
+}

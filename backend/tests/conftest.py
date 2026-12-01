@@ -7,6 +7,8 @@ from sqlalchemy.orm import Session
 
 TEST_URL = os.environ.get("TEST_DATABASE_URL", "postgresql+psycopg://acis:acis@localhost:5432/acis_test")
 os.environ["DATABASE_URL"] = TEST_URL          # must be set before the app is imported
+os.environ["LLM_PROVIDER"] = "none"
+os.environ["STT_PROVIDER"] = "none"
 
 from app import models as m                     # noqa: E402
 from app.database import Base                   # noqa: E402

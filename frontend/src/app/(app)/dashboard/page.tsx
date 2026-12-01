@@ -1,14 +1,40 @@
 "use client";
+import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ArrowRight, Briefcase, MessageCircle, Newspaper, PenLine } from "lucide-react";
-import { ModelTag, NeedsAssessment, StageTracker } from "@/components/domain";
-import { AsyncPanel, LearningStyleBars, Panel, SkillBar, Stat } from "@/components/panels";
-import { PortfolioCards } from "@/components/PortfolioCards";
-import { ButtonLink, Chip, EmptyState, ErrorState, Notice, ProgressBar } from "@/components/ui";
+import { ArrowRight, BookOpen, CheckCircle2, Clock, Compass, ExternalLink, Hammer, Target } from "lucide-react";
+import { PolarAngleAxis, PolarGrid, PolarRadiusAxis, Radar, RadarChart, ResponsiveContainer, Tooltip } from "recharts";
+import { ConfidencePips, NeedsAssessment, StageTracker } from "@/components/domain";
+import { AsyncPanel, Panel } from "@/components/panels";
+import { ButtonLink, Card, Chip, ErrorState, LoadingBlock, Notice } from "@/components/ui";
 import { useAuth } from "@/lib/auth";
 import { acis } from "@/lib/endpoints";
-import { formatDate } from "@/lib/format";
+import { formatDate, humanize } from "@/lib/format";
+import type { Roadmap } from "@/lib/types";
 import { useAsync } from "@/lib/useAsync";
+
+const DOMAIN_SHORT: Record<string, string> = {
+  technology: "Tech",
+  science: "Science",
+  engineering: "Engineering",
+  mathematics: "Maths",
+  arts_design: "Design",
+  business: "Business",
+  healthcare: "Health",
+  social_impact: "Social",
+  writing_media: "Writing",
+  law_governance: "Law",
+};
+
+const EVENT_DOT: Record<string, string> = {
+  assessment: "bg-career",
+  career: "bg-career",
+  learning: "bg-learning",
+  project: "bg-growth",
+  achievement: "bg-growth",
+  skill: "bg-growth",
+  reflection: "bg-ink",
+  journal: "bg-ink",
+};
 
 function greeting(name: string) {
   const h = new Date().getHours();
@@ -18,154 +44,337 @@ function greeting(name: string) {
 export default function Dashboard() {
   const { user, profile } = useAuth();
   const portfolio = useAsync(() => acis.careers.portfolio(), []);
-  const style = useAsync(() => acis.learning.preferences(), []);
   const progress = useAsync(() => acis.growth.progress(), []);
   const roadmaps = useAsync(() => acis.roadmaps.list(), []);
-  const prompt = useAsync(() => acis.reflections.prompt(), []);
-  const intel = useAsync(() => acis.intelligence.list({ limit: 2 }), []);
-  const opps = useAsync(() => acis.opportunities.list({ limit: 2 }), []);
+  const myData = useAsync(() => acis.research.myData().catch(() => null), []);
+  const recent = useAsync(() => acis.timeline({ limit: 3 }).catch(() => null), []);
+
   const primarySlug = portfolio.data?.primary?.slug ?? portfolio.data?.emerging?.[0]?.slug;
-  const gap = useAsync(() => (primarySlug ? acis.careers.skillGap(primarySlug) : Promise.resolve(null)), [primarySlug]);
+  const gap = useAsync(() => (primarySlug ? acis.careers.skillGap(primarySlug).catch(() => null) : Promise.resolve(null)), [primarySlug]);
   const exploring = portfolio.data ? !portfolio.data.recommendation_allowed : false;
-  const ideas = useAsync(() => (exploring ? acis.growth.ideas({ max_difficulty: 1 }) : Promise.resolve(null)), [exploring]);
+  const ideas = useAsync(() => (exploring ? acis.growth.ideas({ max_difficulty: 1 }).catch(() => null) : Promise.resolve(null)), [exploring]);
+
   const activeRoadmap = roadmaps.data?.find((r) => r.active);
+  const [roadmapDetail, setRoadmapDetail] = useState<Roadmap | null>(null);
+
+  useEffect(() => {
+    if (!activeRoadmap?.id) {
+      setRoadmapDetail(null);
+      return;
+    }
+    let live = true;
+    acis.roadmaps.get(activeRoadmap.id).then((d) => live && setRoadmapDetail(d)).catch(() => live && setRoadmapDetail(null));
+    return () => { live = false; };
+  }, [activeRoadmap?.id]);
+
+  const topDirection = portfolio.data?.primary ?? portfolio.data?.emerging?.[0] ?? null;
+  const skillsList = gap.data?.skills ?? [];
+  const skillsMet = skillsList.filter((s) => s.status === "met").length;
+  const nextRoadmapItem = roadmapDetail?.items.find((i) => !i.effective_done) ?? null;
+
+  const radarData = (() => {
+    const raw = myData.data?.interests ?? [];
+    if (!raw.length) return [];
+    const latest = new Map<string, number>();
+    for (const item of raw) latest.set(item.domain, item.level);
+    return Object.entries(DOMAIN_SHORT).map(([domain, label]) => ({
+      domain: label,
+      full: humanize(domain),
+      level: Math.round((latest.get(domain) ?? 0) * 100) / 100,
+    }));
+  })();
+  const topInterests = [...radarData].sort((a, b) => b.level - a.level).filter((x) => x.level > 0).slice(0, 3);
+
+  if (portfolio.error?.status === 409) {
+    return (
+      <div className="space-y-5">
+        <header className="animate-fade-up">
+          <p className="eyebrow mb-1">Overview</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">{greeting(user?.full_name ?? "")}</h1>
+        </header>
+        <NeedsAssessment />
+      </div>
+    );
+  }
 
   return (
-    <div className="space-y-6">
-      <header className="animate-fade-up">
-        <p className="eyebrow mb-1.5">Dashboard</p>
-        <h1 className="text-3xl font-semibold sm:text-4xl">{greeting(user?.full_name ?? "")}</h1>
-        {profile && <div className="mt-5 max-w-2xl"><StageTracker stage={profile.stage} /></div>}
+    <div className="space-y-5">
+      {/* 1. Compact welcome header */}
+      <header className="flex flex-col gap-4 border-b border-line pb-5 animate-fade-up lg:flex-row lg:items-end lg:justify-between">
+        <div>
+          <p className="eyebrow mb-1">Student overview</p>
+          <h1 className="text-3xl font-semibold sm:text-4xl">{greeting(user?.full_name ?? "")}</h1>
+        </div>
+        {profile && <div className="w-full max-w-xl"><StageTracker stage={profile.stage} /></div>}
       </header>
 
-      {portfolio.error?.status === 409 ? <NeedsAssessment /> : (
-        <div className="grid gap-5 lg:grid-cols-3">
-          <Panel title="Your career directions" className="lg:col-span-2" aside={<Link href="/careers" className="font-medium text-career hover:underline">See details</Link>}>
-            <AsyncPanel state={portfolio} rows={3} label="Loading career directions">
-              {(p) => (
-                <>
-                  {p.explore_message && <Notice tone="info" className="mb-3">{p.explore_message}</Notice>}
-                  <PortfolioCards portfolio={p} href="/careers" compact />
-                  <p className="mt-3 text-xs text-ink-faint">Confidence reflects how much evidence points that way. It is not a prediction.</p>
-                </>
+      {(portfolio.error && portfolio.error.status !== 409) && <ErrorState error={portfolio.error} onRetry={portfolio.reload} />}
+
+      {/* 2. 4 KPI cards */}
+      <section aria-label="Key progress metrics" className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <Card className="border-t-2 border-t-career p-4">
+          <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">Primary career</p>
+          {portfolio.loading && !portfolio.data ? <LoadingBlock rows={1} /> : (
+            <div className="mt-1.5 space-y-1.5">
+              <p className="font-display text-xl font-semibold leading-snug">
+                {portfolio.data?.primary ? portfolio.data.primary.career : portfolio.data?.emerging[0]?.career ?? "Not set yet"}
+              </p>
+              {topDirection && (
+                <div className="flex items-center justify-between gap-2">
+                  <ConfidencePips level={topDirection.confidence} />
+                  <span className="text-xs text-ink-faint">{exploring ? "Explore stage" : `${topDirection.evidence_count} evidence`}</span>
+                </div>
               )}
-            </AsyncPanel>
-          </Panel>
+            </div>
+          )}
+        </Card>
 
-          <div className="space-y-5">
-            <Panel title="Reflection" aside={<PenLine className="h-4 w-4 text-ink-faint" aria-hidden />}>
-              <AsyncPanel state={prompt} rows={1} label="Loading reflection prompt">
-                {(r) => r.due ? (
-                  <>
-                    <p className="text-sm leading-relaxed text-ink-soft">{r.days_since_last === null ? "You haven't reflected yet. It only takes a few minutes." : `It has been ${r.days_since_last} days since your last reflection.`}</p>
-                    <p className="mt-2 font-display text-lg leading-snug">{r.prompts[0]?.question}</p>
-                    <ButtonLink href="/reflections" className="mt-3 w-full">Reflect now</ButtonLink>
-                  </>
-                ) : <p className="text-sm leading-relaxed text-ink-soft">Your next reflection is due in about {r.next_due_in_days} days. You can always write a journal entry sooner.</p>}
-              </AsyncPanel>
-            </Panel>
-            <Panel title="Ask your mentor" aside={<MessageCircle className="h-4 w-4 text-ink-faint" aria-hidden />}>
-              <p className="text-sm leading-relaxed text-ink-soft">Compare two careers, ask why something was suggested, or talk through a doubt.</p>
-              <ButtonLink href="/mentor" variant="secondary" className="mt-3 w-full">Open the mentor</ButtonLink>
-            </Panel>
+        <Card className="border-t-2 border-t-growth p-4">
+          <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">Skills progress</p>
+          {skillsList.length > 0 ? (
+            <div className="mt-1.5 space-y-2">
+              <div className="flex items-baseline justify-between gap-2">
+                <p className="font-display text-2xl font-semibold leading-none">{skillsMet} <span className="text-sm font-normal text-ink-faint">/ {skillsList.length} met</span></p>
+                <Link href="/skills" className="text-xs font-medium text-career hover:underline">Skills</Link>
+              </div>
+              <div className="h-1.5 overflow-hidden rounded-full bg-ink/10" role="progressbar" aria-label="Primary career skills met" aria-valuemin={0} aria-valuemax={skillsList.length} aria-valuenow={skillsMet}>
+                <div className="h-full rounded-full bg-ok transition-[width] duration-500" style={{ width: `${Math.round((skillsMet / skillsList.length) * 100)}%` }} />
+              </div>
+              <p className="truncate text-xs text-ink-faint">For {gap.data?.career}</p>
+            </div>
+          ) : (
+            <div className="mt-1.5">
+              <p className="font-display text-2xl font-semibold leading-tight">{progress.data?.skills_tracked ?? 0}</p>
+              <p className="text-xs text-ink-faint">Skills tracked</p>
+            </div>
+          )}
+        </Card>
+
+        <Card className="border-t-2 border-t-ok p-4">
+          <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">Completed projects</p>
+          <div className="mt-1.5 flex items-baseline justify-between gap-2">
+            <p className="font-display text-2xl font-semibold leading-none">{progress.data?.projects_completed ?? 0}</p>
+            <Link href="/progress" className="text-xs font-medium text-growth-ink hover:underline">Progress</Link>
           </div>
-        </div>
-      )}
+          <p className="mt-2 text-xs text-ink-faint">
+            {progress.data ? `${progress.data.projects_in_progress} in progress · ${progress.data.skills_tracked} skills` : "Projects & milestones"}
+          </p>
+        </Card>
 
-      {exploring && (
-        <Panel title="Try something small" aside={<Chip tone="growth">Explore stage</Chip>}>
-          <p className="mb-3 text-sm text-ink-soft">The best way to find out what you enjoy is to try it. Pick one, then write a short reflection about how it felt.</p>
-          <AsyncPanel state={ideas} rows={1}>
-            {(list) => list && list.length ? (
-              <ul className="grid gap-3 sm:grid-cols-2">{list.slice(0, 2).map((i) => (
-                <li key={i.id} className="rounded-md border border-line p-4"><p className="font-semibold">{i.title}</p><p className="mt-1 text-sm text-ink-soft">{i.description}</p><p className="mt-2 text-xs text-ink-faint">About {i.est_hours} hours</p></li>
-              ))}</ul>
-            ) : <p className="text-sm text-ink-soft">No new beginner projects right now.</p>}
-          </AsyncPanel>
-          <Link href="/progress" className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-career hover:underline">Start one <ArrowRight className="h-4 w-4" aria-hidden /></Link>
-        </Panel>
-      )}
-
-      <section aria-labelledby="models-h">
-        <div className="mb-3 flex flex-wrap items-baseline justify-between gap-2">
-          <h2 id="models-h" className="text-xl font-semibold">Your three models</h2>
-          <p className="text-sm text-ink-soft">Tracked separately, so one never distorts another.</p>
-        </div>
-        <div className="grid gap-5 md:grid-cols-3">
-          <Panel title={<ModelTag model="career" />}>
-            <p className="mb-3 text-sm text-ink-soft">Which directions fit you?</p>
-            <AsyncPanel state={portfolio} rows={1}>{(p) => {
-              const top = p.primary ?? p.emerging[0];
-              return top ? <><p className="font-display text-xl font-semibold">{top.career}</p><p className="mt-0.5 text-xs text-ink-faint">{p.primary ? "Current primary direction" : "Worth exploring"}</p></> : <p className="text-sm text-ink-soft">Nothing yet.</p>;
-            }}</AsyncPanel>
-          </Panel>
-          <Panel title={<ModelTag model="learning" />}>
-            <p className="mb-3 text-sm text-ink-soft">How do you learn best?</p>
-            <AsyncPanel state={style} rows={1}>{(s) => <LearningStyleBars style={s} only={["project", "theory", "long_sessions"]} />}</AsyncPanel>
-            <Link href="/resources" className="mt-3 inline-block text-sm font-medium text-learning-ink hover:underline">Resources for you</Link>
-          </Panel>
-          <Panel title={<ModelTag model="growth" />}>
-            <p className="mb-3 text-sm text-ink-soft">What have you actually done?</p>
-            <AsyncPanel state={progress} rows={1}>{(g) => (
-              <div className="grid grid-cols-2 gap-4"><Stat label="Skills" value={g.skills_tracked} /><Stat label="Projects done" value={g.projects_completed} /></div>
-            )}</AsyncPanel>
-            <Link href="/progress" className="mt-3 inline-block text-sm font-medium text-growth-ink hover:underline">See your progress</Link>
-          </Panel>
-        </div>
+        <Card className="border-t-2 border-t-learning p-4">
+          <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">Roadmap progress</p>
+          {activeRoadmap ? (
+            <div className="mt-1.5 space-y-2">
+              <div className="flex items-baseline justify-between gap-2">
+                <p className="font-display text-2xl font-semibold leading-none">{activeRoadmap.progress.percent}%</p>
+                <Link href="/roadmap" className="text-xs font-medium text-learning-ink hover:underline">Roadmap</Link>
+              </div>
+              <div className="h-1.5 overflow-hidden rounded-full bg-ink/10" role="progressbar" aria-label="Active roadmap progress" aria-valuemin={0} aria-valuemax={activeRoadmap.progress.total} aria-valuenow={activeRoadmap.progress.done}>
+                <div className="h-full rounded-full bg-learning transition-[width] duration-500" style={{ width: `${activeRoadmap.progress.percent}%` }} />
+              </div>
+              <p className="text-xs text-ink-faint">{activeRoadmap.progress.done} of {activeRoadmap.progress.total} steps done</p>
+            </div>
+          ) : (
+            <div className="mt-1.5">
+              <p className="font-display text-2xl font-semibold leading-tight">{exploring ? "Explore" : "0%"}</p>
+              <p className="text-xs text-ink-faint">{exploring ? "Starts after Explore stage" : "No active roadmap yet"}</p>
+            </div>
+          )}
+        </Card>
       </section>
 
-      <div className="grid gap-5 lg:grid-cols-2">
-        <Panel title="Skill progress" aside={primarySlug && <Link href="/skills" className="font-medium text-career hover:underline">All skills</Link>}>
-          <AsyncPanel state={gap} rows={2} label="Loading skills">
-            {(g) => g && g.skills.length ? (
-              <><p className="mb-3 text-xs text-ink-faint">Skills for {g.career}, most important first</p><ul className="space-y-3.5">{g.skills.slice(0, 5).map((s) => <SkillBar key={s.slug} skill={s} />)}</ul></>
-            ) : <EmptyState title="No skills to show yet" description="Once a direction shows up, you'll see which skills it needs and where you stand." />}
-          </AsyncPanel>
-        </Panel>
+      {/* 3. Career snapshot + 5. Interest profile radar */}
+      <div className="grid gap-5 lg:grid-cols-12">
+        <Panel
+          title="Career snapshot"
+          className="lg:col-span-7"
+          aside={<Link href="/careers" className="inline-flex items-center gap-1 font-medium text-career hover:underline">Full analysis <ArrowRight className="h-3.5 w-3.5" aria-hidden /></Link>}
+        >
+          <AsyncPanel state={portfolio} rows={2} label="Loading career snapshot">
+            {(p) => (
+              <div className="space-y-3">
+                {p.explore_message && <Notice tone="info">{p.explore_message}</Notice>}
 
-        <Panel title="Current roadmap" aside={<Link href="/roadmap" className="font-medium text-career hover:underline">Open</Link>}>
-          <AsyncPanel state={roadmaps} rows={1} label="Loading roadmap">
-            {() => activeRoadmap ? (
-              <>
-                <p className="font-display text-lg font-semibold">{activeRoadmap.title}</p>
-                <div className="my-3"><ProgressBar value={activeRoadmap.progress.done} max={activeRoadmap.progress.total} tone="growth" label="Roadmap progress" /></div>
-                <p className="text-sm text-ink-soft">{activeRoadmap.progress.done} of {activeRoadmap.progress.total} steps done</p>
-              </>
-            ) : (
-              <>
-                <p className="text-sm leading-relaxed text-ink-soft">{exploring ? "Roadmaps begin once you are past the Explore stage. For now, try small projects." : "You don't have a roadmap yet. ACIS builds one from your skill gaps for any career you choose."}</p>
-                {!exploring && <ButtonLink href="/roadmap" variant="secondary" className="mt-3">Build a roadmap</ButtonLink>}
-              </>
+                {p.recommendation_allowed ? (
+                  <>
+                    {p.primary ? (
+                      <Link href="/careers" className="flex items-center justify-between gap-3 rounded-lg border border-career/30 bg-career-soft/50 px-4 py-3 transition-colors hover:border-career/60">
+                        <div className="min-w-0">
+                          <span className="text-[11px] font-semibold uppercase tracking-wider text-career-ink">Primary direction</span>
+                          <p className="font-display text-xl font-semibold leading-snug">{p.primary.career}</p>
+                        </div>
+                        <ConfidencePips level={p.primary.confidence} />
+                      </Link>
+                    ) : (
+                      <p className="rounded-md border border-dashed border-line px-4 py-3 text-sm text-ink-soft">No primary direction stands out yet. Add projects or reflections to sharpen the picture.</p>
+                    )}
+
+                    {p.secondary.length > 0 && (
+                      <div className="grid gap-2.5 sm:grid-cols-2">
+                        {p.secondary.map((s) => (
+                          <Link key={s.slug} href="/careers" className="flex items-center justify-between gap-2 rounded-md border border-line bg-card px-3.5 py-2.5 transition-colors hover:border-career/40">
+                            <div className="min-w-0">
+                              <span className="block text-[11px] font-semibold uppercase tracking-wider text-ink-faint">Secondary</span>
+                              <p className="truncate font-display text-base font-semibold">{s.career}</p>
+                            </div>
+                            <ConfidencePips level={s.confidence} />
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <div className="grid gap-2.5 sm:grid-cols-2">
+                    {p.emerging.slice(0, 4).map((e) => (
+                      <Link key={e.slug} href="/careers" className="flex items-center justify-between gap-2 rounded-md border border-line bg-card px-3.5 py-2.5 transition-colors hover:border-career/40">
+                        <div className="min-w-0">
+                          <span className="block text-[11px] font-semibold uppercase tracking-wider text-ink-faint">Worth exploring</span>
+                          <p className="truncate font-display text-base font-semibold">{e.career}</p>
+                        </div>
+                        <ConfidencePips level={e.confidence} />
+                      </Link>
+                    ))}
+                  </div>
+                )}
+              </div>
             )}
           </AsyncPanel>
         </Panel>
 
-        <Panel title="Latest career intelligence" aside={<Newspaper className="h-4 w-4 text-ink-faint" aria-hidden />}>
-          <AsyncPanel state={intel} rows={1} label="Loading updates">
-            {(d) => d.items.length ? (
-              <ul className="space-y-3">{d.items.map((i) => (
-                <li key={i.id}><a href={i.url} target="_blank" rel="noopener noreferrer" className="font-medium text-career hover:underline">{i.title}</a>
-                  <p className="text-xs text-ink-faint">{i.source?.name ?? "Unknown source"} · retrieved {formatDate(i.retrieved_on)}</p></li>
-              ))}</ul>
-            ) : <p className="text-sm leading-relaxed text-ink-soft">{d.message || "Nothing saved yet."}</p>}
-          </AsyncPanel>
-          <Link href="/intelligence" className="mt-3 inline-block text-sm font-medium text-career hover:underline">View all</Link>
-        </Panel>
-
-        <Panel title="Opportunities" aside={<Briefcase className="h-4 w-4 text-ink-faint" aria-hidden />}>
-          <AsyncPanel state={opps} rows={1} label="Loading opportunities">
-            {(d) => d.items.length ? (
-              <ul className="space-y-3">{d.items.map((o) => (
-                <li key={o.id}><a href={o.url} target="_blank" rel="noopener noreferrer" className="font-medium text-career hover:underline">{o.title}</a>
-                  <p className="text-xs text-ink-faint">{o.provider} · {o.deadline ? `deadline ${formatDate(o.deadline)}` : "no deadline listed"}</p></li>
-              ))}</ul>
-            ) : <p className="text-sm leading-relaxed text-ink-soft">{d.message || "Nothing saved yet."}</p>}
-          </AsyncPanel>
-          <Link href="/opportunities" className="mt-3 inline-block text-sm font-medium text-career hover:underline">View all</Link>
+        <Panel
+          title="Interest profile"
+          className="lg:col-span-5"
+          aside={<span className="text-xs text-ink-faint">0 to 1 scale</span>}
+        >
+          {radarData.length > 0 ? (
+            <div className="flex flex-col justify-between gap-2">
+              <div className="h-52" role="img" aria-label="Interest profile radar chart across ten domains">
+                <ResponsiveContainer width="100%" height="100%">
+                  <RadarChart data={radarData} outerRadius="70%">
+                    <PolarGrid stroke="#E4DDD0" />
+                    <PolarAngleAxis dataKey="domain" tick={{ fontSize: 11, fill: "#47525E" }} />
+                    <PolarRadiusAxis domain={[0, 1]} tickCount={3} tick={{ fontSize: 9, fill: "#6F7A86" }} axisLine={false} />
+                    <Radar name="Interest" dataKey="level" stroke="#26418F" strokeWidth={2} fill="#26418F" fillOpacity={0.2} />
+                    <Tooltip formatter={(val: unknown) => [Number(val).toFixed(2), "Interest"]} />
+                  </RadarChart>
+                </ResponsiveContainer>
+              </div>
+              {topInterests.length > 0 && (
+                <div className="flex flex-wrap items-center gap-1.5 border-t border-line pt-2.5">
+                  <span className="text-xs text-ink-faint">Top:</span>
+                  {topInterests.map((i) => <Chip key={i.domain} tone="career">{i.full}</Chip>)}
+                </div>
+              )}
+            </div>
+          ) : (
+            <div className="flex h-44 flex-col justify-between rounded-md border border-dashed border-line p-4">
+              <p className="text-sm text-ink-soft">Your interest radar appears here once assessment interests are recorded.</p>
+              <ButtonLink href="/assessment" variant="secondary" className="self-start">Open assessment</ButtonLink>
+            </div>
+          )}
         </Panel>
       </div>
 
-      {(portfolio.error && portfolio.error.status !== 409) && <ErrorState error={portfolio.error} onRetry={portfolio.reload} />}
+      {/* 4. Your next step + 6. Recent activity (latest 3) */}
+      <div className="grid gap-5 lg:grid-cols-12">
+        <Card as="section" className="flex flex-col justify-between border-career/30 bg-career-soft/30 p-5 lg:col-span-6">
+          <div>
+            <div className="mb-3 flex items-center justify-between gap-2">
+              <div className="flex items-center gap-2">
+                <Compass className="h-4 w-4 text-career" aria-hidden />
+                <h2 className="text-lg font-semibold">Your next step</h2>
+              </div>
+              {activeRoadmap && <Chip tone="career">{activeRoadmap.career.name}</Chip>}
+            </div>
+
+            {exploring ? (
+              ideas.data && ideas.data.length > 0 ? (
+                <div className="space-y-2">
+                  <p className="text-xs font-semibold uppercase tracking-wider text-ink-faint">Try a small experiment</p>
+                  <p className="font-display text-xl font-semibold leading-snug">{ideas.data[0].title}</p>
+                  <p className="text-sm text-ink-soft">{ideas.data[0].description}</p>
+                </div>
+              ) : (
+                <p className="text-sm text-ink-soft">Explore stage is about trying small activities and noticing what energises you.</p>
+              )
+            ) : activeRoadmap ? (
+              nextRoadmapItem ? (
+                <div className="space-y-2">
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-ink-faint">
+                    {nextRoadmapItem.kind === "skill" ? <Target className="h-3.5 w-3.5 text-growth" aria-hidden />
+                      : nextRoadmapItem.kind === "resource" ? <BookOpen className="h-3.5 w-3.5 text-learning" aria-hidden />
+                      : <Hammer className="h-3.5 w-3.5 text-career" aria-hidden />}
+                    <span>Next {nextRoadmapItem.kind} step</span>
+                  </div>
+                  <p className="font-display text-xl font-semibold leading-snug">{nextRoadmapItem.title}</p>
+                  <p className="text-sm text-ink-soft">
+                    {nextRoadmapItem.kind === "resource" && nextRoadmapItem.provider
+                      ? `${nextRoadmapItem.provider} · ${activeRoadmap.title}`
+                      : nextRoadmapItem.kind === "skill" && nextRoadmapItem.required_level !== undefined
+                      ? `Current level ${nextRoadmapItem.current_level ?? 0} of ${nextRoadmapItem.required_level} · ${activeRoadmap.title}`
+                      : activeRoadmap.title}
+                  </p>
+                </div>
+              ) : roadmapDetail ? (
+                <div className="flex items-start gap-2.5">
+                  <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-ok" aria-hidden />
+                  <div>
+                    <p className="font-display text-xl font-semibold">All steps complete</p>
+                    <p className="mt-0.5 text-sm text-ink-soft">You finished every step in {activeRoadmap.title}. Ready to generate your next plan.</p>
+                  </div>
+                </div>
+              ) : (
+                <p className="font-display text-lg font-semibold">{activeRoadmap.title}</p>
+              )
+            ) : (
+              <div className="space-y-1.5">
+                <p className="font-display text-xl font-semibold">Build your learning roadmap</p>
+                <p className="text-sm text-ink-soft">Turn your skill gaps into an ordered plan of skills, resources, and projects.</p>
+              </div>
+            )}
+          </div>
+
+          <div className="mt-4 flex flex-wrap items-center gap-3 border-t border-line/80 pt-3.5">
+            {exploring ? (
+              <ButtonLink href="/progress">Explore projects <ArrowRight className="h-4 w-4" aria-hidden /></ButtonLink>
+            ) : activeRoadmap ? (
+              <>
+                <ButtonLink href="/roadmap">Continue roadmap <ArrowRight className="h-4 w-4" aria-hidden /></ButtonLink>
+                {nextRoadmapItem?.kind === "resource" && nextRoadmapItem.url && (
+                  <a href={nextRoadmapItem.url} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 text-sm font-semibold text-career hover:underline">
+                    Open resource <ExternalLink className="h-3.5 w-3.5" aria-hidden />
+                  </a>
+                )}
+              </>
+            ) : (
+              <ButtonLink href="/roadmap">Build a roadmap <ArrowRight className="h-4 w-4" aria-hidden /></ButtonLink>
+            )}
+          </div>
+        </Card>
+
+        <Panel
+          title="Recent activity"
+          className="lg:col-span-6"
+          aside={<Link href="/timeline" className="inline-flex items-center gap-1 font-medium text-career hover:underline"><Clock className="h-3.5 w-3.5" aria-hidden />Full timeline</Link>}
+        >
+          {recent.data && recent.data.events.length > 0 ? (
+            <ol className="relative ml-2 space-y-3.5 border-l border-line pl-4">
+              {recent.data.events.slice(0, 3).map((ev, idx) => (
+                <li key={`${ev.at}-${idx}`} className="relative">
+                  <span className={`absolute -left-[21px] top-1.5 h-2.5 w-2.5 rounded-full ring-2 ring-card ${EVENT_DOT[ev.type] ?? "bg-ink"}`} aria-hidden />
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <p className="text-sm font-medium leading-snug">{ev.title}</p>
+                    <span className="shrink-0 text-xs text-ink-faint">{formatDate(ev.at)}</span>
+                  </div>
+                  {ev.detail && <p className="mt-0.5 truncate text-xs text-ink-soft">{ev.detail}</p>}
+                </li>
+              ))}
+            </ol>
+          ) : (
+            <p className="text-sm text-ink-soft">Your latest assessments, projects, journals, and career updates will appear here.</p>
+          )}
+        </Panel>
+      </div>
     </div>
   );
 }

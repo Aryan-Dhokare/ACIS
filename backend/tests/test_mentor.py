@@ -27,6 +27,14 @@ def llm_on(monkeypatch, handler, provider="openai_compatible"):
     monkeypatch.setattr(llm, "http_client", lambda: httpx.Client(transport=httpx.MockTransport(handler)))
 
 
+@pytest.fixture(autouse=True)
+def _force_rule_based_mentor(monkeypatch):
+    monkeypatch.setattr(settings, "llm_provider", "none")
+    monkeypatch.setattr(settings, "llm_api_key", "")
+    monkeypatch.setattr(settings, "llm_base_url", "")
+    monkeypatch.setattr(settings, "llm_model", "")
+
+
 # ------------------------------------------------------------ works with no API key
 def test_mentor_works_without_any_api_key(client):
     h = ready_student(client)
@@ -125,8 +133,13 @@ def test_explore_stage_student_is_never_given_a_recommendation(client):
     assert "strongest direction looks like" not in text
 
 
-def test_opportunities_are_never_invented(client):
+def test_opportunities_are_never_invented(client, db):
     h = ready_student(client)
+    db.query(m.Opportunity).delete()
+    db.add(m.Opportunity(title="Unverified draft", kind="internship", provider="Unknown",
+                         eligibility="Draft", url="https://example.org/unverified", verified_on=None,
+                         career_slugs=["software_engineer", "ai_ml_engineer"]))
+    db.flush()
     r = chat(client, h, "Any internships or scholarships for me?")["reply"]
     assert r["intent"] == "opportunities" and "won't guess or make any up" in r["content"] and r["sources"] == []
 
@@ -146,10 +159,12 @@ def test_opportunity_answers_come_only_from_verified_saved_rows(client, db):
     assert r["sources"][0]["url"] == "https://example.org/hack"
 
 
-def test_market_questions_without_data_are_honest(client):
+def test_market_questions_without_data_are_honest(client, db):
     h = ready_student(client)
+    db.query(m.MarketUpdate).delete()
+    db.flush()
     r = chat(client, h, "what are the latest trends in AI?")["reply"]
-    assert r["intent"] == "intelligence" and "without guessing" in r["content"]
+    assert r["intent"] == "intelligence" and "without guessing" in r["content"] and r["sources"] == []
 
 
 def test_market_answers_cite_source_and_retrieval_date(client, db):

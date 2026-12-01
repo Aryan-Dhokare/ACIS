@@ -1,0 +1,99 @@
+slug,name,level,entrance_exams
+btech_cs,B.Tech / B.E. Computer Science & IT,ug,"JEE Main, state CETs, university tests"
+btech_ece,B.Tech / B.E. Electronics & Communication,ug,"JEE Main, state CETs"
+btech_mech,B.Tech / B.E. Mechanical Engineering,ug,"JEE Main, state CETs"
+bca_mca,BCA then MCA,ug,University / CUET-based admissions
+msc_data,M.Sc / M.Tech Data Science or AI,pg,"University-specific (e.g. GATE, CUET-PG)"
+bsc_stats,B.Sc Statistics / Mathematics,ug,CUET-UG / university admissions
+bdes,B.Des (Design),ug,"UCEED, NID DAT and others"
+mbbs,MBBS,ug,NEET-UG
+bsc_biotech,B.Sc / B.Tech Biotechnology,ug,"CUET-UG, JEE Main (B.Tech), state tests"
+bcom_ca,B.Com with CA (ICAI route),ug,ICAI registration; B.Com via CUET-UG/university
+bba,BBA / BMS,ug,"CUET-UG, IPMAT, university tests"
+llb,Integrated LLB / LLB,ug,"CLAT, AILET, other law entrances"
+ba_media,BA / BJMC Journalism & Mass Communication,ug,"CUET-UG, university tests"
+bed,B.Ed (after graduation),ug,State / university entrance
+btech_civil,B.Tech / B.E. Civil Engineering,ug,"JEE Main, state CETs"
+btech_electrical,B.Tech / B.E. Electrical Engineering,ug,"JEE Main, state CETs"
+btech_chemical,B.Tech / B.E. Chemical Engineering,ug,"JEE Main, state CETs"
+btech_aerospace,B.Tech / B.E. Aerospace Engineering,ug,"JEE Main / JEE Advanced, state CETs"
+btech_biomedical,B.Tech / B.E. Biomedical Engineering,ug,"JEE Main, state CETs"
+btech_environmental,B.Tech / B.E. Environmental or Agricultural Engineering,ug,"JEE Main, state CETs, ICAR-linked tests"
+btech_automobile,B.Tech / B.E. Automobile or Production Engineering,ug,"JEE Main, state CETs"
+mtech_vlsi,M.Tech VLSI / Embedded / Signal Processing,pg,GATE
+barch,B.Arch (Architecture),ug,NATA or JEE Main Paper 2
+bplan,B.Plan / M.Plan (Urban Planning),ug,"JEE Main Paper 2 (B.Plan), CUET-PG / GATE for M.Plan"
+bsc_physics,B.Sc Physics,ug,"CUET-UG, IISER Aptitude Test, university tests"
+bsc_chemistry,B.Sc Chemistry,ug,"CUET-UG, IISER Aptitude Test, university tests"
+bsc_math,B.Sc Mathematics,ug,"CUET-UG, university tests"
+bsc_environmental,B.Sc Environmental Science / Ecology,ug,"CUET-UG, university tests"
+bsc_agriculture,B.Sc Agriculture / Horticulture,ug,"CUET-UG (ICAR admissions), state tests"
+bsc_geology,B.Sc Geology / Earth Science,ug,"CUET-UG, university tests"
+bsc_life_sciences,B.Sc Zoology / Botany / Life Sciences,ug,"CUET-UG, university tests"
+bsc_forensic,B.Sc Forensic Science,ug,"CUET-UG, university tests"
+bs_ms_science,"Integrated BS-MS / M.Sc in Basic Sciences (IISER, NISER, IISc)",ug,"IISER Aptitude Test, NEST, JEE Advanced, KVPY-successor routes"
+msc_physics,M.Sc Physics / Astrophysics / Space Science,pg,"IIT JAM, JEST, CUET-PG"
+msc_chemistry,M.Sc Chemistry,pg,"IIT JAM, CUET-PG"
+msc_statistics,M.Sc Statistics / Applied Mathematics,pg,"IIT JAM, ISI admission test, CUET-PG"
+btech_space,B.Tech Aerospace / Avionics (space-focused programmes),ug,"JEE Main / JEE Advanced, institute-specific routes"
+bds,BDS (Dental Surgery),ug,NEET-UG
+bpharm,B.Pharm / Pharm.D,ug,"State CETs, NEET-UG (Pharm.D at some institutes), university tests"
+bsc_nursing,B.Sc Nursing,ug,NEET-UG or state / institute entrance tests
+bpt,BPT (Physiotherapy),ug,State / university entrance tests
+ba_psychology,"BA / B.Sc Psychology (then M.A./M.Sc, M.Phil Clinical Psychology)",ug,"CUET-UG, university tests"
+bsc_nutrition,B.Sc Nutrition / Dietetics / Food Science,ug,"CUET-UG, university tests"
+bvsc,B.V.Sc & A.H. (Veterinary Science),ug,NEET-UG
+mph,"MPH (Public Health) after a health, science or social-science degree",pg,"Institute-specific tests, CUET-PG"
+bfa,BFA (Fine Arts),ug,"University / college entrance tests, portfolio rounds"
+bdes_fashion,"B.Des / B.F.Tech Fashion, Textile or Product Design",ug,"NIFT entrance, NID DAT, UCEED, CEED"
+ba_film,"BA / B.Sc Film, Animation or Audio-Visual Production",ug,"CUET-UG, institute-specific tests and portfolios"
+ba_music,BA / B.Mus Music or Performing Arts,ug,Auditions and university tests
+ba_english,BA English / Literature / Linguistics,ug,"CUET-UG, university tests"
+ba_economics,BA / B.Sc Economics,ug,"CUET-UG, IPMAT, university tests"
+ba_political_science,BA Political Science / Public Administration / History,ug,"CUET-UG, university tests"
+bsw_msw,BSW / MSW (Social Work),ug,CUET-UG; TISSNET for MSW at TISS
+ba_sociology,BA Sociology / Development Studies,ug,"CUET-UG, university tests"
+mba_pgdm,MBA / PGDM,pg,"CAT, XAT, GMAT, CMAT and others"
+ca_route,"Chartered Accountancy (ICAI): Foundation, Intermediate, Final",ug,ICAI CA Foundation (after Class 12) or direct entry for graduates
+cs_route,Company Secretary (ICSI),ug,ICSI CSEET
+cma_route,Cost & Management Accountancy (ICMAI),ug,ICMAI Foundation
+actuarial_route,Actuarial Science (IAI exams) with Mathematics / Statistics degree,ug,"IAI ACET, then IAI professional exams"
+upsc_route,Any graduate degree + UPSC Civil Services Examination,ug,"UPSC Civil Services (Prelims, Mains, Interview)"
+judicial_route,LLB / Integrated LLB + State Judicial Services examinations,ug,"State judicial services exams (after LLB), CLAT / AILET for the LLB"
+llm,"LLM (specialisation: corporate, IP, constitutional, criminal)",pg,"CLAT-PG, AILET-PG, university tests"
+ba_journalism_pg,"PG Diploma / M.A. in Journalism (IIMC, ACJ and others)",pg,IIMC and institute-specific entrance tests
+bed_special,B.Ed (Special Education) / D.Ed (Special Education),ug,RCI-recognised institute entrance tests
+phd_academic,M.Sc / M.A. + PhD for an academic or research career,pg,"UGC NET / CSIR NET, GATE, institute tests"
+nda_cds,Defence entry: NDA (after Class 12) / CDS (after graduation),ug,"NDA exam, CDS exam, AFCAT, SSB interview"
+cpl_aviation,DGCA Commercial Pilot Licence (after Class 12 with Physics and Mathematics),ug,"DGCA ground exams, flying-school selection, Class 1 medical"
+bhm_hospitality,BHM / B.Sc Hospitality & Hotel Administration,ug,"NCHM JEE, university tests"
+bsc_sports,B.P.Ed / B.Sc Sports Science / Physical Education,ug,"University tests, fitness trials"
+bsc_data_ai,"B.Sc / B.Tech Data Science, AI & ML",ug,"CUET-UG, JEE Main, state CETs"
+bams_bhms,BAMS / BHMS / BUMS (AYUSH undergraduate degrees),ug,NEET-UG (AYUSH counselling via AACCC / state authorities)
+bsc_forestry,B.Sc Forestry,ug,"ICAR AIEEA-linked / CUET-UG, state agricultural university tests"
+btech_food_tech,B.Tech Food Technology / Food Processing,ug,"JEE Main, state CETs, university tests"
+btech_renewable,B.Tech Renewable / Energy Engineering,ug,"JEE Main, state CETs"
+bcom_hons,"B.Com (Hons) / B.Com Finance, Banking and Insurance",ug,"CUET-UG, university tests"
+bba_llb,Integrated BBA LLB / BA LLB,ug,"CLAT, AILET, SLAT, other law entrances"
+ma_psychology,"M.A. / M.Sc Psychology (Clinical, Counselling, Organisational)",pg,"CUET-PG, university and institute tests"
+md_ms,MD / MS (medical postgraduate specialisation),pg,NEET-PG
+mds,MDS (dental postgraduate specialisation),pg,NEET-MDS
+mtech_gate,"M.Tech via GATE (CS, ECE, Mechanical, Civil, Chemical and others)",pg,GATE
+msc_agriculture,M.Sc Agriculture / Horticulture / Agronomy,pg,"ICAR AIEEA-PG, university tests"
+mfa,"MFA / M.A. Fine Arts, Performing Arts or Art History",pg,"University and institute entrance tests, portfolio or audition"
+mdes,M.Des (Master of Design),pg,"CEED, NID DAT (M.Des), institute-specific tests"
+mcom_mfin,M.Com / M.Sc Finance / MFC,pg,"CUET-PG, university and institute tests"
+ma_education,M.A. Education / M.Ed,pg,"CUET-PG, university and state entrance tests"
+ma_mass_comm,M.A. Mass Communication / Media Studies,pg,"CUET-PG, IIMC and institute tests"
+mpa_ma_public_policy,MA Public Policy / Development Studies / Public Administration,pg,"CUET-PG, TISSNET, institute tests"
+msc_forensic_pg,M.Sc Forensic Science,pg,"CUET-PG, institute tests (for example NFSU)"
+ba_ballb_hons,Five-year BA LLB (Hons) at NLUs,ug,"CLAT-UG, AILET"
+poly_diploma,Polytechnic Diploma (Engineering / Technology) with lateral entry to B.Tech,ug,State polytechnic admission tests; lateral entry via state LEETs
+iti_vocational,ITI / vocational certificate and apprenticeship pathway,ug,Direct admission (merit) and NCVT / NSDC-aligned programmes; see NATS and PM Internship entries
+bsc_bed_integrated,Integrated B.Sc B.Ed / B.A. B.Ed (ITEP),ug,NCET (National Common Entrance Test) for ITEP
+bsc_ag_business,B.Sc / BBA Agribusiness Management,ug,"CUET-UG, state agricultural university tests"
+pgdm_agri,MBA / PGDM Agribusiness or Rural Management,pg,"CAT, XAT, CMAT, institute tests"
+ca_final_cma,CA / CMA professional qualification with articleship,pg,ICAI / ICMAI exams after Foundation and Intermediate
+ugc_net_jrf,UGC NET / CSIR NET (JRF and Assistant Professor eligibility),pg,"UGC NET, CSIR-UGC NET"
+phd_research,PhD (research doctorate),pg,"UGC NET JRF, CSIR NET, GATE, institute-level tests"
+integrated_ma,Integrated M.A. / BS-MS in Humanities and Social Sciences,ug,"CUET-UG, institute tests"

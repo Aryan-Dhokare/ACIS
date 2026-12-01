@@ -15,65 +15,109 @@ vi.mock("next/navigation", async () => (await import("@/test/navMock")).navModul
 beforeEach(() => { resetAuth(); resetNav(); });
 
 const dashRoutes = (over: Record<string, unknown> = {}) => ({
-  "GET /careers/portfolio": portfolio(), "GET /learning/preferences": { ...prefs, project: 0.8 }, "GET /growth/progress": { skills_tracked: 3, projects_completed: 1, projects_in_progress: 0, achievements: {} },
-  "GET /roadmaps": [], "GET /reflections/prompt": duePrompt, "GET /intelligence": emptyIntel, "GET /opportunities": emptyOpps,
-  "GET /careers/software_engineer/skill-gap": skillGap, ...over,
+  "GET /careers/portfolio": portfolio(),
+  "GET /growth/progress": { skills_tracked: 3, projects_completed: 1, projects_in_progress: 0, achievements: {} },
+  "GET /roadmaps": [],
+  "GET /careers/software_engineer/skill-gap": skillGap,
+  "GET /research/my-data": { interests: [], aptitude_results: [], career_evidence: [] },
+  "GET /timeline": { total: 0, events: [] },
+  ...over,
 });
 
 describe("dashboard", () => {
-  it("shows the stage, directions, the three models, and honest empty states", async () => {
+  it("shows the compact header, 4 KPI cards, career snapshot, and next step prompt", async () => {
     mockApi(dashRoutes());
     render(<Dashboard />);
     expect(screen.getByRole("heading", { level: 1 })).toHaveTextContent(/Asha/);
     expect(screen.getByRole("list", { name: "Your stage" })).toBeInTheDocument();
-    expect((await screen.findAllByText("Software Engineer")).length).toBeGreaterThanOrEqual(2);   // directions card and Career-model panel
-    expect(screen.getByRole("heading", { name: /Your three models/ })).toBeInTheDocument();
-    for (const name of ["Career model", "Learning model", "Growth model"]) expect(screen.getByText(name)).toBeInTheDocument();
-    expect(await screen.findByText(/ACIS only shows items it has actually retrieved/)).toBeInTheDocument();    // intelligence empty state
-    expect(await screen.findByText(/never invents opportunities or deadlines/)).toBeInTheDocument();           // opportunities empty state
-    expect(screen.getByRole("link", { name: /Open the mentor/ })).toHaveAttribute("href", "/mentor");
-  });
-  it("prompts for a reflection when one is due", async () => {
-    mockApi(dashRoutes());
-    render(<Dashboard />);
-    expect(await screen.findByText("What did you enjoy most over the last few weeks?")).toBeInTheDocument();
-    expect(screen.getByRole("link", { name: "Reflect now" })).toHaveAttribute("href", "/reflections");
-  });
-  it("shows skill progress against the primary direction", async () => {
-    mockApi(dashRoutes());
-    render(<Dashboard />);
-    expect(await screen.findByRole("progressbar", { name: "Python" })).toBeInTheDocument();
-    expect(screen.getByText("Not started")).toBeInTheDocument();
-    expect(screen.getByText("Met")).toBeInTheDocument();
+    expect(await screen.findByText("Primary career")).toBeInTheDocument();
+    expect(screen.getByText("Skills progress")).toBeInTheDocument();
+    const skillBar = await screen.findByRole("progressbar", { name: "Primary career skills met" });
+    expect(skillBar).toHaveAttribute("aria-valuenow", "1");
+    expect(skillBar).toHaveAttribute("aria-valuemax", "2");
+    expect(screen.getByText(/\/ 2 met/)).toBeInTheDocument();
+    expect(screen.getByText("Completed projects")).toBeInTheDocument();
+    expect(screen.getByText("Roadmap progress")).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Career snapshot" })).toBeInTheDocument();
+    expect(screen.getByText("Data Scientist")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Full analysis" })).toHaveAttribute("href", "/careers");
+    expect(screen.getByRole("link", { name: "Build a roadmap" })).toHaveAttribute("href", "/roadmap");
   });
   it("asks for the assessment when there is no career profile yet", async () => {
     mockApi(dashRoutes({ "GET /careers/portfolio": fail(409, "Complete the assessment first") }));
     render(<Dashboard />);
     expect(await screen.findByRole("link", { name: /start the assessment/i })).toBeInTheDocument();
   });
-  it("one failing panel does not break the rest of the page", async () => {
-    mockApi(dashRoutes({ "GET /intelligence": fail(500, undefined) }));
+  it("one failing endpoint does not break the rest of the page", async () => {
+    mockApi(dashRoutes({ "GET /timeline": fail(500, undefined) }));
     render(<Dashboard />);
     expect((await screen.findAllByText("Software Engineer")).length).toBeGreaterThan(0);
-    expect(await screen.findByText("Something went wrong on our side. Please try again.")).toBeInTheDocument();
-    expect(screen.getByRole("heading", { name: "Opportunities" })).toBeInTheDocument();
+    expect(await screen.findByText(/Your latest assessments, projects, journals/)).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Career snapshot" })).toBeInTheDocument();
+    expect(screen.getByRole("heading", { name: "Your next step" })).toBeInTheDocument();
   });
   it("gives an Explore-stage student things to try instead of a verdict", async () => {
     resetAuth({ profile: profile({ stage: "explore" }) });
-    mockApi(dashRoutes({ "GET /careers/portfolio": explorePortfolio(), "GET /careers/software_engineer/skill-gap": skillGap,
-      "GET /growth/projects/ideas": [{ id: 1, title: "Number guessing game", description: "Practise loops.", difficulty: 1, est_hours: 6, skills: ["python"], you_already_know: 0 }] }));
+    mockApi(dashRoutes({
+      "GET /careers/portfolio": explorePortfolio(),
+      "GET /careers/software_engineer/skill-gap": skillGap,
+      "GET /growth/projects/ideas": [{ id: 1, title: "Number guessing game", description: "Practise loops.", difficulty: 1, est_hours: 6, skills: ["python"], you_already_know: 0 }],
+    }));
     render(<Dashboard />);
     expect(await screen.findByText(/not a recommendation/)).toBeInTheDocument();
-    expect(await screen.findByRole("heading", { name: "Try something small" })).toBeInTheDocument();
+    expect(await screen.findByText("Try a small experiment")).toBeInTheDocument();
     expect(screen.getByText("Number guessing game")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Explore projects" })).toHaveAttribute("href", "/progress");
     expect(screen.queryByText("Primary direction")).toBeNull();
-    expect(screen.getByText(/Roadmaps begin once you are past the Explore stage/)).toBeInTheDocument();
+    expect(screen.getByText("Starts after Explore stage")).toBeInTheDocument();
   });
-  it("shows the active roadmap's progress", async () => {
-    mockApi(dashRoutes({ "GET /roadmaps": [{ id: 1, title: "Roadmap to Software Engineer", career: { slug: "software_engineer", name: "Software Engineer" }, active: true, created_at: "2026-11-01T00:00:00", progress: { done: 2, total: 8, percent: 25 } }] }));
+  it("shows the active roadmap's progress and next incomplete step", async () => {
+    mockApi(dashRoutes({
+      "GET /roadmaps": [{ id: 1, title: "Roadmap to Software Engineer", career: { slug: "software_engineer", name: "Software Engineer" }, active: true, created_at: "2026-11-01T00:00:00", progress: { done: 2, total: 8, percent: 25 } }],
+      "GET /roadmaps/1": {
+        id: 1,
+        title: "Roadmap to Software Engineer",
+        career: { slug: "software_engineer", name: "Software Engineer" },
+        active: true,
+        created_at: "2026-11-01T00:00:00",
+        progress: { done: 2, total: 8, percent: 25 },
+        items: [
+          { id: 10, position: 1, kind: "skill", ref_id: 1, title: "Python fundamentals", done: true, auto_done: true, effective_done: true },
+          { id: 11, position: 2, kind: "resource", ref_id: 2, title: "Build a REST API in FastAPI", provider: "FastAPI Docs", url: "https://fastapi.tiangolo.com", done: false, auto_done: false, effective_done: false },
+        ],
+      },
+    }));
     render(<Dashboard />);
-    expect(await screen.findByText("Roadmap to Software Engineer")).toBeInTheDocument();
+    expect(await screen.findByText("25%")).toBeInTheDocument();
     expect(screen.getByText("2 of 8 steps done")).toBeInTheDocument();
+    expect(await screen.findByText("Next resource step")).toBeInTheDocument();
+    expect(screen.getByText("Build a REST API in FastAPI")).toBeInTheDocument();
+    expect(screen.getByRole("link", { name: "Continue roadmap" })).toHaveAttribute("href", "/roadmap");
+  });
+  it("renders the interest radar and at most the latest 3 recent activities", async () => {
+    mockApi(dashRoutes({
+      "GET /research/my-data": {
+        interests: [{ domain: "technology", level: 0.9, created_at: "2026-11-01" }, { domain: "mathematics", level: 0.8, created_at: "2026-11-01" }],
+        aptitude_results: [],
+        career_evidence: [],
+      },
+      "GET /timeline": {
+        total: 4,
+        events: [
+          { type: "project", at: "2026-11-12T10:00:00", month: "2026-11", title: "Completed project: Expense tracker", detail: "", ref: null },
+          { type: "skill", at: "2026-11-10T10:00:00", month: "2026-11", title: "Practised Python", detail: "", ref: null },
+          { type: "reflection", at: "2026-11-08T10:00:00", month: "2026-11", title: "Weekly reflection", detail: "", ref: null },
+          { type: "roadmap", at: "2026-11-01T10:00:00", month: "2026-11", title: "Older hidden activity", detail: "", ref: null },
+        ],
+      },
+    }));
+    render(<Dashboard />);
+    expect(await screen.findByRole("img", { name: /Interest profile radar chart/i })).toBeInTheDocument();
+    expect(await screen.findByText("Completed project: Expense tracker")).toBeInTheDocument();
+    expect(screen.getByText("Practised Python")).toBeInTheDocument();
+    expect(screen.getByText("Weekly reflection")).toBeInTheDocument();
+    expect(screen.queryByText("Older hidden activity")).toBeNull();
+    expect(screen.getByRole("link", { name: "Full timeline" })).toHaveAttribute("href", "/timeline");
   });
 });
 
@@ -138,6 +182,21 @@ describe("career directions", () => {
     mockApi(routes({ "GET /careers/portfolio": fail(409, "Complete the assessment first") }));
     render(<CareersPage />);
     expect(await screen.findByRole("link", { name: /start the assessment/i })).toBeInTheDocument();
+  });
+  it("shows ranking indicators and career-fit factors for the selected career", async () => {
+    mockApi(routes({
+      "GET /careers/software_engineer/skill-gap": skillGap,
+      "GET /research/my-data": {
+        interests: [],
+        aptitude_results: [{ scores: { logical: 0.8, numerical: 0.7 }, created_at: "2026-11-01" }],
+        career_evidence: [{ career_id: 1, source_type: "project", direction: 1, strength: 1.0, created_at: "2026-11-01" }],
+      },
+    }));
+    render(<CareersPage />);
+    expect(await screen.findByText("#1")).toBeInTheDocument();
+    expect(await screen.findByRole("img", { name: /Supporting evidence signals by source/i })).toBeInTheDocument();
+    expect(await screen.findByRole("img", { name: /Student aptitude assessment profile/i })).toBeInTheDocument();
+    expect(await screen.findByText(/1 met · 0 in progress · 1 to start/)).toBeInTheDocument();
   });
   it("shows an error with retry if directions can't load", async () => {
     mockApi(routes({ "GET /careers/portfolio": fail(500, undefined) }));

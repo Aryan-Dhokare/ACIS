@@ -1,0 +1,5302 @@
+[
+  {
+    "slug": "software_engineer",
+    "name": "Software Engineer",
+    "description": "Designs, builds and maintains software systems and applications.",
+    "interest": {
+      "technology": 1,
+      "engineering": 0.6,
+      "mathematics": 0.4
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.5,
+      "creative": 0.3
+    },
+    "pers": {
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "programming_fundamentals": [
+        0.9,
+        3
+      ],
+      "python": [
+        0.6,
+        3
+      ],
+      "data_structures": [
+        0.9,
+        3
+      ],
+      "algorithms": [
+        0.8,
+        3
+      ],
+      "git": [
+        0.7,
+        3
+      ],
+      "sql": [
+        0.6,
+        3
+      ],
+      "web_development": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.8,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca"
+    ],
+    "pathway": "B.Tech/B.E. in Computer Science or IT (JEE Main / state CETs), or BCA followed by MCA. Build projects and a GitHub portfolio alongside."
+  },
+  {
+    "slug": "ai_ml_engineer",
+    "name": "AI / Machine Learning Engineer",
+    "description": "Builds and deploys models that learn from data.",
+    "interest": {
+      "technology": 1,
+      "mathematics": 0.8,
+      "science": 0.4
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.8,
+      "creative": 0.3
+    },
+    "pers": {
+      "openness": 0.7
+    },
+    "skills": {
+      "python": [
+        1,
+        4
+      ],
+      "statistics": [
+        0.9,
+        3
+      ],
+      "linear_algebra": [
+        0.8,
+        3
+      ],
+      "machine_learning": [
+        1,
+        4
+      ],
+      "deep_learning": [
+        0.7,
+        3
+      ],
+      "data_analysis": [
+        0.7,
+        3
+      ],
+      "git": [
+        0.5,
+        3
+      ],
+      "sql": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "msc_data"
+    ],
+    "pathway": "B.Tech in CS/AI or a maths-heavy degree, then specialise through projects, research or an M.Tech/MS."
+  },
+  {
+    "slug": "data_scientist",
+    "name": "Data Scientist",
+    "description": "Finds patterns in data and turns them into decisions.",
+    "interest": {
+      "technology": 0.8,
+      "mathematics": 0.9,
+      "business": 0.4,
+      "science": 0.4
+    },
+    "apt": {
+      "numerical": 0.9,
+      "logical": 0.7,
+      "verbal": 0.4
+    },
+    "pers": {
+      "openness": 0.6
+    },
+    "skills": {
+      "python": [
+        0.9,
+        3
+      ],
+      "statistics": [
+        1,
+        4
+      ],
+      "sql": [
+        0.8,
+        3
+      ],
+      "data_analysis": [
+        1,
+        4
+      ],
+      "data_visualization": [
+        0.8,
+        3
+      ],
+      "machine_learning": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "msc_data",
+      "bsc_stats"
+    ],
+    "pathway": "B.Sc/B.Tech in Statistics, Maths or CS; add data projects and an analytics portfolio."
+  },
+  {
+    "slug": "robotics_engineer",
+    "name": "Robotics Engineer",
+    "description": "Designs machines that sense and act, combining mechanics, electronics and software.",
+    "interest": {
+      "engineering": 1,
+      "technology": 0.7,
+      "science": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "spatial": 0.8,
+      "numerical": 0.6
+    },
+    "pers": {
+      "openness": 0.6
+    },
+    "skills": {
+      "electronics_basics": [
+        0.8,
+        3
+      ],
+      "embedded_systems": [
+        0.8,
+        3
+      ],
+      "c_cpp": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.6,
+        3
+      ],
+      "control_systems": [
+        0.8,
+        3
+      ],
+      "ros": [
+        0.7,
+        3
+      ],
+      "mechanics": [
+        0.6,
+        3
+      ],
+      "cad": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_ece",
+      "btech_mech"
+    ],
+    "pathway": "B.Tech in Mechatronics, ECE, Mechanical or CS; join a robotics club and build hardware projects."
+  },
+  {
+    "slug": "electronics_embedded",
+    "name": "Electronics & Embedded Engineer",
+    "description": "Designs circuits and the firmware that runs on devices.",
+    "interest": {
+      "engineering": 1,
+      "technology": 0.6,
+      "science": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.7,
+      "spatial": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "electronics_basics": [
+        1,
+        4
+      ],
+      "embedded_systems": [
+        0.9,
+        3
+      ],
+      "c_cpp": [
+        0.8,
+        3
+      ],
+      "problem_solving": [
+        0.6,
+        3
+      ],
+      "control_systems": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_ece"
+    ],
+    "pathway": "B.Tech/Diploma in Electronics (ECE/EEE); learn microcontrollers early through hobby builds."
+  },
+  {
+    "slug": "mechanical_engineer",
+    "name": "Mechanical Engineer",
+    "description": "Designs and improves machines, vehicles and industrial systems.",
+    "interest": {
+      "engineering": 1,
+      "science": 0.6,
+      "mathematics": 0.5
+    },
+    "apt": {
+      "spatial": 0.8,
+      "numerical": 0.7,
+      "logical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "mechanics": [
+        1,
+        4
+      ],
+      "cad": [
+        0.9,
+        3
+      ],
+      "calculus": [
+        0.6,
+        3
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "teamwork": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_mech"
+    ],
+    "pathway": "B.Tech/Diploma in Mechanical Engineering (JEE Main / state CETs)."
+  },
+  {
+    "slug": "ux_designer",
+    "name": "UI / UX Designer",
+    "description": "Shapes how digital products look, feel and work for people.",
+    "interest": {
+      "arts_design": 1,
+      "technology": 0.5,
+      "social_impact": 0.3,
+      "writing_media": 0.2
+    },
+    "apt": {
+      "creative": 0.9,
+      "spatial": 0.6,
+      "verbal": 0.5
+    },
+    "pers": {
+      "openness": 0.8,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "design_thinking": [
+        0.9,
+        3
+      ],
+      "figma": [
+        0.9,
+        3
+      ],
+      "user_research": [
+        0.8,
+        3
+      ],
+      "visual_design": [
+        0.8,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "web_development": [
+        0.3,
+        2
+      ]
+    },
+    "degrees": [
+      "bdes",
+      "btech_cs"
+    ],
+    "pathway": "B.Des (UCEED/NID DAT/other design entrances) or any degree plus a strong design portfolio."
+  },
+  {
+    "slug": "doctor",
+    "name": "Doctor (MBBS)",
+    "description": "Diagnoses and treats illness; long training route via medical entrance.",
+    "interest": {
+      "healthcare": 1,
+      "science": 0.8,
+      "social_impact": 0.5
+    },
+    "apt": {
+      "verbal": 0.6,
+      "logical": 0.6,
+      "numerical": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "biology_basics": [
+        1,
+        4
+      ],
+      "clinical_basics": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "mbbs"
+    ],
+    "pathway": "Class 12 with PCB, then NEET-UG for MBBS; further specialisation through NEET-PG."
+  },
+  {
+    "slug": "biotech_researcher",
+    "name": "Biotechnology Researcher",
+    "description": "Studies living systems to develop medicines, crops and diagnostics.",
+    "interest": {
+      "science": 1,
+      "healthcare": 0.6,
+      "technology": 0.3
+    },
+    "apt": {
+      "logical": 0.7,
+      "verbal": 0.6,
+      "numerical": 0.6
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "biology_basics": [
+        1,
+        4
+      ],
+      "lab_techniques": [
+        0.9,
+        3
+      ],
+      "research_methods": [
+        0.8,
+        3
+      ],
+      "bioinformatics": [
+        0.5,
+        2
+      ],
+      "statistics": [
+        0.5,
+        3
+      ],
+      "writing": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_biotech"
+    ],
+    "pathway": "B.Sc/B.Tech Biotechnology, then M.Sc/PhD; research internships matter."
+  },
+  {
+    "slug": "chartered_accountant",
+    "name": "Chartered Accountant",
+    "description": "Handles auditing, taxation and financial reporting.",
+    "interest": {
+      "business": 1,
+      "mathematics": 0.6,
+      "law_governance": 0.3
+    },
+    "apt": {
+      "numerical": 0.9,
+      "logical": 0.6,
+      "verbal": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.9
+    },
+    "skills": {
+      "accounting": [
+        1,
+        4
+      ],
+      "financial_analysis": [
+        0.8,
+        3
+      ],
+      "critical_thinking": [
+        0.5,
+        3
+      ],
+      "communication": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bcom_ca"
+    ],
+    "pathway": "ICAI route: Foundation/Intermediate/Final with articleship; commerce background helps."
+  },
+  {
+    "slug": "business_analyst",
+    "name": "Business / Management Analyst",
+    "description": "Uses data and strategy to improve how organisations run.",
+    "interest": {
+      "business": 1,
+      "technology": 0.4,
+      "mathematics": 0.5,
+      "social_impact": 0.2
+    },
+    "apt": {
+      "verbal": 0.7,
+      "numerical": 0.7,
+      "logical": 0.7
+    },
+    "pers": {
+      "extraversion": 0.6
+    },
+    "skills": {
+      "business_strategy": [
+        0.8,
+        3
+      ],
+      "data_analysis": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.9,
+        3
+      ],
+      "financial_analysis": [
+        0.6,
+        3
+      ],
+      "sql": [
+        0.4,
+        2
+      ],
+      "critical_thinking": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "bba",
+      "btech_cs"
+    ],
+    "pathway": "BBA/B.Com/B.Tech then MBA (CAT/other) or direct analyst roles."
+  },
+  {
+    "slug": "entrepreneur",
+    "name": "Entrepreneur / Startup Founder",
+    "description": "Builds new products or businesses and takes the risks that come with it.",
+    "interest": {
+      "business": 1,
+      "technology": 0.4,
+      "social_impact": 0.4
+    },
+    "apt": {
+      "creative": 0.7,
+      "verbal": 0.7,
+      "logical": 0.6
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "openness": 0.7
+    },
+    "skills": {
+      "entrepreneurship": [
+        1,
+        3
+      ],
+      "business_strategy": [
+        0.8,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "public_speaking": [
+        0.5,
+        3
+      ],
+      "financial_analysis": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bba"
+    ],
+    "pathway": "No fixed route: build small ventures early, learn from incubators and mentors."
+  },
+  {
+    "slug": "lawyer",
+    "name": "Lawyer",
+    "description": "Advises and represents people and organisations in legal matters.",
+    "interest": {
+      "law_governance": 1,
+      "writing_media": 0.6,
+      "social_impact": 0.5
+    },
+    "apt": {
+      "verbal": 0.9,
+      "logical": 0.7
+    },
+    "pers": {
+      "extraversion": 0.5,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "legal_reasoning": [
+        1,
+        4
+      ],
+      "writing": [
+        0.8,
+        3
+      ],
+      "public_speaking": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "research_methods": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "llb"
+    ],
+    "pathway": "5-year integrated LLB (CLAT/other law entrances) or LLB after graduation."
+  },
+  {
+    "slug": "journalist",
+    "name": "Journalist / Media Professional",
+    "description": "Researches and tells stories across print, digital and broadcast media.",
+    "interest": {
+      "writing_media": 1,
+      "social_impact": 0.6,
+      "law_governance": 0.3
+    },
+    "apt": {
+      "verbal": 0.9,
+      "creative": 0.6
+    },
+    "pers": {
+      "openness": 0.7,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "writing": [
+        1,
+        4
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "research_methods": [
+        0.6,
+        3
+      ],
+      "critical_thinking": [
+        0.7,
+        3
+      ],
+      "public_speaking": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_media"
+    ],
+    "pathway": "BA/BJMC in Journalism and Mass Communication; build a published portfolio early."
+  },
+  {
+    "slug": "teacher_educator",
+    "name": "Teacher / Educator",
+    "description": "Helps others learn, in schools, colleges or online.",
+    "interest": {
+      "social_impact": 1,
+      "writing_media": 0.4,
+      "science": 0.3
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.5
+    },
+    "pers": {
+      "agreeableness": 0.8
+    },
+    "skills": {
+      "communication": [
+        0.9,
+        3
+      ],
+      "public_speaking": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.5,
+        3
+      ],
+      "writing": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bed"
+    ],
+    "pathway": "Graduation in a subject plus B.Ed; TET/CTET for school teaching, NET for college roles."
+  },
+  {
+    "slug": "cybersecurity_analyst",
+    "name": "Cybersecurity Analyst",
+    "description": "Protects systems and data from attacks.",
+    "interest": {
+      "technology": 1,
+      "engineering": 0.4,
+      "law_governance": 0.2
+    },
+    "apt": {
+      "logical": 0.9,
+      "numerical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "networking_basics": [
+        0.9,
+        3
+      ],
+      "security_fundamentals": [
+        1,
+        3
+      ],
+      "programming_fundamentals": [
+        0.6,
+        3
+      ],
+      "python": [
+        0.5,
+        3
+      ],
+      "problem_solving": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_cs"
+    ],
+    "pathway": "B.Tech in CS/IT; add networking and security certifications and practise on legal labs."
+  },
+  {
+    "slug": "full_stack_developer",
+    "name": "Full-Stack Web Developer",
+    "description": "Builds both the visible parts of websites and the servers, databases and APIs behind them.",
+    "interest": {
+      "technology": 1,
+      "engineering": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "creative": 0.4,
+      "verbal": 0.3
+    },
+    "pers": {
+      "conscientiousness": 0.6,
+      "openness": 0.4
+    },
+    "skills": {
+      "programming_fundamentals": [
+        0.8,
+        3
+      ],
+      "javascript": [
+        0.9,
+        3
+      ],
+      "typescript": [
+        0.5,
+        2
+      ],
+      "react": [
+        0.8,
+        3
+      ],
+      "nodejs_backend": [
+        0.8,
+        3
+      ],
+      "sql": [
+        0.7,
+        3
+      ],
+      "api_design": [
+        0.6,
+        2
+      ],
+      "git": [
+        0.7,
+        3
+      ],
+      "web_development": [
+        0.9,
+        3
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "software_testing": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca",
+      "bsc_data_ai"
+    ],
+    "pathway": "B.Tech/B.E. in CS/IT or BCA→MCA, but many developers are self-taught: build and publish several full projects, contribute to open source, and apply for internships."
+  },
+  {
+    "slug": "mobile_app_developer",
+    "name": "Mobile App Developer",
+    "description": "Builds Android and iOS apps that people use on their phones.",
+    "interest": {
+      "technology": 1,
+      "engineering": 0.4,
+      "arts_design": 0.3
+    },
+    "apt": {
+      "logical": 0.7,
+      "spatial": 0.4,
+      "creative": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.6,
+      "openness": 0.4
+    },
+    "skills": {
+      "programming_fundamentals": [
+        0.8,
+        3
+      ],
+      "mobile_development": [
+        0.95,
+        3
+      ],
+      "javascript": [
+        0.5,
+        2
+      ],
+      "api_design": [
+        0.5,
+        2
+      ],
+      "git": [
+        0.7,
+        3
+      ],
+      "figma": [
+        0.4,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "data_structures": [
+        0.6,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca"
+    ],
+    "pathway": "CS/IT degree or BCA→MCA; learn Kotlin/Flutter/React Native, publish an app, and build a portfolio of working apps."
+  },
+  {
+    "slug": "cloud_devops_engineer",
+    "name": "Cloud & DevOps Engineer",
+    "description": "Runs the infrastructure and automation that keep software available, secure and fast to release.",
+    "interest": {
+      "technology": 1,
+      "engineering": 0.6
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.5
+    },
+    "skills": {
+      "linux": [
+        0.9,
+        3
+      ],
+      "cloud_computing": [
+        0.9,
+        3
+      ],
+      "devops_ci_cd": [
+        0.9,
+        3
+      ],
+      "networking_basics": [
+        0.7,
+        3
+      ],
+      "git": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.6,
+        2
+      ],
+      "security_fundamentals": [
+        0.5,
+        2
+      ],
+      "system_design": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "operating_systems": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca"
+    ],
+    "pathway": "CS/IT degree or BCA→MCA; get comfortable with Linux, build a deployment pipeline for your own project, and use free cloud-provider training to prepare for entry-level cloud certifications."
+  },
+  {
+    "slug": "data_engineer",
+    "name": "Data Engineer",
+    "description": "Builds the pipelines and databases that deliver clean, reliable data to analysts and machine-learning teams.",
+    "interest": {
+      "technology": 1,
+      "mathematics": 0.5,
+      "engineering": 0.4
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "python": [
+        0.8,
+        3
+      ],
+      "sql": [
+        0.95,
+        3
+      ],
+      "data_engineering": [
+        0.9,
+        3
+      ],
+      "cloud_computing": [
+        0.6,
+        2
+      ],
+      "linux": [
+        0.5,
+        2
+      ],
+      "data_structures": [
+        0.6,
+        2
+      ],
+      "git": [
+        0.6,
+        3
+      ],
+      "system_design": [
+        0.6,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca",
+      "msc_data",
+      "bsc_data_ai"
+    ],
+    "pathway": "CS/IT/Data Science degree; master SQL and Python, build an end-to-end pipeline project, then learn a cloud data stack."
+  },
+  {
+    "slug": "game_developer",
+    "name": "Game Developer",
+    "description": "Programs the mechanics, graphics and tools that make video games work.",
+    "interest": {
+      "technology": 1,
+      "arts_design": 0.6,
+      "engineering": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "spatial": 0.6,
+      "creative": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.6,
+      "openness": 0.6
+    },
+    "skills": {
+      "programming_fundamentals": [
+        0.8,
+        3
+      ],
+      "c_cpp": [
+        0.7,
+        3
+      ],
+      "game_development": [
+        0.95,
+        3
+      ],
+      "three_d_modelling": [
+        0.4,
+        2
+      ],
+      "linear_algebra": [
+        0.5,
+        2
+      ],
+      "algorithms": [
+        0.6,
+        2
+      ],
+      "git": [
+        0.6,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bca_mca",
+      "ba_film"
+    ],
+    "pathway": "CS degree or a game-design programme; build and publish small games in Unity or Godot, join game jams, and keep a playable portfolio."
+  },
+  {
+    "slug": "vlsi_design_engineer",
+    "name": "VLSI / Chip Design Engineer",
+    "description": "Designs and verifies the integrated circuits found inside phones, cars and computers.",
+    "interest": {
+      "engineering": 1,
+      "technology": 0.6,
+      "science": 0.4
+    },
+    "apt": {
+      "logical": 0.9,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.6
+    },
+    "skills": {
+      "digital_logic": [
+        0.95,
+        3
+      ],
+      "vlsi_design": [
+        0.9,
+        3
+      ],
+      "circuit_analysis": [
+        0.8,
+        3
+      ],
+      "computer_architecture": [
+        0.7,
+        2
+      ],
+      "electronics_basics": [
+        0.8,
+        3
+      ],
+      "c_cpp": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_ece",
+      "mtech_vlsi"
+    ],
+    "pathway": "B.Tech/B.E. in ECE/EEE, ideally followed by M.Tech VLSI/Embedded via GATE; learn digital design and a hardware description language through open courses and lab projects."
+  },
+  {
+    "slug": "product_manager",
+    "name": "Product Manager",
+    "description": "Decides what a product should do next by combining user needs, business goals and engineering reality.",
+    "interest": {
+      "business": 0.8,
+      "technology": 0.7,
+      "social_impact": 0.3
+    },
+    "apt": {
+      "logical": 0.6,
+      "verbal": 0.6,
+      "creative": 0.5
+    },
+    "pers": {
+      "extraversion": 0.6,
+      "openness": 0.6,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "product_management": [
+        0.95,
+        3
+      ],
+      "user_research": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "data_analysis": [
+        0.6,
+        2
+      ],
+      "business_strategy": [
+        0.6,
+        2
+      ],
+      "project_management": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "leadership": [
+        0.6,
+        2
+      ],
+      "adaptability": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_cs",
+      "bba",
+      "mba_pgdm"
+    ],
+    "pathway": "Usually reached after 2–4 years in engineering, design, analytics or business roles; MBA/PGDM is common but optional. Build a product case study or ship a small product to show judgement."
+  },
+  {
+    "slug": "civil_engineer",
+    "name": "Civil Engineer",
+    "description": "Plans, designs and supervises roads, bridges, buildings, water systems and other infrastructure.",
+    "interest": {
+      "engineering": 1,
+      "science": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "spatial": 0.8,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.5
+    },
+    "skills": {
+      "structural_analysis": [
+        0.9,
+        3
+      ],
+      "mechanics": [
+        0.7,
+        3
+      ],
+      "surveying_gis": [
+        0.7,
+        2
+      ],
+      "cad": [
+        0.7,
+        3
+      ],
+      "materials_science": [
+        0.6,
+        2
+      ],
+      "fluid_mechanics": [
+        0.6,
+        2
+      ],
+      "project_management": [
+        0.6,
+        2
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_civil"
+    ],
+    "pathway": "B.Tech/B.E. in Civil Engineering (JEE Main / state CETs). Do site internships, learn CAD and structural software, and consider GATE for M.Tech or public-sector routes."
+  },
+  {
+    "slug": "electrical_engineer",
+    "name": "Electrical Engineer",
+    "description": "Designs and maintains electrical systems for power generation, distribution, machines and electronics.",
+    "interest": {
+      "engineering": 1,
+      "science": 0.5
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "circuit_analysis": [
+        0.9,
+        3
+      ],
+      "power_systems": [
+        0.8,
+        3
+      ],
+      "electronics_basics": [
+        0.7,
+        3
+      ],
+      "control_systems": [
+        0.6,
+        2
+      ],
+      "mechanics": [
+        0.3,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "teamwork": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_electrical"
+    ],
+    "pathway": "B.Tech/B.E. in Electrical/EEE (JEE Main / state CETs); do internships at power or manufacturing companies and consider GATE for M.Tech or PSU routes."
+  },
+  {
+    "slug": "chemical_engineer",
+    "name": "Chemical Engineer",
+    "description": "Designs and runs processes that turn raw materials into fuels, medicines, plastics, food and other products.",
+    "interest": {
+      "engineering": 0.9,
+      "science": 0.8
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "chemical_process": [
+        0.95,
+        3
+      ],
+      "thermodynamics": [
+        0.8,
+        3
+      ],
+      "fluid_mechanics": [
+        0.7,
+        3
+      ],
+      "chemistry_fundamentals": [
+        0.7,
+        3
+      ],
+      "materials_science": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "teamwork": [
+        0.5,
+        3
+      ],
+      "manufacturing": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_chemical"
+    ],
+    "pathway": "B.Tech/B.E. in Chemical Engineering (JEE Main / state CETs); plant internships matter, and GATE opens M.Tech and PSU routes."
+  },
+  {
+    "slug": "aerospace_engineer",
+    "name": "Aerospace Engineer",
+    "description": "Designs aircraft, drones, rockets and the systems that fly in them.",
+    "interest": {
+      "engineering": 1,
+      "science": 0.7,
+      "mathematics": 0.5
+    },
+    "apt": {
+      "logical": 0.8,
+      "numerical": 0.8,
+      "spatial": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.6
+    },
+    "skills": {
+      "aerodynamics": [
+        0.95,
+        3
+      ],
+      "mechanics": [
+        0.8,
+        3
+      ],
+      "thermodynamics": [
+        0.6,
+        3
+      ],
+      "fluid_mechanics": [
+        0.7,
+        3
+      ],
+      "control_systems": [
+        0.6,
+        2
+      ],
+      "cad": [
+        0.6,
+        3
+      ],
+      "calculus": [
+        0.6,
+        3
+      ],
+      "problem_solving": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_aerospace",
+      "btech_mech"
+    ],
+    "pathway": "B.Tech in Aerospace (JEE Main/Advanced) or Mechanical; join aero-modelling or drone clubs, and look at ISRO/DRDO/HAL and private aerospace internships."
+  },
+  {
+    "slug": "biomedical_engineer",
+    "name": "Biomedical Engineer",
+    "description": "Designs medical devices, diagnostic tools and healthcare technology.",
+    "interest": {
+      "engineering": 0.8,
+      "healthcare": 0.6,
+      "science": 0.6
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.5,
+      "spatial": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "emotional_stability": 0.6
+    },
+    "skills": {
+      "electronics_basics": [
+        0.7,
+        3
+      ],
+      "anatomy_physiology": [
+        0.6,
+        2
+      ],
+      "signal_processing": [
+        0.6,
+        2
+      ],
+      "materials_science": [
+        0.5,
+        2
+      ],
+      "cad": [
+        0.5,
+        2
+      ],
+      "programming_fundamentals": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "research_methods": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_biomedical",
+      "btech_ece"
+    ],
+    "pathway": "B.Tech in Biomedical Engineering or ECE, often with an M.Tech; hospital or device-company internships and clinical exposure help."
+  },
+  {
+    "slug": "environmental_engineer",
+    "name": "Environmental Engineer",
+    "description": "Designs systems that treat water and waste, reduce pollution and make projects more sustainable.",
+    "interest": {
+      "engineering": 0.8,
+      "science": 0.8,
+      "social_impact": 0.5
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "agreeableness": 0.5
+    },
+    "skills": {
+      "ecology": [
+        0.7,
+        3
+      ],
+      "chemistry_fundamentals": [
+        0.6,
+        2
+      ],
+      "fluid_mechanics": [
+        0.5,
+        2
+      ],
+      "surveying_gis": [
+        0.6,
+        2
+      ],
+      "research_methods": [
+        0.5,
+        2
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_environmental",
+      "btech_civil",
+      "btech_chemical"
+    ],
+    "pathway": "B.Tech in Environmental/Civil/Chemical Engineering, or B.Sc Environmental Science followed by M.Tech; internships with pollution-control, water or consulting organisations."
+  },
+  {
+    "slug": "architect",
+    "name": "Architect",
+    "description": "Designs buildings and spaces that are safe, functional and beautiful.",
+    "interest": {
+      "arts_design": 0.9,
+      "engineering": 0.7
+    },
+    "apt": {
+      "spatial": 0.9,
+      "creative": 0.8,
+      "logical": 0.5
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "architectural_design": [
+        0.95,
+        3
+      ],
+      "cad": [
+        0.7,
+        3
+      ],
+      "three_d_modelling": [
+        0.6,
+        3
+      ],
+      "mechanics": [
+        0.4,
+        2
+      ],
+      "structural_analysis": [
+        0.4,
+        2
+      ],
+      "visual_design": [
+        0.5,
+        2
+      ],
+      "communication": [
+        0.5,
+        3
+      ],
+      "project_management": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "barch"
+    ],
+    "pathway": "B.Arch (5 years) after Class 12 through NATA or JEE Main Paper 2, then registration with the Council of Architecture; build a sketch and design portfolio and intern with architecture firms."
+  },
+  {
+    "slug": "physicist_researcher",
+    "name": "Physicist / Physical Scientist",
+    "description": "Studies matter, energy and the universe through theory, experiments and computation.",
+    "interest": {
+      "science": 1,
+      "mathematics": 0.8
+    },
+    "apt": {
+      "logical": 0.9,
+      "numerical": 0.8
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "physics_fundamentals": [
+        0.95,
+        3
+      ],
+      "calculus": [
+        0.8,
+        3
+      ],
+      "linear_algebra": [
+        0.6,
+        3
+      ],
+      "research_methods": [
+        0.8,
+        3
+      ],
+      "python": [
+        0.5,
+        2
+      ],
+      "scientific_writing": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_physics",
+      "bs_ms_science",
+      "msc_physics",
+      "phd_academic"
+    ],
+    "pathway": "B.Sc Physics or integrated BS-MS (IISER/NISER via IISER Aptitude Test), then M.Sc/PhD. Research internships at national institutes and early lab exposure matter most."
+  },
+  {
+    "slug": "chemist",
+    "name": "Chemist / Chemical Scientist",
+    "description": "Investigates and creates substances, and tests materials and products in labs.",
+    "interest": {
+      "science": 1,
+      "healthcare": 0.3
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.6
+    },
+    "skills": {
+      "chemistry_fundamentals": [
+        0.95,
+        3
+      ],
+      "analytical_chemistry": [
+        0.8,
+        3
+      ],
+      "lab_techniques": [
+        0.8,
+        3
+      ],
+      "research_methods": [
+        0.7,
+        3
+      ],
+      "scientific_writing": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_chemistry",
+      "bs_ms_science",
+      "msc_chemistry",
+      "phd_academic"
+    ],
+    "pathway": "B.Sc Chemistry or BS-MS, then M.Sc (IIT JAM / CUET-PG) and optionally PhD; industry labs in pharma, materials and quality control also hire at B.Sc/M.Sc level."
+  },
+  {
+    "slug": "statistician",
+    "name": "Statistician / Mathematician",
+    "description": "Uses mathematics and statistics to model uncertainty, test ideas and support decisions.",
+    "interest": {
+      "mathematics": 1,
+      "science": 0.5,
+      "technology": 0.4
+    },
+    "apt": {
+      "logical": 0.9,
+      "numerical": 0.95
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "statistics": [
+        0.95,
+        3
+      ],
+      "probability": [
+        0.9,
+        3
+      ],
+      "calculus": [
+        0.7,
+        3
+      ],
+      "linear_algebra": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.6,
+        2
+      ],
+      "data_analysis": [
+        0.7,
+        3
+      ],
+      "research_methods": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "discrete_math": [
+        0.4,
+        2
+      ],
+      "optimization": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_math",
+      "bsc_stats",
+      "msc_statistics",
+      "phd_academic"
+    ],
+    "pathway": "B.Sc Mathematics/Statistics, then M.Sc (IIT JAM, ISI tests, CUET-PG). Learn programming for statistics early and practise with real datasets."
+  },
+  {
+    "slug": "environmental_scientist",
+    "name": "Environmental Scientist",
+    "description": "Studies ecosystems, climate and pollution and advises on protecting them.",
+    "interest": {
+      "science": 1,
+      "social_impact": 0.6
+    },
+    "apt": {
+      "logical": 0.6,
+      "verbal": 0.3
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "ecology": [
+        0.9,
+        3
+      ],
+      "field_research": [
+        0.8,
+        3
+      ],
+      "data_analysis": [
+        0.6,
+        2
+      ],
+      "remote_sensing": [
+        0.5,
+        2
+      ],
+      "research_methods": [
+        0.7,
+        3
+      ],
+      "scientific_writing": [
+        0.5,
+        2
+      ],
+      "public_policy": [
+        0.3,
+        2
+      ],
+      "geology": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_environmental",
+      "bs_ms_science",
+      "phd_academic",
+      "bsc_geology"
+    ],
+    "pathway": "B.Sc Environmental Science/Ecology/Geology, then M.Sc and possibly PhD; field internships with research institutes, NGOs or consultancies are important."
+  },
+  {
+    "slug": "agricultural_scientist",
+    "name": "Agricultural Scientist",
+    "description": "Improves crops, soil, farming methods and food systems.",
+    "interest": {
+      "science": 1,
+      "social_impact": 0.5,
+      "business": 0.2
+    },
+    "apt": {
+      "logical": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "agreeableness": 0.5
+    },
+    "skills": {
+      "agronomy": [
+        0.95,
+        3
+      ],
+      "biology_basics": [
+        0.7,
+        3
+      ],
+      "genetics": [
+        0.5,
+        2
+      ],
+      "field_research": [
+        0.7,
+        3
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "research_methods": [
+        0.6,
+        2
+      ],
+      "ecology": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_agriculture",
+      "bsc_life_sciences",
+      "phd_academic"
+    ],
+    "pathway": "B.Sc Agriculture/Horticulture (ICAR admissions via CUET-UG), then M.Sc and PhD; agricultural universities and research institutes are the main employers."
+  },
+  {
+    "slug": "space_scientist",
+    "name": "Space Scientist",
+    "description": "Studies planets, stars and space environments, or builds the instruments and software used to do so.",
+    "interest": {
+      "science": 1,
+      "engineering": 0.6,
+      "mathematics": 0.7
+    },
+    "apt": {
+      "logical": 0.9,
+      "numerical": 0.85,
+      "spatial": 0.6
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "astronomy": [
+        0.9,
+        3
+      ],
+      "physics_fundamentals": [
+        0.9,
+        3
+      ],
+      "calculus": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.7,
+        3
+      ],
+      "data_analysis": [
+        0.6,
+        2
+      ],
+      "research_methods": [
+        0.7,
+        3
+      ],
+      "scientific_writing": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_physics",
+      "msc_physics",
+      "btech_space",
+      "phd_academic"
+    ],
+    "pathway": "Physics/Astrophysics degrees (B.Sc, BS-MS, or space-focused B.Tech), then M.Sc (IIT JAM/JEST) and PhD; ISRO, research institutes and universities are main routes."
+  },
+  {
+    "slug": "forensic_scientist",
+    "name": "Forensic Scientist",
+    "description": "Examines physical, chemical and digital evidence to help solve crimes.",
+    "interest": {
+      "science": 1,
+      "law_governance": 0.5
+    },
+    "apt": {
+      "logical": 0.7,
+      "verbal": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "forensic_analysis": [
+        0.95,
+        3
+      ],
+      "chemistry_fundamentals": [
+        0.6,
+        2
+      ],
+      "biology_basics": [
+        0.6,
+        2
+      ],
+      "lab_techniques": [
+        0.7,
+        3
+      ],
+      "legal_reasoning": [
+        0.4,
+        2
+      ],
+      "scientific_writing": [
+        0.5,
+        2
+      ],
+      "critical_thinking": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_forensic",
+      "bsc_biotech",
+      "msc_chemistry"
+    ],
+    "pathway": "B.Sc/M.Sc Forensic Science (or Chemistry/Biology followed by a forensic M.Sc); state and central forensic labs, and private labs recruit through their own exams."
+  },
+  {
+    "slug": "dentist",
+    "name": "Dentist",
+    "description": "Diagnoses and treats problems of the teeth, gums and mouth.",
+    "interest": {
+      "healthcare": 1,
+      "science": 0.6
+    },
+    "apt": {
+      "spatial": 0.6,
+      "logical": 0.5,
+      "numerical": 0.3
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "agreeableness": 0.6,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "dental_science": [
+        0.95,
+        3
+      ],
+      "anatomy_physiology": [
+        0.7,
+        3
+      ],
+      "patient_communication": [
+        0.7,
+        3
+      ],
+      "clinical_basics": [
+        0.6,
+        2
+      ],
+      "medical_ethics": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bds"
+    ],
+    "pathway": "BDS after Class 12 with PCB (NEET-UG), then optional MDS (NEET-MDS) or practice."
+  },
+  {
+    "slug": "pharmacist",
+    "name": "Pharmacist / Pharmaceutical Scientist",
+    "description": "Prepares and advises on medicines, or researches and tests new drugs.",
+    "interest": {
+      "healthcare": 0.8,
+      "science": 0.9
+    },
+    "apt": {
+      "logical": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.9
+    },
+    "skills": {
+      "pharmacology": [
+        0.9,
+        3
+      ],
+      "chemistry_fundamentals": [
+        0.7,
+        3
+      ],
+      "patient_communication": [
+        0.5,
+        2
+      ],
+      "lab_techniques": [
+        0.6,
+        2
+      ],
+      "medical_ethics": [
+        0.5,
+        2
+      ],
+      "research_methods": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bpharm",
+      "bsc_biotech"
+    ],
+    "pathway": "B.Pharm or Pharm.D (state CETs/university routes), then M.Pharm (GPAT) or industry roles in quality, regulatory affairs and research; pharmacist registration is needed to practise."
+  },
+  {
+    "slug": "nurse",
+    "name": "Nurse",
+    "description": "Cares for patients, supports doctors and teaches patients and families about health.",
+    "interest": {
+      "healthcare": 1,
+      "social_impact": 0.6
+    },
+    "apt": {
+      "verbal": 0.5,
+      "logical": 0.4
+    },
+    "pers": {
+      "agreeableness": 0.9,
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.8
+    },
+    "skills": {
+      "nursing_care": [
+        0.95,
+        3
+      ],
+      "patient_communication": [
+        0.9,
+        3
+      ],
+      "anatomy_physiology": [
+        0.6,
+        2
+      ],
+      "clinical_basics": [
+        0.6,
+        2
+      ],
+      "empathy": [
+        0.8,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ],
+      "first_aid": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_nursing"
+    ],
+    "pathway": "B.Sc Nursing (NEET-UG or state/institute entrance tests) and registration with the State Nursing Council; hospital training is part of the course, and M.Sc Nursing or specialisations follow."
+  },
+  {
+    "slug": "physiotherapist",
+    "name": "Physiotherapist",
+    "description": "Helps people recover movement and manage pain after injury, surgery or illness.",
+    "interest": {
+      "healthcare": 1,
+      "science": 0.5
+    },
+    "apt": {
+      "spatial": 0.5,
+      "logical": 0.4
+    },
+    "pers": {
+      "agreeableness": 0.8,
+      "conscientiousness": 0.7,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "physiotherapy": [
+        0.95,
+        3
+      ],
+      "anatomy_physiology": [
+        0.8,
+        3
+      ],
+      "patient_communication": [
+        0.7,
+        3
+      ],
+      "empathy": [
+        0.6,
+        3
+      ],
+      "sports_science": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bpt"
+    ],
+    "pathway": "BPT (4.5 years plus internship) through state/university entrances, then optional MPT; work in hospitals, clinics, sports teams or private practice."
+  },
+  {
+    "slug": "clinical_psychologist",
+    "name": "Psychologist / Clinical Psychologist",
+    "description": "Assesses and supports people's mental health through evidence-based therapy and counselling.",
+    "interest": {
+      "healthcare": 0.8,
+      "social_impact": 0.9,
+      "science": 0.4
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.5
+    },
+    "pers": {
+      "agreeableness": 0.8,
+      "emotional_stability": 0.8,
+      "openness": 0.7
+    },
+    "skills": {
+      "psychology_fundamentals": [
+        0.95,
+        3
+      ],
+      "counselling": [
+        0.9,
+        3
+      ],
+      "empathy": [
+        0.9,
+        3
+      ],
+      "research_methods": [
+        0.6,
+        2
+      ],
+      "patient_communication": [
+        0.7,
+        3
+      ],
+      "medical_ethics": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_psychology",
+      "phd_academic"
+    ],
+    "pathway": "BA/B.Sc Psychology, then M.A./M.Sc Psychology; clinical practice usually needs an RCI-recognised M.Phil/PG in Clinical Psychology. Counselling roles in schools and NGOs are other routes."
+  },
+  {
+    "slug": "nutritionist_dietitian",
+    "name": "Nutritionist / Dietitian",
+    "description": "Plans diets and advises people and institutions on food, health and disease prevention.",
+    "interest": {
+      "healthcare": 0.9,
+      "science": 0.6
+    },
+    "apt": {
+      "verbal": 0.5,
+      "logical": 0.4
+    },
+    "pers": {
+      "agreeableness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "nutrition_science": [
+        0.95,
+        3
+      ],
+      "anatomy_physiology": [
+        0.6,
+        2
+      ],
+      "patient_communication": [
+        0.7,
+        3
+      ],
+      "counselling": [
+        0.5,
+        2
+      ],
+      "research_methods": [
+        0.4,
+        2
+      ],
+      "biology_basics": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_nutrition"
+    ],
+    "pathway": "B.Sc Nutrition/Dietetics/Food Science, then M.Sc and a clinical internship; roles in hospitals, sports, food companies and public-health programmes."
+  },
+  {
+    "slug": "veterinarian",
+    "name": "Veterinarian",
+    "description": "Diagnoses and treats illness in pets, farm animals and wildlife.",
+    "interest": {
+      "healthcare": 0.9,
+      "science": 0.8
+    },
+    "apt": {
+      "logical": 0.5,
+      "spatial": 0.4
+    },
+    "pers": {
+      "agreeableness": 0.7,
+      "emotional_stability": 0.7,
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "veterinary_science": [
+        0.95,
+        3
+      ],
+      "biology_basics": [
+        0.7,
+        3
+      ],
+      "anatomy_physiology": [
+        0.7,
+        3
+      ],
+      "clinical_basics": [
+        0.5,
+        2
+      ],
+      "patient_communication": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bvsc"
+    ],
+    "pathway": "B.V.Sc & A.H. after Class 12 with PCB (NEET-UG), then optional M.V.Sc; clinic, livestock-health, research and government roles."
+  },
+  {
+    "slug": "public_health_professional",
+    "name": "Public Health Professional",
+    "description": "Works to prevent disease and improve health for whole communities through programmes, data and policy.",
+    "interest": {
+      "healthcare": 0.8,
+      "social_impact": 0.9,
+      "science": 0.5
+    },
+    "apt": {
+      "verbal": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "agreeableness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "public_health": [
+        0.95,
+        3
+      ],
+      "epidemiology": [
+        0.8,
+        3
+      ],
+      "statistics": [
+        0.6,
+        2
+      ],
+      "community_development": [
+        0.6,
+        2
+      ],
+      "research_methods": [
+        0.6,
+        2
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "public_policy": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "mph",
+      "mbbs",
+      "bsc_nursing",
+      "ba_sociology"
+    ],
+    "pathway": "Any health, science or social-science degree, then MPH or a related PG; programme roles with government health missions, NGOs, research organisations and international agencies."
+  },
+  {
+    "slug": "graphic_designer",
+    "name": "Graphic Designer",
+    "description": "Creates visual communication such as logos, posters, packaging and brand identities.",
+    "interest": {
+      "arts_design": 1,
+      "writing_media": 0.3,
+      "business": 0.2
+    },
+    "apt": {
+      "creative": 0.95,
+      "spatial": 0.6,
+      "verbal": 0.3
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "graphic_design": [
+        0.95,
+        3
+      ],
+      "typography": [
+        0.8,
+        3
+      ],
+      "visual_design": [
+        0.8,
+        3
+      ],
+      "illustration": [
+        0.5,
+        2
+      ],
+      "design_thinking": [
+        0.5,
+        2
+      ],
+      "communication": [
+        0.5,
+        3
+      ],
+      "brand_strategy": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bdes",
+      "bfa"
+    ],
+    "pathway": "B.Des/BFA (UCEED, NID DAT or college tests) or a self-built portfolio; free tools such as Inkscape and Figma are enough to start, and a strong portfolio matters more than any single certificate."
+  },
+  {
+    "slug": "animator_vfx",
+    "name": "Animator / VFX Artist",
+    "description": "Brings characters, effects and worlds to life for films, series, ads and games.",
+    "interest": {
+      "arts_design": 1,
+      "technology": 0.4
+    },
+    "apt": {
+      "creative": 0.95,
+      "spatial": 0.8
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "animation": [
+        0.95,
+        3
+      ],
+      "three_d_modelling": [
+        0.8,
+        3
+      ],
+      "illustration": [
+        0.6,
+        2
+      ],
+      "video_editing": [
+        0.5,
+        2
+      ],
+      "storytelling": [
+        0.6,
+        2
+      ],
+      "teamwork": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_film",
+      "bdes"
+    ],
+    "pathway": "B.Des/BA in Animation or Film, or a self-built demo reel using free tools like Blender; internships at studios and a strong demo reel are the way in."
+  },
+  {
+    "slug": "filmmaker",
+    "name": "Filmmaker / Director",
+    "description": "Tells stories on screen: writing, directing, shooting and editing films, series and documentaries.",
+    "interest": {
+      "arts_design": 0.9,
+      "writing_media": 0.7
+    },
+    "apt": {
+      "creative": 0.95,
+      "verbal": 0.6,
+      "spatial": 0.5
+    },
+    "pers": {
+      "openness": 0.9,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "filmmaking": [
+        0.95,
+        3
+      ],
+      "storytelling": [
+        0.9,
+        3
+      ],
+      "video_editing": [
+        0.6,
+        3
+      ],
+      "photography": [
+        0.5,
+        2
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "leadership": [
+        0.6,
+        2
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_film",
+      "ba_media"
+    ],
+    "pathway": "Film-school routes (FTII, SRFTI and private institutes via their own entrance tests) or building a body of short films; assistant-director work and festivals are common first steps."
+  },
+  {
+    "slug": "photographer",
+    "name": "Photographer / Photojournalist",
+    "description": "Captures images for news, art, commerce, weddings, wildlife and documentary work.",
+    "interest": {
+      "arts_design": 0.9,
+      "writing_media": 0.5
+    },
+    "apt": {
+      "creative": 0.9,
+      "spatial": 0.8
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "photography": [
+        0.95,
+        3
+      ],
+      "visual_design": [
+        0.6,
+        2
+      ],
+      "storytelling": [
+        0.6,
+        3
+      ],
+      "video_editing": [
+        0.4,
+        2
+      ],
+      "communication": [
+        0.5,
+        3
+      ],
+      "ethics": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bfa",
+      "ba_film",
+      "ba_media"
+    ],
+    "pathway": "Diploma/degree in photography or visual communication, or a self-built portfolio; assisting working photographers and building a body of work are the usual routes."
+  },
+  {
+    "slug": "fashion_designer",
+    "name": "Fashion / Textile Designer",
+    "description": "Designs clothing, accessories and textiles, from concept to finished product.",
+    "interest": {
+      "arts_design": 1,
+      "business": 0.4
+    },
+    "apt": {
+      "creative": 0.95,
+      "spatial": 0.7
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "fashion_design": [
+        0.95,
+        3
+      ],
+      "illustration": [
+        0.6,
+        2
+      ],
+      "visual_design": [
+        0.6,
+        2
+      ],
+      "materials_science": [
+        0.3,
+        2
+      ],
+      "brand_strategy": [
+        0.4,
+        2
+      ],
+      "market_research": [
+        0.3,
+        2
+      ]
+    },
+    "degrees": [
+      "bdes_fashion",
+      "bdes"
+    ],
+    "pathway": "B.Des/B.F.Tech in Fashion or Textile Design (NIFT entrance, NID DAT, UCEED); portfolio, internships with designers and manufacturers."
+  },
+  {
+    "slug": "interior_designer",
+    "name": "Interior Designer",
+    "description": "Plans and styles indoor spaces so they work well and look good.",
+    "interest": {
+      "arts_design": 1,
+      "engineering": 0.3
+    },
+    "apt": {
+      "creative": 0.9,
+      "spatial": 0.9
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.7,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "interior_design": [
+        0.95,
+        3
+      ],
+      "cad": [
+        0.6,
+        3
+      ],
+      "three_d_modelling": [
+        0.6,
+        2
+      ],
+      "visual_design": [
+        0.6,
+        2
+      ],
+      "project_management": [
+        0.5,
+        2
+      ],
+      "communication": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bdes",
+      "barch"
+    ],
+    "pathway": "B.Des/diploma in Interior Design or B.Arch; learn CAD/3D tools, build a portfolio of real or concept projects, and assist a design firm."
+  },
+  {
+    "slug": "music_audio_professional",
+    "name": "Musician / Audio Engineer",
+    "description": "Performs, composes, records or produces music and sound.",
+    "interest": {
+      "arts_design": 1
+    },
+    "apt": {
+      "creative": 0.95,
+      "verbal": 0.4,
+      "numerical": 0.3
+    },
+    "pers": {
+      "openness": 0.9,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "sound_design": [
+        0.8,
+        3
+      ],
+      "creativity": [
+        0.8,
+        3
+      ],
+      "communication": [
+        0.4,
+        2
+      ],
+      "teamwork": [
+        0.5,
+        3
+      ],
+      "storytelling": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_music",
+      "ba_film"
+    ],
+    "pathway": "Training in an instrument or voice plus music-production skills; music degrees or audio-engineering programmes help, but recordings and performances build the portfolio."
+  },
+  {
+    "slug": "fine_artist",
+    "name": "Fine Artist / Art Curator",
+    "description": "Creates original art or manages, researches and exhibits art for the public.",
+    "interest": {
+      "arts_design": 1,
+      "writing_media": 0.3
+    },
+    "apt": {
+      "creative": 1,
+      "spatial": 0.7
+    },
+    "pers": {
+      "openness": 0.95,
+      "conscientiousness": 0.5
+    },
+    "skills": {
+      "illustration": [
+        0.8,
+        3
+      ],
+      "art_history": [
+        0.7,
+        3
+      ],
+      "visual_design": [
+        0.5,
+        2
+      ],
+      "creativity": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.4,
+        2
+      ],
+      "writing": [
+        0.3,
+        2
+      ]
+    },
+    "degrees": [
+      "bfa"
+    ],
+    "pathway": "BFA/MFA or art-history degrees through college/university entrance and portfolio rounds; exhibitions, residencies, gallery internships and a visible body of work."
+  },
+  {
+    "slug": "author_editor",
+    "name": "Author / Editor",
+    "description": "Writes or edits books, long-form articles and publications, shaping them for readers.",
+    "interest": {
+      "writing_media": 1,
+      "arts_design": 0.3
+    },
+    "apt": {
+      "verbal": 0.95,
+      "creative": 0.7
+    },
+    "pers": {
+      "openness": 0.9,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "writing": [
+        0.95,
+        3
+      ],
+      "editing": [
+        0.9,
+        3
+      ],
+      "storytelling": [
+        0.7,
+        3
+      ],
+      "research_methods": [
+        0.4,
+        2
+      ],
+      "critical_thinking": [
+        0.6,
+        3
+      ],
+      "time_management": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_english",
+      "ba_media"
+    ],
+    "pathway": "BA English/Literature/Journalism and plenty of writing practice; internships at publishers or magazines, and a published portfolio (blogs, magazines, anthologies)."
+  },
+  {
+    "slug": "data_journalist",
+    "name": "Data Journalist",
+    "description": "Finds and explains stories hidden in data, using analysis and visualisation.",
+    "interest": {
+      "writing_media": 0.9,
+      "technology": 0.6,
+      "mathematics": 0.4
+    },
+    "apt": {
+      "verbal": 0.7,
+      "numerical": 0.6,
+      "logical": 0.6
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "data_journalism": [
+        0.95,
+        3
+      ],
+      "data_analysis": [
+        0.7,
+        3
+      ],
+      "data_visualization": [
+        0.7,
+        3
+      ],
+      "journalism_reporting": [
+        0.7,
+        3
+      ],
+      "fact_checking": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.4,
+        2
+      ],
+      "sql": [
+        0.4,
+        2
+      ],
+      "writing": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_media",
+      "ba_journalism_pg",
+      "bsc_stats"
+    ],
+    "pathway": "Journalism degree/diploma plus data skills, or a statistics/CS degree plus reporting practice; build a portfolio of data stories from public datasets."
+  },
+  {
+    "slug": "digital_marketer",
+    "name": "Digital Marketing Specialist",
+    "description": "Promotes brands online using search, social media, content, email and ads, guided by data.",
+    "interest": {
+      "business": 0.8,
+      "writing_media": 0.6,
+      "technology": 0.4
+    },
+    "apt": {
+      "verbal": 0.6,
+      "creative": 0.6,
+      "numerical": 0.4
+    },
+    "pers": {
+      "extraversion": 0.6,
+      "openness": 0.6
+    },
+    "skills": {
+      "digital_marketing": [
+        0.95,
+        3
+      ],
+      "social_media": [
+        0.7,
+        3
+      ],
+      "content_strategy": [
+        0.7,
+        3
+      ],
+      "copywriting": [
+        0.6,
+        2
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "marketing": [
+        0.7,
+        3
+      ],
+      "market_research": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bba",
+      "ba_media",
+      "mba_pgdm"
+    ],
+    "pathway": "BBA/BA/B.Com plus practical experience; run a real blog, page or small campaign, learn analytics tools and free certification courses, and apply for internships."
+  },
+  {
+    "slug": "pr_communications",
+    "name": "Public Relations & Communications Professional",
+    "description": "Manages how organisations communicate with the public, media and stakeholders.",
+    "interest": {
+      "writing_media": 0.8,
+      "business": 0.7,
+      "social_impact": 0.4
+    },
+    "apt": {
+      "verbal": 0.9,
+      "creative": 0.5
+    },
+    "pers": {
+      "extraversion": 0.8,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "communication": [
+        0.9,
+        3
+      ],
+      "writing": [
+        0.8,
+        3
+      ],
+      "public_speaking": [
+        0.6,
+        3
+      ],
+      "brand_strategy": [
+        0.5,
+        2
+      ],
+      "social_media": [
+        0.6,
+        2
+      ],
+      "interviewing": [
+        0.4,
+        2
+      ],
+      "ethics": [
+        0.5,
+        2
+      ],
+      "broadcasting": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_media",
+      "bba",
+      "ba_english"
+    ],
+    "pathway": "BA/BBA/BJMC with PR or mass-communication exposure; internships with agencies, newsrooms or corporate communications teams."
+  },
+  {
+    "slug": "advertising_creative",
+    "name": "Advertising Copywriter / Creative",
+    "description": "Develops the ideas, words and visuals behind advertising campaigns.",
+    "interest": {
+      "writing_media": 0.8,
+      "arts_design": 0.8,
+      "business": 0.5
+    },
+    "apt": {
+      "creative": 0.95,
+      "verbal": 0.8
+    },
+    "pers": {
+      "openness": 0.9,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "copywriting": [
+        0.95,
+        3
+      ],
+      "storytelling": [
+        0.7,
+        3
+      ],
+      "brand_strategy": [
+        0.6,
+        2
+      ],
+      "visual_design": [
+        0.5,
+        2
+      ],
+      "creativity": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_media",
+      "bdes",
+      "ba_english"
+    ],
+    "pathway": "Mass-communication, design or English degree and a portfolio of campaign ideas; agency internships and creative contests are common entry points."
+  },
+  {
+    "slug": "translator_interpreter",
+    "name": "Translator / Interpreter",
+    "description": "Converts written or spoken content between languages while preserving meaning and tone.",
+    "interest": {
+      "writing_media": 0.9,
+      "social_impact": 0.4
+    },
+    "apt": {
+      "verbal": 0.95,
+      "logical": 0.4
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.7
+    },
+    "skills": {
+      "translation": [
+        0.95,
+        3
+      ],
+      "writing": [
+        0.8,
+        3
+      ],
+      "editing": [
+        0.6,
+        2
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "research_methods": [
+        0.3,
+        2
+      ],
+      "ethics": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_english"
+    ],
+    "pathway": "BA in a language/linguistics, plus strong fluency in at least two languages and subject specialisation (legal, medical, technical, media); freelance and agency work, government and institutional roles."
+  },
+  {
+    "slug": "corporate_lawyer",
+    "name": "Corporate Lawyer",
+    "description": "Advises companies on contracts, mergers, compliance and business law.",
+    "interest": {
+      "law_governance": 1,
+      "business": 0.7
+    },
+    "apt": {
+      "verbal": 0.9,
+      "logical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "corporate_law": [
+        0.95,
+        3
+      ],
+      "contract_drafting": [
+        0.9,
+        3
+      ],
+      "legal_research": [
+        0.8,
+        3
+      ],
+      "negotiation": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "writing": [
+        0.7,
+        3
+      ],
+      "compliance": [
+        0.6,
+        2
+      ]
+    },
+    "degrees": [
+      "llb",
+      "llm"
+    ],
+    "pathway": "5-year integrated LLB (CLAT/AILET) or 3-year LLB after graduation, enrolment with a State Bar Council, internships at firms and companies, optionally an LLM."
+  },
+  {
+    "slug": "judicial_services_officer",
+    "name": "Judge / Judicial Services Officer",
+    "description": "Hears cases and decides disputes fairly under the law as part of the judiciary.",
+    "interest": {
+      "law_governance": 1,
+      "social_impact": 0.6
+    },
+    "apt": {
+      "verbal": 0.9,
+      "logical": 0.9
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.9,
+      "agreeableness": 0.5
+    },
+    "skills": {
+      "constitutional_law": [
+        0.9,
+        3
+      ],
+      "criminal_law": [
+        0.8,
+        3
+      ],
+      "legal_research": [
+        0.8,
+        3
+      ],
+      "legal_reasoning": [
+        0.9,
+        3
+      ],
+      "ethics": [
+        0.8,
+        3
+      ],
+      "writing": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.9,
+        3
+      ]
+    },
+    "degrees": [
+      "llb",
+      "judicial_route"
+    ],
+    "pathway": "LLB (integrated or 3-year) and then the State Judicial Services (Civil Judge) examination; some states also require a stated minimum bar practice or age. Check your state's rules."
+  },
+  {
+    "slug": "ip_lawyer",
+    "name": "Intellectual Property Lawyer",
+    "description": "Protects inventions, brands, designs and creative work under patent, trademark and copyright law.",
+    "interest": {
+      "law_governance": 0.9,
+      "technology": 0.4,
+      "science": 0.4
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.9
+    },
+    "skills": {
+      "intellectual_property": [
+        0.95,
+        3
+      ],
+      "legal_research": [
+        0.8,
+        3
+      ],
+      "contract_drafting": [
+        0.7,
+        3
+      ],
+      "writing": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.7,
+        3
+      ],
+      "court_advocacy": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "llb",
+      "llm"
+    ],
+    "pathway": "LLB/integrated LLB plus an IP specialisation (LLM or diplomas); a science/engineering background helps for patents (the patent-agent route has its own exam)."
+  },
+  {
+    "slug": "company_secretary",
+    "name": "Company Secretary",
+    "description": "Ensures a company follows corporate law and manages governance, board meetings and filings.",
+    "interest": {
+      "law_governance": 0.8,
+      "business": 0.8
+    },
+    "apt": {
+      "verbal": 0.7,
+      "logical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.95
+    },
+    "skills": {
+      "corporate_law": [
+        0.9,
+        3
+      ],
+      "compliance": [
+        0.9,
+        3
+      ],
+      "contract_drafting": [
+        0.6,
+        2
+      ],
+      "legal_research": [
+        0.6,
+        2
+      ],
+      "accounting": [
+        0.4,
+        2
+      ],
+      "communication": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "cs_route",
+      "llb"
+    ],
+    "pathway": "ICSI route: CSEET, Executive and Professional levels with practical training; B.Com/BA/LLB graduates can join at the relevant level."
+  },
+  {
+    "slug": "civil_servant",
+    "name": "Civil Servant (IAS / IPS / IFS and allied services)",
+    "description": "Serves in the government's administrative, police, foreign and allied services, implementing policy and managing public programmes.",
+    "interest": {
+      "law_governance": 0.9,
+      "social_impact": 0.9,
+      "business": 0.3
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.9,
+      "agreeableness": 0.5
+    },
+    "skills": {
+      "public_administration": [
+        0.9,
+        3
+      ],
+      "current_affairs": [
+        0.9,
+        3
+      ],
+      "constitutional_law": [
+        0.7,
+        2
+      ],
+      "public_policy": [
+        0.7,
+        2
+      ],
+      "writing": [
+        0.8,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "leadership": [
+        0.7,
+        3
+      ],
+      "ethics": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "upsc_route",
+      "ba_political_science"
+    ],
+    "pathway": "Any graduate degree followed by the UPSC Civil Services Examination (Prelims, Mains, Interview). Plan for several years of preparation and a backup career; many states run their own services exams."
+  },
+  {
+    "slug": "policy_analyst",
+    "name": "Policy Analyst",
+    "description": "Researches problems and evaluates government or organisational policies to recommend better choices.",
+    "interest": {
+      "social_impact": 0.8,
+      "law_governance": 0.7,
+      "business": 0.5,
+      "mathematics": 0.3
+    },
+    "apt": {
+      "verbal": 0.8,
+      "numerical": 0.6,
+      "logical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.7
+    },
+    "skills": {
+      "public_policy": [
+        0.9,
+        3
+      ],
+      "research_methods": [
+        0.8,
+        3
+      ],
+      "economics": [
+        0.6,
+        2
+      ],
+      "data_analysis": [
+        0.6,
+        2
+      ],
+      "writing": [
+        0.8,
+        3
+      ],
+      "critical_thinking": [
+        0.9,
+        3
+      ],
+      "social_research": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_political_science",
+      "ba_economics",
+      "ba_sociology"
+    ],
+    "pathway": "BA/B.Sc in economics, political science, public policy or statistics, often with a master's; research internships at think tanks, NGOs, government bodies and consultancies."
+  },
+  {
+    "slug": "investment_analyst",
+    "name": "Investment / Financial Analyst",
+    "description": "Researches companies and markets to guide investment decisions.",
+    "interest": {
+      "business": 0.9,
+      "mathematics": 0.6
+    },
+    "apt": {
+      "numerical": 0.9,
+      "logical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "financial_analysis": [
+        0.95,
+        3
+      ],
+      "accounting": [
+        0.7,
+        3
+      ],
+      "economics": [
+        0.6,
+        2
+      ],
+      "statistics": [
+        0.6,
+        2
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "risk_management": [
+        0.6,
+        2
+      ],
+      "critical_thinking": [
+        0.7,
+        3
+      ],
+      "taxation_audit": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bcom_ca",
+      "ba_economics",
+      "mba_pgdm",
+      "ca_route",
+      "cma_route"
+    ],
+    "pathway": "B.Com/BBA/Economics/Engineering plus finance training such as CFA/NISM certifications, an MBA/PGDM, or the CA route; practise with company-report analysis and paper-trading projects."
+  },
+  {
+    "slug": "marketing_manager",
+    "name": "Marketing Manager",
+    "description": "Plans how products reach and persuade customers, from pricing to promotion.",
+    "interest": {
+      "business": 1,
+      "writing_media": 0.4,
+      "arts_design": 0.3
+    },
+    "apt": {
+      "verbal": 0.7,
+      "creative": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "extraversion": 0.8,
+      "openness": 0.6
+    },
+    "skills": {
+      "marketing": [
+        0.95,
+        3
+      ],
+      "market_research": [
+        0.7,
+        3
+      ],
+      "brand_strategy": [
+        0.7,
+        3
+      ],
+      "digital_marketing": [
+        0.6,
+        2
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "leadership": [
+        0.5,
+        2
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "sales": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bba",
+      "mba_pgdm"
+    ],
+    "pathway": "BBA/B.Com or any degree plus MBA/PGDM (CAT/XAT/CMAT); internships and live marketing projects matter."
+  },
+  {
+    "slug": "hr_manager",
+    "name": "HR / People Manager",
+    "description": "Hires, develops and supports people in an organisation and shapes its culture.",
+    "interest": {
+      "business": 0.8,
+      "social_impact": 0.8
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.5
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "agreeableness": 0.8,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "hr_management": [
+        0.95,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "empathy": [
+        0.7,
+        3
+      ],
+      "negotiation": [
+        0.5,
+        2
+      ],
+      "leadership": [
+        0.5,
+        2
+      ],
+      "ethics": [
+        0.6,
+        3
+      ],
+      "psychology_fundamentals": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bba",
+      "ba_psychology",
+      "mba_pgdm"
+    ],
+    "pathway": "BBA/BA Psychology/any degree plus an MBA/PGDM with HR specialisation or an HR-focused master's; internships in recruitment and HR operations."
+  },
+  {
+    "slug": "economist",
+    "name": "Economist",
+    "description": "Studies how people, firms and governments use resources and builds models to explain and predict outcomes.",
+    "interest": {
+      "business": 0.7,
+      "mathematics": 0.8,
+      "social_impact": 0.6
+    },
+    "apt": {
+      "numerical": 0.9,
+      "logical": 0.9,
+      "verbal": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.7
+    },
+    "skills": {
+      "economics": [
+        0.95,
+        3
+      ],
+      "econometrics": [
+        0.8,
+        3
+      ],
+      "statistics": [
+        0.8,
+        3
+      ],
+      "calculus": [
+        0.7,
+        3
+      ],
+      "data_analysis": [
+        0.6,
+        3
+      ],
+      "scientific_writing": [
+        0.5,
+        2
+      ],
+      "public_policy": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_economics",
+      "bsc_stats",
+      "phd_academic"
+    ],
+    "pathway": "B.A./B.Sc Economics (or Mathematics/Statistics) and a master's (Delhi School of Economics, ISI and others via their own tests), then PhD for research; think tanks, banks, government and international bodies hire."
+  },
+  {
+    "slug": "actuary",
+    "name": "Actuary",
+    "description": "Uses mathematics and statistics to measure financial risk, mainly in insurance and pensions.",
+    "interest": {
+      "mathematics": 0.9,
+      "business": 0.8
+    },
+    "apt": {
+      "numerical": 0.95,
+      "logical": 0.85
+    },
+    "pers": {
+      "conscientiousness": 0.95,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "actuarial_modelling": [
+        0.95,
+        3
+      ],
+      "probability": [
+        0.9,
+        3
+      ],
+      "statistics": [
+        0.9,
+        3
+      ],
+      "risk_management": [
+        0.8,
+        3
+      ],
+      "financial_analysis": [
+        0.6,
+        2
+      ],
+      "python": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "actuarial_route",
+      "bsc_stats"
+    ],
+    "pathway": "IAI exam route (ACET then professional exams) with a degree in mathematics/statistics/economics/commerce; it takes years of exam preparation alongside work."
+  },
+  {
+    "slug": "management_consultant",
+    "name": "Management Consultant",
+    "description": "Helps organisations solve business problems through analysis and recommendations.",
+    "interest": {
+      "business": 0.9,
+      "mathematics": 0.3
+    },
+    "apt": {
+      "logical": 0.8,
+      "verbal": 0.8,
+      "numerical": 0.7
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "consulting_skills": [
+        0.95,
+        3
+      ],
+      "business_strategy": [
+        0.8,
+        3
+      ],
+      "data_analysis": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "critical_thinking": [
+        0.9,
+        3
+      ],
+      "financial_analysis": [
+        0.5,
+        2
+      ],
+      "project_management": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "mba_pgdm",
+      "bba",
+      "btech_cs"
+    ],
+    "pathway": "Strong undergraduate degree (engineering, commerce or economics) and usually an MBA/PGDM or work experience; case-interview practice and structured-thinking projects."
+  },
+  {
+    "slug": "social_worker",
+    "name": "Social Worker",
+    "description": "Supports individuals, families and communities facing hardship and helps them access services and rights.",
+    "interest": {
+      "social_impact": 1,
+      "healthcare": 0.4
+    },
+    "apt": {
+      "verbal": 0.6
+    },
+    "pers": {
+      "agreeableness": 0.9,
+      "emotional_stability": 0.8,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "community_development": [
+        0.8,
+        3
+      ],
+      "counselling": [
+        0.6,
+        2
+      ],
+      "empathy": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "social_research": [
+        0.5,
+        2
+      ],
+      "ethics": [
+        0.7,
+        3
+      ],
+      "ngo_management": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bsw_msw",
+      "ba_sociology"
+    ],
+    "pathway": "BSW/BA Sociology, then MSW (TISS via TISSNET and other institutes); field placements and NGO/government programme roles."
+  },
+  {
+    "slug": "urban_planner",
+    "name": "Urban & Regional Planner",
+    "description": "Plans how cities, towns and regions use land, transport and services.",
+    "interest": {
+      "social_impact": 0.85,
+      "engineering": 0.5,
+      "arts_design": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "spatial": 0.8
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "urban_planning": [
+        0.95,
+        3
+      ],
+      "surveying_gis": [
+        0.7,
+        3
+      ],
+      "public_policy": [
+        0.5,
+        2
+      ],
+      "data_analysis": [
+        0.5,
+        2
+      ],
+      "architectural_design": [
+        0.4,
+        2
+      ],
+      "social_research": [
+        0.4,
+        2
+      ],
+      "communication": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bplan",
+      "barch",
+      "btech_civil"
+    ],
+    "pathway": "B.Plan (JEE Main Paper 2) or B.Arch/B.Tech Civil/Geography followed by M.Plan (SPA, CEPT and others); GIS skills and municipal or consulting internships help."
+  },
+  {
+    "slug": "development_sector_professional",
+    "name": "Development Sector Professional (NGO / CSR / Programmes)",
+    "description": "Designs and manages programmes in education, health, livelihoods or environment for NGOs, foundations and CSR teams.",
+    "interest": {
+      "social_impact": 1,
+      "business": 0.4
+    },
+    "apt": {
+      "verbal": 0.7,
+      "logical": 0.5
+    },
+    "pers": {
+      "extraversion": 0.6,
+      "agreeableness": 0.7,
+      "conscientiousness": 0.7
+    },
+    "skills": {
+      "ngo_management": [
+        0.9,
+        3
+      ],
+      "community_development": [
+        0.8,
+        3
+      ],
+      "fundraising": [
+        0.6,
+        2
+      ],
+      "social_research": [
+        0.6,
+        2
+      ],
+      "project_management": [
+        0.6,
+        2
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "data_analysis": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "ba_sociology",
+      "bsw_msw",
+      "mba_pgdm"
+    ],
+    "pathway": "Any relevant degree plus field experience; fellowships and internships with NGOs, followed by a development-studies/social-work master's if you want to grow into management."
+  },
+  {
+    "slug": "special_educator",
+    "name": "Special / Inclusive Educator",
+    "description": "Teaches and supports children and adults with learning differences or disabilities.",
+    "interest": {
+      "social_impact": 1,
+      "healthcare": 0.5
+    },
+    "apt": {
+      "verbal": 0.7
+    },
+    "pers": {
+      "agreeableness": 0.9,
+      "emotional_stability": 0.9,
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "special_education": [
+        0.95,
+        3
+      ],
+      "teaching_pedagogy": [
+        0.8,
+        3
+      ],
+      "empathy": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "curriculum_design": [
+        0.5,
+        2
+      ],
+      "counselling": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bed_special"
+    ],
+    "pathway": "RCI-recognised B.Ed/D.Ed (Special Education) and registration with the Rehabilitation Council of India; schools, inclusive-education programmes and therapy centres."
+  },
+  {
+    "slug": "professor_academic",
+    "name": "Professor / Academic Researcher",
+    "description": "Teaches at colleges or universities and carries out original research in a field.",
+    "interest": {
+      "science": 0.85,
+      "social_impact": 0.5,
+      "writing_media": 0.5,
+      "mathematics": 0.5
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.9
+    },
+    "skills": {
+      "research_methods": [
+        0.9,
+        3
+      ],
+      "scientific_writing": [
+        0.8,
+        3
+      ],
+      "teaching_pedagogy": [
+        0.6,
+        3
+      ],
+      "critical_thinking": [
+        0.9,
+        3
+      ],
+      "public_speaking": [
+        0.5,
+        2
+      ],
+      "communication": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "phd_academic",
+      "bed"
+    ],
+    "pathway": "Master's degree, then qualifying UGC NET/CSIR NET (or equivalent) and/or a PhD; publish early and build a research record. Competition for posts is high, so keep alternatives open."
+  },
+  {
+    "slug": "defence_officer",
+    "name": "Armed Forces Officer",
+    "description": "Leads units in the Army, Navy or Air Force and protects the country.",
+    "interest": {
+      "social_impact": 0.9,
+      "engineering": 0.4
+    },
+    "apt": {
+      "logical": 0.6,
+      "spatial": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.9,
+      "extraversion": 0.6
+    },
+    "skills": {
+      "leadership": [
+        0.9,
+        3
+      ],
+      "physical_fitness": [
+        0.9,
+        3
+      ],
+      "teamwork": [
+        0.8,
+        3
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "ethics": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "nda_cds"
+    ],
+    "pathway": "NDA (after Class 12) or CDS/AFCAT (after graduation) followed by the SSB interview and medical tests; physical fitness preparation should start early."
+  },
+  {
+    "slug": "commercial_pilot",
+    "name": "Commercial Pilot",
+    "description": "Flies passenger or cargo aircraft safely.",
+    "interest": {
+      "engineering": 0.9,
+      "technology": 0.5
+    },
+    "apt": {
+      "spatial": 0.8,
+      "logical": 0.8,
+      "numerical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.95,
+      "emotional_stability": 0.95
+    },
+    "skills": {
+      "aviation_basics": [
+        0.95,
+        3
+      ],
+      "aerodynamics": [
+        0.5,
+        2
+      ],
+      "physical_fitness": [
+        0.5,
+        2
+      ],
+      "problem_solving": [
+        0.8,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "cpl_aviation"
+    ],
+    "pathway": "Class 12 with Physics and Mathematics, DGCA ground exams, a Class 1 medical and an approved flying school for a Commercial Pilot Licence; training is expensive, so check costs and loan options."
+  },
+  {
+    "slug": "chef_hospitality_manager",
+    "name": "Chef / Hospitality Manager",
+    "description": "Prepares food at a professional level or manages hotels, restaurants and events.",
+    "interest": {
+      "arts_design": 0.8,
+      "business": 0.6,
+      "social_impact": 0.4
+    },
+    "apt": {
+      "creative": 0.6,
+      "spatial": 0.4
+    },
+    "pers": {
+      "extraversion": 0.6,
+      "conscientiousness": 0.7,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "culinary_skills": [
+        0.7,
+        3
+      ],
+      "hospitality_management": [
+        0.8,
+        3
+      ],
+      "teamwork": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ],
+      "operations_management": [
+        0.5,
+        2
+      ],
+      "time_management": [
+        0.6,
+        3
+      ],
+      "adaptability": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bhm_hospitality"
+    ],
+    "pathway": "BHM/Hotel Administration (NCHM JEE and other tests) or culinary diplomas; kitchen and front-office internships are central to the training."
+  },
+  {
+    "slug": "sports_coach",
+    "name": "Sports Coach / Sports Scientist",
+    "description": "Trains athletes and teams and applies science to performance and fitness.",
+    "interest": {
+      "healthcare": 0.8,
+      "social_impact": 0.5
+    },
+    "apt": {
+      "spatial": 0.5
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "conscientiousness": 0.8,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "sports_science": [
+        0.9,
+        3
+      ],
+      "physical_fitness": [
+        0.8,
+        3
+      ],
+      "leadership": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "teaching_pedagogy": [
+        0.5,
+        2
+      ],
+      "anatomy_physiology": [
+        0.4,
+        2
+      ],
+      "first_aid": [
+        0.5,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_sports",
+      "bpt"
+    ],
+    "pathway": "B.P.Ed/B.Sc Sports Science or an NIS/coaching diploma; playing or coaching experience and certified coaching courses."
+  },
+  {
+    "slug": "automobile_engineer",
+    "name": "Automobile Engineer",
+    "description": "Designs, tests and improves cars, two-wheelers and other vehicles, including electric and hybrid drivetrains.",
+    "interest": {
+      "engineering": 1,
+      "technology": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.6,
+      "spatial": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "mechanics": [
+        0.8,
+        3
+      ],
+      "thermodynamics": [
+        0.7,
+        3
+      ],
+      "cad": [
+        0.7,
+        3
+      ],
+      "manufacturing": [
+        0.7,
+        2
+      ],
+      "materials_science": [
+        0.6,
+        2
+      ],
+      "control_systems": [
+        0.5,
+        2
+      ],
+      "electronics_basics": [
+        0.4,
+        2
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "btech_automobile",
+      "btech_mech"
+    ],
+    "pathway": "B.Tech/B.E. in Automobile, Mechanical or Production Engineering (JEE Main / state CETs); join a student racing or EV team, learn CAD and simulation tools, and intern with vehicle or component makers."
+  },
+  {
+    "slug": "performing_artist",
+    "name": "Performing Artist (Actor / Dancer / Theatre Practitioner)",
+    "description": "Performs on stage, screen or live platforms in theatre, dance, music-theatre or film.",
+    "interest": {
+      "arts_design": 1,
+      "writing_media": 0.5
+    },
+    "apt": {
+      "creative": 0.9,
+      "verbal": 0.5
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "openness": 0.8,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "acting_performance": [
+        1,
+        4
+      ],
+      "dance_movement": [
+        0.6,
+        3
+      ],
+      "stagecraft": [
+        0.6,
+        3
+      ],
+      "storytelling": [
+        0.7,
+        3
+      ],
+      "public_speaking": [
+        0.6,
+        3
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ],
+      "adaptability": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_music",
+      "ba_film",
+      "mfa"
+    ],
+    "pathway": "Training through university or institute performing-arts programmes, repertory theatre, workshops and auditions (institutes such as the National School of Drama and FTII run their own selection processes). A portfolio and live-performance experience matter as much as a degree."
+  },
+  {
+    "slug": "bank_officer",
+    "name": "Bank Officer / Banking Professional",
+    "description": "Works in public- or private-sector banks on retail, credit, operations and customer advisory roles.",
+    "interest": {
+      "business": 1,
+      "mathematics": 0.4
+    },
+    "apt": {
+      "numerical": 0.7,
+      "verbal": 0.6,
+      "logical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "banking_operations": [
+        1,
+        3
+      ],
+      "quantitative_aptitude": [
+        0.7,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "accounting": [
+        0.6,
+        2
+      ],
+      "compliance": [
+        0.5,
+        2
+      ],
+      "sales": [
+        0.4,
+        2
+      ],
+      "english_verbal_ability": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bcom_hons",
+      "bcom_ca",
+      "bba"
+    ],
+    "pathway": "Any graduate degree (commerce or economics helps). Public-sector banks recruit through IBPS and SBI processes, RBI Grade B through RBI examinations; private banks recruit directly. Confirm each recruiter's current notification."
+  },
+  {
+    "slug": "financial_planner",
+    "name": "Financial Planner / Wealth Advisor",
+    "description": "Helps individuals and families plan savings, insurance, investments and retirement.",
+    "interest": {
+      "business": 1,
+      "mathematics": 0.5
+    },
+    "apt": {
+      "numerical": 0.7,
+      "verbal": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "agreeableness": 0.6,
+      "emotional_stability": 0.6
+    },
+    "skills": {
+      "financial_planning": [
+        1,
+        3
+      ],
+      "financial_analysis": [
+        0.7,
+        3
+      ],
+      "risk_management": [
+        0.6,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ],
+      "ethics": [
+        0.7,
+        3
+      ],
+      "taxation_audit": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bcom_hons",
+      "mba_pgdm",
+      "ba_economics"
+    ],
+    "pathway": "Commerce, economics or management graduates add NISM / SEBI-linked certifications and recognised financial-planning credentials. SEBI and NISM publish the current registration and certification rules."
+  },
+  {
+    "slug": "tax_consultant_auditor",
+    "name": "Tax Consultant / Auditor",
+    "description": "Advises on GST, income tax and statutory compliance, and audits financial records.",
+    "interest": {
+      "business": 1,
+      "law_governance": 0.4
+    },
+    "apt": {
+      "numerical": 0.8,
+      "logical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.9
+    },
+    "skills": {
+      "gst_income_tax": [
+        1,
+        3
+      ],
+      "taxation_audit": [
+        0.9,
+        3
+      ],
+      "accounting": [
+        0.8,
+        3
+      ],
+      "compliance": [
+        0.6,
+        3
+      ],
+      "communication": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "ca_route",
+      "cma_route",
+      "bcom_ca"
+    ],
+    "pathway": "B.Com with CA (ICAI) or CMA (ICMAI), or a B.Com followed by tax-practice certifications; many start in audit firms or in-house tax teams."
+  },
+  {
+    "slug": "agri_business_manager",
+    "name": "Agribusiness / Farm Enterprise Manager",
+    "description": "Manages agri-enterprises, farmer-producer organisations, supply chains and rural markets.",
+    "interest": {
+      "business": 0.8,
+      "science": 0.6,
+      "social_impact": 0.5
+    },
+    "apt": {
+      "logical": 0.6,
+      "numerical": 0.6,
+      "verbal": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "extraversion": 0.5
+    },
+    "skills": {
+      "farm_management": [
+        1,
+        3
+      ],
+      "crop_science": [
+        0.5,
+        2
+      ],
+      "operations_management": [
+        0.6,
+        3
+      ],
+      "marketing": [
+        0.5,
+        3
+      ],
+      "supply_chain_management": [
+        0.6,
+        3
+      ],
+      "entrepreneurship": [
+        0.5,
+        3
+      ],
+      "data_analysis": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_agriculture",
+      "bsc_ag_business",
+      "pgdm_agri"
+    ],
+    "pathway": "B.Sc Agriculture or Agribusiness (ICAR-linked or state agricultural universities), then an MBA / PGDM in agribusiness or rural management. Farm-based experience, FPO or startup internships help."
+  },
+  {
+    "slug": "food_technologist",
+    "name": "Food Technologist / Food Safety Professional",
+    "description": "Develops, processes and tests food products and ensures safety and quality compliance.",
+    "interest": {
+      "science": 0.9,
+      "engineering": 0.5
+    },
+    "apt": {
+      "logical": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "food_science": [
+        1,
+        4
+      ],
+      "chemistry_fundamentals": [
+        0.6,
+        3
+      ],
+      "lab_techniques": [
+        0.7,
+        3
+      ],
+      "compliance": [
+        0.5,
+        3
+      ],
+      "nutrition_science": [
+        0.5,
+        3
+      ],
+      "operations_management": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_food_tech",
+      "bsc_nutrition",
+      "bsc_life_sciences"
+    ],
+    "pathway": "B.Tech or B.Sc in Food Technology / Food Science, then industry roles in R&D, quality or regulatory compliance; FSSAI rules are the reference for Indian food-safety standards."
+  },
+  {
+    "slug": "broadcast_journalist",
+    "name": "Broadcast / Digital Video Journalist",
+    "description": "Reports, anchors and produces news for television, radio and online video platforms.",
+    "interest": {
+      "writing_media": 1,
+      "social_impact": 0.4
+    },
+    "apt": {
+      "verbal": 0.8,
+      "creative": 0.5
+    },
+    "pers": {
+      "extraversion": 0.7,
+      "emotional_stability": 0.7,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "broadcasting": [
+        1,
+        3
+      ],
+      "journalism_reporting": [
+        0.8,
+        3
+      ],
+      "video_production_broadcast": [
+        0.7,
+        3
+      ],
+      "interviewing": [
+        0.7,
+        3
+      ],
+      "fact_checking": [
+        0.7,
+        3
+      ],
+      "regional_languages": [
+        0.6,
+        3
+      ],
+      "public_speaking": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_media",
+      "ba_journalism_pg",
+      "ma_mass_comm"
+    ],
+    "pathway": "BJMC / mass-communication degree or a PG diploma in broadcast journalism (for example IIMC and other journalism institutes with their own entrance tests), plus internships with newsrooms and portfolio reels."
+  },
+  {
+    "slug": "content_creator_digital_media",
+    "name": "Digital Content Creator / Media Producer",
+    "description": "Creates video, audio, written or social content for audiences and brands, often as an independent or small-team professional.",
+    "interest": {
+      "writing_media": 1,
+      "arts_design": 0.6,
+      "business": 0.4
+    },
+    "apt": {
+      "creative": 0.8,
+      "verbal": 0.7
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.6,
+      "extraversion": 0.5
+    },
+    "skills": {
+      "storytelling": [
+        0.9,
+        3
+      ],
+      "video_editing": [
+        0.7,
+        3
+      ],
+      "social_media": [
+        0.8,
+        3
+      ],
+      "audience_analytics": [
+        0.6,
+        3
+      ],
+      "content_strategy": [
+        0.7,
+        3
+      ],
+      "copywriting": [
+        0.5,
+        3
+      ],
+      "regional_languages": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_media",
+      "ba_film",
+      "bba"
+    ],
+    "pathway": "No single route. Mass-communication, film or any graduate degree plus a public portfolio. Income is variable and depends on platform rules; treat any income claim with caution."
+  },
+  {
+    "slug": "data_analyst",
+    "name": "Data Analyst",
+    "description": "Cleans, analyses and visualises data to answer business and policy questions.",
+    "interest": {
+      "technology": 0.8,
+      "mathematics": 0.7,
+      "business": 0.5
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "openness": 0.5
+    },
+    "skills": {
+      "data_analysis": [
+        1,
+        3
+      ],
+      "sql": [
+        0.9,
+        3
+      ],
+      "data_cleaning": [
+        0.8,
+        3
+      ],
+      "data_visualization": [
+        0.8,
+        3
+      ],
+      "statistics": [
+        0.7,
+        3
+      ],
+      "python": [
+        0.6,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bsc_stats",
+      "bsc_data_ai",
+      "bca_mca",
+      "ba_economics"
+    ],
+    "pathway": "Any quantitative graduate degree (B.Sc, B.Com, BCA, B.Tech, economics) plus SQL, spreadsheets, a visualisation tool and a few portfolio projects on public datasets such as data.gov.in."
+  },
+  {
+    "slug": "industrial_designer",
+    "name": "Industrial / Product Designer",
+    "description": "Designs physical products, from consumer goods to medical devices, balancing form, usability and manufacturing.",
+    "interest": {
+      "arts_design": 1,
+      "engineering": 0.6
+    },
+    "apt": {
+      "spatial": 0.8,
+      "creative": 0.8
+    },
+    "pers": {
+      "openness": 0.8,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "industrial_design": [
+        1,
+        4
+      ],
+      "cad": [
+        0.7,
+        3
+      ],
+      "three_d_modelling": [
+        0.6,
+        3
+      ],
+      "design_thinking": [
+        0.8,
+        3
+      ],
+      "user_research": [
+        0.6,
+        3
+      ],
+      "manufacturing": [
+        0.5,
+        2
+      ],
+      "illustration": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "bdes",
+      "mdes",
+      "btech_mech"
+    ],
+    "pathway": "B.Des through UCEED / NID DAT or similar tests, or an engineering degree followed by M.Des via CEED. A sketching and prototype portfolio is central."
+  },
+  {
+    "slug": "school_counsellor",
+    "name": "School / Career Counsellor",
+    "description": "Supports students' emotional wellbeing, learning and career decisions in schools and colleges.",
+    "interest": {
+      "social_impact": 1,
+      "healthcare": 0.4
+    },
+    "apt": {
+      "verbal": 0.7,
+      "logical": 0.4
+    },
+    "pers": {
+      "agreeableness": 0.8,
+      "emotional_stability": 0.7,
+      "conscientiousness": 0.6
+    },
+    "skills": {
+      "counselling": [
+        1,
+        4
+      ],
+      "counselling_assessment": [
+        0.8,
+        3
+      ],
+      "psychology_fundamentals": [
+        0.8,
+        3
+      ],
+      "empathy": [
+        0.9,
+        3
+      ],
+      "communication": [
+        0.8,
+        3
+      ],
+      "ethics": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_psychology",
+      "ma_psychology",
+      "bed"
+    ],
+    "pathway": "Psychology graduation followed by an M.A. / M.Sc in Psychology or counselling and supervised practice. Practising in clinical settings has its own recognition requirements; check the current rules of the relevant professional council."
+  },
+  {
+    "slug": "organisational_psychologist",
+    "name": "Organisational / Industrial Psychologist",
+    "description": "Applies psychology to hiring, workplace culture, learning and employee wellbeing.",
+    "interest": {
+      "social_impact": 0.7,
+      "business": 0.8
+    },
+    "apt": {
+      "verbal": 0.6,
+      "logical": 0.6,
+      "numerical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "organisational_behaviour": [
+        1,
+        3
+      ],
+      "psychology_fundamentals": [
+        0.8,
+        3
+      ],
+      "research_methods": [
+        0.6,
+        3
+      ],
+      "statistics": [
+        0.5,
+        3
+      ],
+      "hr_management": [
+        0.6,
+        3
+      ],
+      "communication": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "ba_psychology",
+      "ma_psychology",
+      "mba_pgdm"
+    ],
+    "pathway": "Psychology degree with an M.A. / M.Sc in Industrial-Organisational or Applied Psychology, or an MBA with an HR specialisation; common employers are HR consulting and people-analytics teams."
+  },
+  {
+    "slug": "ayush_practitioner",
+    "name": "AYUSH Practitioner (Ayurveda / Homoeopathy / Unani)",
+    "description": "Practises and researches traditional Indian systems of medicine after a recognised degree.",
+    "interest": {
+      "healthcare": 1,
+      "science": 0.6
+    },
+    "apt": {
+      "verbal": 0.5,
+      "logical": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "agreeableness": 0.6
+    },
+    "skills": {
+      "ayush_systems": [
+        1,
+        4
+      ],
+      "anatomy_physiology": [
+        0.8,
+        3
+      ],
+      "patient_communication": [
+        0.8,
+        3
+      ],
+      "pharmacology": [
+        0.5,
+        3
+      ],
+      "medical_ethics": [
+        0.6,
+        3
+      ],
+      "clinical_basics": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bams_bhms"
+    ],
+    "pathway": "Class 12 with Physics, Chemistry and Biology, then NEET-UG for BAMS / BHMS / BUMS through AYUSH counselling; practice requires registration with the relevant statutory body."
+  },
+  {
+    "slug": "supply_chain_manager",
+    "name": "Supply Chain / Logistics Manager",
+    "description": "Plans and manages sourcing, warehousing, transport and inventory.",
+    "interest": {
+      "business": 1,
+      "engineering": 0.5,
+      "mathematics": 0.4
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "emotional_stability": 0.6
+    },
+    "skills": {
+      "supply_chain_management": [
+        1,
+        3
+      ],
+      "operations_management": [
+        0.9,
+        3
+      ],
+      "data_analysis": [
+        0.6,
+        3
+      ],
+      "optimization": [
+        0.5,
+        2
+      ],
+      "negotiation": [
+        0.5,
+        3
+      ],
+      "project_management": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bba",
+      "btech_mech",
+      "mba_pgdm"
+    ],
+    "pathway": "BBA / B.Tech followed by an MBA with operations or supply-chain specialisation (via CAT, XAT, CMAT or similar); roles exist in manufacturing, retail, e-commerce and logistics firms."
+  },
+  {
+    "slug": "education_technologist",
+    "name": "Education Technologist / Learning Designer",
+    "description": "Designs digital courses and tools, and trains teachers to use them.",
+    "interest": {
+      "social_impact": 0.8,
+      "technology": 0.7,
+      "writing_media": 0.4
+    },
+    "apt": {
+      "verbal": 0.6,
+      "logical": 0.6,
+      "creative": 0.5
+    },
+    "pers": {
+      "openness": 0.7,
+      "conscientiousness": 0.7,
+      "agreeableness": 0.5
+    },
+    "skills": {
+      "educational_technology": [
+        1,
+        3
+      ],
+      "curriculum_design": [
+        0.8,
+        3
+      ],
+      "teaching_pedagogy": [
+        0.7,
+        3
+      ],
+      "user_research": [
+        0.5,
+        3
+      ],
+      "content_strategy": [
+        0.5,
+        3
+      ],
+      "communication": [
+        0.6,
+        3
+      ]
+    },
+    "degrees": [
+      "bed",
+      "ma_education",
+      "bsc_bed_integrated"
+    ],
+    "pathway": "Teaching or technology background plus a B.Ed / M.Ed or a degree in education technology; roles exist in ed-tech firms, publishers and school systems. DIKSHA and SWAYAM show government-run examples."
+  },
+  {
+    "slug": "forest_conservation_officer",
+    "name": "Forest and Wildlife Conservation Professional",
+    "description": "Protects forests and wildlife through field work, research and policy; some roles are in the Indian Forest Service.",
+    "interest": {
+      "science": 0.9,
+      "social_impact": 0.6
+    },
+    "apt": {
+      "logical": 0.6,
+      "spatial": 0.5
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "emotional_stability": 0.7
+    },
+    "skills": {
+      "forestry_wildlife": [
+        1,
+        3
+      ],
+      "ecology": [
+        0.8,
+        3
+      ],
+      "field_research": [
+        0.8,
+        3
+      ],
+      "remote_sensing": [
+        0.5,
+        2
+      ],
+      "physical_fitness": [
+        0.5,
+        2
+      ],
+      "public_administration": [
+        0.3,
+        2
+      ]
+    },
+    "degrees": [
+      "bsc_forestry",
+      "bsc_environmental",
+      "upsc_route"
+    ],
+    "pathway": "B.Sc Forestry / Environmental Science / Life Science, then research or NGO routes, state forest-service recruitment, or the UPSC Indian Forest Service examination for graduates in eligible disciplines (confirm current eligibility in the UPSC notification)."
+  },
+  {
+    "slug": "renewable_energy_engineer",
+    "name": "Renewable Energy Engineer",
+    "description": "Designs and operates solar, wind and storage systems and grid integration.",
+    "interest": {
+      "engineering": 1,
+      "science": 0.5
+    },
+    "apt": {
+      "logical": 0.7,
+      "numerical": 0.7
+    },
+    "pers": {
+      "conscientiousness": 0.7,
+      "openness": 0.6
+    },
+    "skills": {
+      "renewable_energy": [
+        1,
+        3
+      ],
+      "power_systems": [
+        0.8,
+        3
+      ],
+      "circuit_analysis": [
+        0.6,
+        3
+      ],
+      "project_management": [
+        0.5,
+        3
+      ],
+      "data_analysis": [
+        0.4,
+        2
+      ],
+      "thermodynamics": [
+        0.4,
+        2
+      ]
+    },
+    "degrees": [
+      "btech_renewable",
+      "btech_electrical",
+      "mtech_gate"
+    ],
+    "pathway": "B.Tech in Electrical, Mechanical or Energy Engineering (JEE Main / state CETs), with an M.Tech via GATE as an option; MNRE and SECI publish national programme information."
+  },
+  {
+    "slug": "medical_specialist",
+    "name": "Medical Specialist (MD / MS Doctor)",
+    "description": "A doctor who completes postgraduate specialisation such as medicine, surgery, paediatrics or radiology.",
+    "interest": {
+      "healthcare": 1,
+      "science": 0.8
+    },
+    "apt": {
+      "logical": 0.7,
+      "verbal": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.9,
+      "emotional_stability": 0.8
+    },
+    "skills": {
+      "clinical_basics": [
+        1,
+        4
+      ],
+      "anatomy_physiology": [
+        0.9,
+        4
+      ],
+      "patient_communication": [
+        0.8,
+        3
+      ],
+      "medical_ethics": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "research_methods": [
+        0.4,
+        3
+      ]
+    },
+    "degrees": [
+      "mbbs",
+      "md_ms"
+    ],
+    "pathway": "MBBS through NEET-UG, internship, then NEET-PG for MD / MS seats. Seat availability and counselling rules are published each year by the national and state authorities."
+  },
+  {
+    "slug": "academic_researcher_phd",
+    "name": "Doctoral Researcher / Research Scientist",
+    "description": "Carries out independent research in universities, national laboratories or industry R&D.",
+    "interest": {
+      "science": 1,
+      "mathematics": 0.6
+    },
+    "apt": {
+      "logical": 0.8,
+      "verbal": 0.5
+    },
+    "pers": {
+      "openness": 0.9,
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "research_methods": [
+        1,
+        4
+      ],
+      "scientific_writing": [
+        0.8,
+        3
+      ],
+      "research_proposal_writing": [
+        0.6,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ],
+      "statistics": [
+        0.6,
+        3
+      ],
+      "communication": [
+        0.5,
+        3
+      ]
+    },
+    "degrees": [
+      "phd_research",
+      "ugc_net_jrf",
+      "bs_ms_science"
+    ],
+    "pathway": "Master's degree followed by a PhD; common funding routes include UGC / CSIR NET JRF, GATE-linked fellowships and the PM Research Fellowship at eligible institutes (see opportunities)."
+  },
+  {
+    "slug": "legal_researcher_clerk",
+    "name": "Legal Researcher / Law Clerk",
+    "description": "Supports judges, courts and law firms with research, drafting and case analysis.",
+    "interest": {
+      "law_governance": 1,
+      "writing_media": 0.4
+    },
+    "apt": {
+      "verbal": 0.8,
+      "logical": 0.8
+    },
+    "pers": {
+      "conscientiousness": 0.8,
+      "openness": 0.6
+    },
+    "skills": {
+      "legal_research": [
+        1,
+        4
+      ],
+      "legal_internships_moots": [
+        0.7,
+        3
+      ],
+      "contract_drafting": [
+        0.6,
+        3
+      ],
+      "constitutional_law": [
+        0.6,
+        3
+      ],
+      "writing": [
+        0.7,
+        3
+      ],
+      "critical_thinking": [
+        0.8,
+        3
+      ]
+    },
+    "degrees": [
+      "llb",
+      "ba_ballb_hons",
+      "llm"
+    ],
+    "pathway": "Integrated law degree through CLAT / AILET, internships and moot courts, followed by law-clerk programmes, firm roles or an LLM."
+  },
+  {
+    "slug": "technical_diploma_professional",
+    "name": "Skilled Technician / Diploma Engineer",
+    "description": "Works in manufacturing, maintenance, electrical or construction roles after a diploma, ITI or apprenticeship.",
+    "interest": {
+      "engineering": 1,
+      "technology": 0.4
+    },
+    "apt": {
+      "spatial": 0.6,
+      "logical": 0.6
+    },
+    "pers": {
+      "conscientiousness": 0.8
+    },
+    "skills": {
+      "manufacturing": [
+        0.8,
+        3
+      ],
+      "electronics_basics": [
+        0.5,
+        2
+      ],
+      "cad": [
+        0.5,
+        2
+      ],
+      "mechanics": [
+        0.5,
+        2
+      ],
+      "teamwork": [
+        0.6,
+        3
+      ],
+      "problem_solving": [
+        0.7,
+        3
+      ]
+    },
+    "degrees": [
+      "poly_diploma",
+      "iti_vocational",
+      "btech_mech"
+    ],
+    "pathway": "After Class 10: ITI or polytechnic diploma, with apprenticeship (see NATS and PM Internship entries). Diploma holders can often enter B.Tech in the second year through lateral entry; check each state's rules."
+  }
+]

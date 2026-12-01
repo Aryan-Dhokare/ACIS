@@ -8,7 +8,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 from app.database import SessionLocal  # noqa: E402
 from app.services import feed_ingest  # noqa: E402
 
-FEEDS_FILE = Path(__file__).resolve().parents[1] / "datasets" / "feeds.json"
+FEEDS_FILE = Path(__file__).resolve().parents[1] / "datasets" / "datasets" / "feeds.json"
 
 if __name__ == "__main__":
     feeds = json.loads(FEEDS_FILE.read_text(encoding="utf-8"))

@@ -1,0 +1,1210 @@
+{
+  "meta": {
+    "synthetic": true,
+    "disclaimer": "ALL DATA IN THIS FILE IS SYNTHETIC. Ananya is a fictional person. Marks, scores, dates, journal text, organisations and conversations are invented for testing ACIS. Real exams, boards, institutions and dataset slugs are used only as reference points and imply nothing about real admissions, cut-offs or employment outcomes.",
+    "schema_note": "Structure intentionally follows riya.json for consistency across synthetic student demonstrations. Keys are grouped like ACIS table groups. Backend code was not available when written, so column names may need mapping before import. Dataset references use slugs or titles from the enhanced datasets where applicable.",
+    "profile_id": "synthetic-ananya-0001",
+    "generated_on": "2026-12-01",
+    "data_as_of": "2026-12-01",
+    "acis_timeline": {
+      "joined": "2022-06-20",
+      "joined_at": "Class 12",
+      "current_or_end_date": "2026-12-01",
+      "current_stage_at_end": "build",
+      "end_status": "Currently pursuing M.Sc. Biotechnology, Year 2; continuing ACIS for research, skill development and career planning.",
+      "years_on_acis": 4.5
+    }
+  },
+  "user": {
+    "id": "synthetic-user-ananya-0001",
+    "email": "ananya.synthetic@example.com",
+    "role": "student",
+    "created_at": "2022-06-20",
+    "guardian_consent": {
+      "required_at_signup": false,
+      "given_by": null,
+      "date": null,
+      "reconfirmed_on_turning_18": null
+    },
+    "research_export_opt_in": true
+  },
+  "student_profile": {
+    "full_name": "Ananya Kulkarni",
+    "date_of_birth": "2004-08-27",
+    "gender": "female",
+    "city": "Pune",
+    "state": "Maharashtra",
+    "home_language": "Marathi",
+    "languages": [
+      "Marathi",
+      "English",
+      "Hindi"
+    ],
+    "family_context": "Her mother is a nurse and her father works in a cooperative bank. Ananya often heard conversations about health and patient care, but she was also interested in how biology works at a molecular level. Her family encouraged her to explore research as well as healthcare careers.",
+    "first_generation_graduate": false,
+    "accessibility_needs": null,
+    "current_education": {
+      "degree_slug": "bsc_biotech",
+      "institution_slug": "iiser_pune",
+      "programme": "M.Sc. Biotechnology (synthetic pathway reference)",
+      "start_year": 2025,
+      "expected_end_year": 2027,
+      "current_year": 2,
+      "current_semester": 3,
+      "cgpa_scale_10": 8.6,
+      "cgpa_as_of": "Semester 2 (May 2026)"
+    },
+    "acis_life_stage_history": [
+      {
+        "stage": "explore",
+        "from": "2022-06-20",
+        "to": "2022-12-31"
+      },
+      {
+        "stage": "decide",
+        "from": "2023-01-01",
+        "to": "2023-06-30"
+      },
+      {
+        "stage": "learn",
+        "from": "2023-07-01",
+        "to": "2025-06-30"
+      },
+      {
+        "stage": "build",
+        "from": "2025-07-01",
+        "to": null
+      }
+    ],
+    "current_status": {
+      "as_of": "2026-12-01",
+      "education": "M.Sc. Biotechnology, Year 2 (Semester 3)",
+      "employment": "Full-time postgraduate student",
+      "acis_status": "Continues using ACIS for research, skill development and career planning",
+      "started_acis_in": "Class 12 (2022)"
+    }
+  },
+  "education_history": {
+    "schools": [
+      {
+        "name": "Aundh Valley Junior and Senior School",
+        "fictional": true,
+        "city": "Pune",
+        "board": "CBSE",
+        "classes": "Class 1-12",
+        "years": "2010-2022"
+      }
+    ],
+    "board_exams": [
+      {
+        "exam_slug": "cbse_board",
+        "level": "CBSE Class 10",
+        "year": 2020,
+        "note": "Synthetic score for profile demonstration.",
+        "percentage": 91.0,
+        "subjects": {
+          "English": 90,
+          "Mathematics": 88,
+          "Science": 95,
+          "Social Science": 89,
+          "Marathi": 93
+        }
+      },
+      {
+        "exam_slug": "cbse_board",
+        "level": "CBSE Class 12",
+        "year": 2022,
+        "stream": "Science (PCB)",
+        "percentage": 89.4,
+        "subjects": {
+          "English": 91,
+          "Physics": 82,
+          "Chemistry": 87,
+          "Biology": 96
+        },
+        "note": "Biology and Chemistry were strongest; Physics numericals took more practice."
+      }
+    ],
+    "class_9_10_subjects": [
+      "English",
+      "Marathi",
+      "Mathematics",
+      "Science",
+      "Social Science"
+    ],
+    "class_11_12_subjects": [
+      "English",
+      "Physics",
+      "Chemistry",
+      "Biology"
+    ],
+    "stream_chosen": {
+      "stream": "Science (PCB)",
+      "decided_on": "2021-06-20",
+      "alternatives_considered": [
+        "Science (PCM)",
+        "Science with Mathematics"
+      ],
+      "school_stream_slug": "science_pcb"
+    },
+    "degrees": [
+      {
+        "degree_slug": "bsc_biotech",
+        "institution_slug": "iiser_pune",
+        "start": "2022",
+        "expected_end": "2025",
+        "status": "completed",
+        "admission_route": "Synthetic education pathway reference; details are illustrative."
+      },
+      {
+        "degree_slug": "bsc_biotech",
+        "institution_slug": "iiser_pune",
+        "start": "2025",
+        "expected_end": "2027",
+        "status": "in_progress",
+        "admission_route": "Synthetic education pathway reference; details are illustrative."
+      }
+    ],
+    "entrance_exams": [
+      {
+        "exam_slug": "cuet_ug",
+        "year": 2022,
+        "outcome": "Synthetic score profile; admission details not represented",
+        "attempt_status": "attempted"
+      },
+      {
+        "exam_slug": "iiser_iat",
+        "year": 2022,
+        "outcome": "Did not use as final pathway; continued exploring life sciences",
+        "attempt_status": "attempted"
+      }
+    ]
+  },
+  "academic_records": [
+    {
+      "period": "Class 12 (2021-22)",
+      "overall": "89.4%",
+      "strong": [
+        "Biology",
+        "Chemistry"
+      ],
+      "weak": [
+        "Physics numericals"
+      ]
+    },
+    {
+      "period": "B.Sc. Year 1 (2022-23)",
+      "overall": "8.0/10",
+      "strong": [
+        "Cell biology",
+        "Biochemistry basics"
+      ],
+      "weak": [
+        "Statistics"
+      ]
+    },
+    {
+      "period": "B.Sc. Year 2 (2023-24)",
+      "overall": "8.3/10",
+      "strong": [
+        "Microbiology",
+        "Genetics"
+      ],
+      "weak": [
+        "Data interpretation"
+      ]
+    },
+    {
+      "period": "B.Sc. Year 3 (2024-25)",
+      "overall": "8.5/10",
+      "strong": [
+        "Molecular biology",
+        "Research methods"
+      ],
+      "weak": [
+        "Independent experimental planning"
+      ]
+    },
+    {
+      "period": "M.Sc. Year 1 (2025-26)",
+      "overall": "8.6/10",
+      "strong": [
+        "Biotechnology",
+        "Lab techniques"
+      ],
+      "weak": [
+        "Advanced statistics and literature synthesis"
+      ]
+    }
+  ],
+  "interests_timeline": [
+    {
+      "date": "2022-06-25",
+      "stage": "explore",
+      "source": "Class 12 onboarding",
+      "scores": {
+        "technology": 0.25,
+        "engineering": 0.15,
+        "mathematics": 0.4,
+        "science": 0.85,
+        "healthcare": 0.75,
+        "arts_design": 0.25,
+        "business": 0.1,
+        "social_impact": 0.55,
+        "law_governance": 0.1,
+        "writing_media": 0.35
+      }
+    },
+    {
+      "date": "2023-05-15",
+      "stage": "decide",
+      "source": "Subject and career reflection",
+      "scores": {
+        "technology": 0.35,
+        "engineering": 0.2,
+        "mathematics": 0.45,
+        "science": 0.9,
+        "healthcare": 0.7,
+        "arts_design": 0.25,
+        "business": 0.1,
+        "social_impact": 0.65,
+        "law_governance": 0.1,
+        "writing_media": 0.4
+      }
+    },
+    {
+      "date": "2024-09-20",
+      "stage": "learn",
+      "source": "Lab experience feedback",
+      "scores": {
+        "technology": 0.45,
+        "engineering": 0.2,
+        "mathematics": 0.5,
+        "science": 0.95,
+        "healthcare": 0.65,
+        "arts_design": 0.25,
+        "business": 0.1,
+        "social_impact": 0.7,
+        "law_governance": 0.1,
+        "writing_media": 0.5
+      }
+    },
+    {
+      "date": "2025-06-15",
+      "stage": "learn",
+      "source": "Final-year research project review",
+      "scores": {
+        "technology": 0.55,
+        "engineering": 0.2,
+        "mathematics": 0.55,
+        "science": 0.95,
+        "healthcare": 0.65,
+        "arts_design": 0.3,
+        "business": 0.1,
+        "social_impact": 0.75,
+        "law_governance": 0.1,
+        "writing_media": 0.6
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "stage": "build",
+      "source": "Postgraduate research and lab rotation",
+      "scores": {
+        "technology": 0.65,
+        "engineering": 0.25,
+        "mathematics": 0.65,
+        "science": 0.95,
+        "healthcare": 0.6,
+        "arts_design": 0.3,
+        "business": 0.1,
+        "social_impact": 0.8,
+        "law_governance": 0.15,
+        "writing_media": 0.65
+      }
+    }
+  ],
+  "interest_overlap_notes": "Science and healthcare interests were initially close together. Biology and chemistry led to life sciences, while exposure to lab work and research made biotechnology more attractive than a clinical path. Social impact rose after a community health survey, and technology rose with bioinformatics and data tools. The strongest overlap became biology + research + public health impact + data/technology.",
+  "aptitude_results": [
+    {
+      "date": "2022-07-10",
+      "stage": "explore",
+      "instrument": "ACIS science and reasoning tasks",
+      "scores": {
+        "logical": 0.65,
+        "verbal": 0.6,
+        "numerical": 0.52,
+        "spatial": 0.45,
+        "creative": 0.7
+      },
+      "note": "Strong pattern observation and curiosity; numerical confidence Emerging."
+    },
+    {
+      "date": "2023-09-10",
+      "stage": "learn",
+      "instrument": "ACIS lab and scientific reading reflection",
+      "scores": {
+        "logical": 0.72,
+        "verbal": 0.68,
+        "numerical": 0.58,
+        "spatial": 0.48,
+        "creative": 0.72
+      },
+      "note": "Improved evidence-based reasoning and scientific reading."
+    },
+    {
+      "date": "2026-09-15",
+      "stage": "build",
+      "instrument": "ACIS research skills reflection",
+      "scores": {
+        "logical": 0.82,
+        "verbal": 0.75,
+        "numerical": 0.68,
+        "spatial": 0.5,
+        "creative": 0.78
+      },
+      "note": "Better at interpreting results and communicating research questions; statistics still developing."
+    }
+  ],
+  "personality_results": [
+    {
+      "date": "2022-07-10",
+      "scores": {
+        "openness": 0.75,
+        "conscientiousness": 0.55,
+        "extraversion": 0.45,
+        "agreeableness": 0.78,
+        "emotional_stability": 0.52
+      }
+    },
+    {
+      "date": "2024-09-20",
+      "scores": {
+        "openness": 0.82,
+        "conscientiousness": 0.65,
+        "extraversion": 0.48,
+        "agreeableness": 0.8,
+        "emotional_stability": 0.58
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "scores": {
+        "openness": 0.88,
+        "conscientiousness": 0.72,
+        "extraversion": 0.52,
+        "agreeableness": 0.82,
+        "emotional_stability": 0.65
+      }
+    }
+  ],
+  "personality_summary": "Patient, curious and thoughtful. Enjoys understanding how living systems work and is comfortable with careful observation. She prefers small collaborative groups and can be hesitant to ask questions in a large lab meeting. Confidence has grown as she gained experience presenting her findings.",
+  "learning_preferences": [
+    {
+      "date": "2022-06-25",
+      "preferred_formats": [
+        "video",
+        "visual_diagrams",
+        "interactive_quizzes"
+      ],
+      "session_minutes": 30,
+      "theory_tolerance": 0.55,
+      "prefers_projects": true,
+      "notes": "Likes diagrams, animations and connecting textbook concepts to lab examples."
+    },
+    {
+      "date": "2023-09-10",
+      "preferred_formats": [
+        "lab_practice",
+        "short_readings",
+        "worked_examples"
+      ],
+      "session_minutes": 40,
+      "theory_tolerance": 0.65,
+      "prefers_projects": true,
+      "notes": "Hands-on experiments make concepts easier to remember."
+    },
+    {
+      "date": "2026-10-10",
+      "preferred_formats": [
+        "research_papers",
+        "lab_practice",
+        "short_video",
+        "discussion"
+      ],
+      "session_minutes": 50,
+      "theory_tolerance": 0.7,
+      "prefers_projects": true,
+      "notes": "Can handle longer sessions for research tasks but prefers a clear question and checkpoints."
+    }
+  ],
+  "skills": [
+    {
+      "skill_slug": "biology_basics",
+      "level_history": [
+        {
+          "date": "2022-06",
+          "level": 2
+        },
+        {
+          "date": "2023-06",
+          "level": 3
+        },
+        {
+          "date": "2025-06",
+          "level": 3
+        }
+      ],
+      "evidence": "Class 12 Biology, undergraduate coursework and lab assignments."
+    },
+    {
+      "skill_slug": "lab_techniques",
+      "level_history": [
+        {
+          "date": "2022-09",
+          "level": 1
+        },
+        {
+          "date": "2023-09",
+          "level": 2
+        },
+        {
+          "date": "2025-06",
+          "level": 3
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Undergraduate practicals, project work and postgraduate lab rotation."
+    },
+    {
+      "skill_slug": "genetics",
+      "level_history": [
+        {
+          "date": "2023-09",
+          "level": 1
+        },
+        {
+          "date": "2024-09",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Coursework, genetics practicals and literature review."
+    },
+    {
+      "skill_slug": "research_methods",
+      "level_history": [
+        {
+          "date": "2023-09",
+          "level": 1
+        },
+        {
+          "date": "2025-06",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Final-year project, lab notebook and postgraduate research planning."
+    },
+    {
+      "skill_slug": "statistics",
+      "level_history": [
+        {
+          "date": "2022-09",
+          "level": 1
+        },
+        {
+          "date": "2024-09",
+          "level": 2
+        }
+      ],
+      "evidence": "Coursework and basic analysis of experimental results; still developing confidence."
+    },
+    {
+      "skill_slug": "data_analysis",
+      "level_history": [
+        {
+          "date": "2024-09",
+          "level": 1
+        },
+        {
+          "date": "2026-10",
+          "level": 2
+        }
+      ],
+      "evidence": "Project datasets and lab-result summaries."
+    },
+    {
+      "skill_slug": "communication",
+      "level_history": [
+        {
+          "date": "2022-09",
+          "level": 1
+        },
+        {
+          "date": "2024-09",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 2
+        }
+      ],
+      "evidence": "Lab presentations, research posters and community health survey."
+    },
+    {
+      "skill_slug": "critical_thinking",
+      "level_history": [
+        {
+          "date": "2022-09",
+          "level": 1
+        },
+        {
+          "date": "2024-09",
+          "level": 2
+        },
+        {
+          "date": "2026-10",
+          "level": 3
+        }
+      ],
+      "evidence": "Comparing sources, interpreting experimental results and writing limitations."
+    }
+  ],
+  "weaknesses_and_gaps": [
+    "Advanced statistics and quantitative data interpretation, especially selecting the right test.",
+    "Independent experimental design; often wants confirmation before changing a protocol.",
+    "Scientific writing can become too detailed and needs clearer summaries.",
+    "Bioinformatics tools are new; needs basic coding and data handling before advanced analysis."
+  ],
+  "projects": [
+    {
+      "title": "School water-quality observation",
+      "project_idea_ref": "Local pH and water-quality survey",
+      "year": 2022,
+      "class_or_year": "Class 12",
+      "difficulty": 1,
+      "hours": 14,
+      "description": "Collected a small set of local water samples, recorded pH using classroom kits and wrote a cautious comparison.",
+      "skills": [
+        "biology_basics",
+        "research_methods"
+      ],
+      "status": "completed",
+      "outcome": "Science club display; learned to state limitations and avoid making health claims from a small sample."
+    },
+    {
+      "title": "Microbiology practical portfolio",
+      "project_idea_ref": "Mini research review",
+      "year": 2023,
+      "class_or_year": "B.Sc. Year 1",
+      "difficulty": 1,
+      "hours": 20,
+      "description": "Organised practical notes, observations and short explanations of common microbiology techniques.",
+      "skills": [
+        "biology_basics",
+        "lab_techniques",
+        "communication"
+      ],
+      "status": "completed",
+      "outcome": "Used as a revision portfolio before practical examinations."
+    },
+    {
+      "title": "Antibiotic resistance literature review",
+      "project_idea_ref": "Mini research review",
+      "year": 2024,
+      "class_or_year": "B.Sc. Year 2",
+      "difficulty": 2,
+      "hours": 32,
+      "description": "Read selected papers on antibiotic resistance and summarised mechanisms, study limitations and public-health relevance.",
+      "skills": [
+        "genetics",
+        "research_methods",
+        "critical_thinking"
+      ],
+      "status": "completed",
+      "outcome": "Presented a poster in the department student research day."
+    },
+    {
+      "title": "Plant DNA extraction and documentation",
+      "project_idea_ref": null,
+      "year": 2025,
+      "class_or_year": "B.Sc. Year 3",
+      "difficulty": 2,
+      "hours": 40,
+      "description": "Completed a supervised DNA extraction and documented the protocol, observations and sources of error.",
+      "skills": [
+        "lab_techniques",
+        "biology_basics",
+        "research_methods"
+      ],
+      "status": "completed",
+      "outcome": "Final-year project component; supervisor praised clear lab notes."
+    },
+    {
+      "title": "Introductory bioinformatics workflow",
+      "project_idea_ref": null,
+      "year": 2026,
+      "class_or_year": "M.Sc. Year 1",
+      "difficulty": 2,
+      "hours": 28,
+      "description": "Learning to use a basic sequence-analysis workflow and make simple visual summaries of a small practice dataset.",
+      "skills": [
+        "data_analysis",
+        "python",
+        "research_methods"
+      ],
+      "status": "in_progress",
+      "outcome": "Building confidence with data before choosing a dissertation topic."
+    }
+  ],
+  "activities_and_achievements": [
+    {
+      "type": "club",
+      "name": "School science club",
+      "years": "2021-2022",
+      "role": "Member; helped organise a biology demonstration day."
+    },
+    {
+      "type": "volunteer",
+      "name": "Community health awareness drive (fictional)",
+      "years": "2023",
+      "role": "Helped distribute verified health information and collected anonymous feedback under teacher supervision."
+    },
+    {
+      "type": "project",
+      "name": "Department research poster day",
+      "years": "2024",
+      "role": "Presented a literature-review poster on antibiotic resistance."
+    },
+    {
+      "type": "internship",
+      "name": "Molecular Biology Lab, Pune (fictional)",
+      "years": "2025",
+      "role": "Short supervised summer internship; maintained notes and observed basic laboratory workflows."
+    },
+    {
+      "type": "achievement",
+      "name": "Final-year project presentation",
+      "years": "2025",
+      "role": "Received positive feedback for clear documentation and careful discussion of limitations."
+    }
+  ],
+  "resource_feedback": [
+    {
+      "resource_slug": "khan_biology",
+      "date": "2022-08-05",
+      "rating": 5,
+      "completed": true,
+      "comment": "The diagrams made difficult concepts much easier."
+    },
+    {
+      "resource_slug": "swayam_bio",
+      "date": "2023-09-15",
+      "rating": 4,
+      "completed": true,
+      "comment": "Good structured content; some videos were longer than preferred."
+    },
+    {
+      "resource_slug": "openstax_chemistry",
+      "date": "2023-11-12",
+      "rating": 3,
+      "completed": true,
+      "comment": "Helpful for revision, but she prefers visual summaries."
+    },
+    {
+      "resource_slug": "khan_stats",
+      "date": "2024-09-20",
+      "rating": 3,
+      "completed": false,
+      "comment": "Started statistics practice and wants more biology-related examples."
+    },
+    {
+      "resource_slug": "fastai",
+      "date": "2026-09-01",
+      "rating": 3,
+      "completed": false,
+      "comment": "Interested in data and biology together; the coding parts are still challenging."
+    }
+  ],
+  "career_exploration": {
+    "recommendation_snapshots": [
+      {
+        "date": "2022-06-25",
+        "stage": "explore",
+        "top_careers": [
+          {
+            "career_slug": "doctor",
+            "score": 0.65,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "biotech_researcher",
+            "score": 0.6,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "public_health_professional",
+            "score": 0.55,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "High science and healthcare interests; Biology is strongest, but clinical and research paths are both open.",
+        "what_could_change_it": "Lab experience, patient-facing exposure and research projects could help distinguish the paths."
+      },
+      {
+        "date": "2023-06-20",
+        "stage": "decide",
+        "top_careers": [
+          {
+            "career_slug": "biotech_researcher",
+            "score": 0.72,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "doctor",
+            "score": 0.66,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "public_health_professional",
+            "score": 0.62,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "pharmacist",
+            "score": 0.58,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "She enjoyed lab practicals and scientific questions more than the idea of clinical work; Biology and Chemistry remained strong.",
+        "what_could_change_it": "More lab exposure and conversations with researchers or healthcare professionals."
+      },
+      {
+        "date": "2025-06-15",
+        "stage": "learn",
+        "top_careers": [
+          {
+            "career_slug": "biotech_researcher",
+            "score": 0.8,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "academic_researcher_phd",
+            "score": 0.68,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "public_health_professional",
+            "score": 0.65,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "data_scientist",
+            "score": 0.55,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "Final-year research project and literature review strengthened research interests; social impact and data interests grew.",
+        "what_could_change_it": "Postgraduate research experience, quantitative methods and bioinformatics exposure."
+      },
+      {
+        "date": "2026-10-10",
+        "stage": "build",
+        "top_careers": [
+          {
+            "career_slug": "biotech_researcher",
+            "score": 0.84,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "academic_researcher_phd",
+            "score": 0.76,
+            "confidence": "Moderate"
+          },
+          {
+            "career_slug": "public_health_professional",
+            "score": 0.7,
+            "confidence": "Emerging"
+          },
+          {
+            "career_slug": "data_scientist",
+            "score": 0.62,
+            "confidence": "Emerging"
+          }
+        ],
+        "why": "M.Sc. lab rotation confirms interest in research; bioinformatics and health impact are developing adjacent interests.",
+        "what_could_change_it": "Dissertation topic, independent experimental planning and data-analysis progress."
+      }
+    ],
+    "career_history": [
+      {
+        "date": "2023-06-20",
+        "change": "Recommendation ranking updated: biotech_researcher leads",
+        "trigger": "She enjoyed lab practicals and scientific questions more than the idea of clinical work; Biology and Chemistry remained strong."
+      },
+      {
+        "date": "2025-06-15",
+        "change": "Recommendation ranking updated: biotech_researcher leads",
+        "trigger": "Final-year research project and literature review strengthened research interests; social impact and data interests grew."
+      },
+      {
+        "date": "2026-10-10",
+        "change": "Recommendation ranking updated: biotech_researcher leads",
+        "trigger": "M.Sc. lab rotation confirms interest in research; bioinformatics and health impact are developing adjacent interests."
+      }
+    ],
+    "recommendation_feedback": [
+      {
+        "date": "2022-06-25",
+        "career_slug": "doctor",
+        "reaction": "neutral",
+        "comment": "High science and healthcare interests; Biology is strongest, but clinical and research paths are both open."
+      },
+      {
+        "date": "2023-06-20",
+        "career_slug": "biotech_researcher",
+        "reaction": "interested",
+        "comment": "She enjoyed lab practicals and scientific questions more than the idea of clinical work; Biology and Chemistry remained strong."
+      },
+      {
+        "date": "2025-06-15",
+        "career_slug": "biotech_researcher",
+        "reaction": "interested",
+        "comment": "Final-year research project and literature review strengthened research interests; social impact and data interests grew."
+      },
+      {
+        "date": "2026-10-10",
+        "career_slug": "biotech_researcher",
+        "reaction": "interested",
+        "comment": "M.Sc. lab rotation confirms interest in research; bioinformatics and health impact are developing adjacent interests."
+      }
+    ],
+    "opportunities_tracked": []
+  },
+  "goals": {
+    "short_term": [
+      {
+        "goal": "Complete M.Sc. semester 3 and improve statistical analysis confidence",
+        "target": "2027-01"
+      },
+      {
+        "goal": "Finish introductory bioinformatics practice workflow",
+        "target": "2027-03"
+      },
+      {
+        "goal": "Prepare a dissertation topic shortlist with supervisor feedback",
+        "target": "2027-02"
+      }
+    ],
+    "medium_term": [
+      {
+        "goal": "Complete M.Sc. dissertation and present findings clearly",
+        "target": "2027-06"
+      },
+      {
+        "goal": "Decide between research assistant role and Ph.D. applications",
+        "target": "2027-08"
+      }
+    ],
+    "long_term": [
+      {
+        "goal": "Work in biotechnology research with a focus on health or environmental impact",
+        "target": "2032"
+      }
+    ],
+    "parent_expectation_note": "Family values stable healthcare-related work, while Ananya wants to try research and keep public-health applications in view."
+  },
+  "roadmaps": [
+    {
+      "id": "ananya-road-2023",
+      "created": "2023-06-15",
+      "stage": "decide",
+      "target_career_slug": "biotech_researcher",
+      "status": "completed",
+      "items": [
+        {
+          "title": "Explore lab-based life-science careers",
+          "type": "milestone",
+          "status": "done"
+        },
+        {
+          "title": "Complete undergraduate biology and biotechnology coursework",
+          "type": "milestone",
+          "status": "done"
+        },
+        {
+          "title": "Complete a research literature review",
+          "type": "project",
+          "status": "done"
+        },
+        {
+          "title": "Try supervised laboratory internship",
+          "type": "milestone",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "id": "ananya-road-2026",
+      "created": "2026-09-01",
+      "stage": "build",
+      "target_career_slug": "biotech_researcher",
+      "status": "in_progress",
+      "items": [
+        {
+          "title": "Improve statistics for experimental data",
+          "type": "resource",
+          "resource_slug": "khan_stats",
+          "status": "in_progress"
+        },
+        {
+          "title": "Complete introductory bioinformatics practice",
+          "type": "project",
+          "status": "in_progress"
+        },
+        {
+          "title": "Develop dissertation proposal and research question",
+          "type": "milestone",
+          "status": "planned"
+        },
+        {
+          "title": "Prepare research poster and short presentation",
+          "type": "project",
+          "status": "planned"
+        }
+      ]
+    }
+  ],
+  "journal_entries": [
+    {
+      "date": "2022-07-01",
+      "stage": "explore",
+      "text": "Biology is the subject I look forward to most. I like learning about the body, but I also wonder how cells and genes work behind the scenes."
+    },
+    {
+      "date": "2022-12-10",
+      "stage": "explore",
+      "text": "Medicine sounds meaningful but I am not sure I want to work directly with patients. I want to see what research is actually like."
+    },
+    {
+      "date": "2023-08-20",
+      "stage": "learn",
+      "text": "The first lab practicals were intimidating, but I liked following a procedure and seeing a result."
+    },
+    {
+      "date": "2024-04-15",
+      "stage": "learn",
+      "text": "The health survey made me realise that research can help people even if you are not a doctor. I liked asking questions and organising the responses."
+    },
+    {
+      "date": "2025-05-20",
+      "stage": "learn",
+      "text": "My project took longer than expected. I learned to keep better notes and to say when a result is unclear instead of forcing an explanation."
+    },
+    {
+      "date": "2025-09-05",
+      "stage": "build",
+      "text": "Starting postgraduate study feels like a big step. I am excited about research but worried about statistics and reading papers quickly."
+    },
+    {
+      "date": "2026-10-10",
+      "stage": "build",
+      "text": "I want to combine biology with data tools. I do not need to become a programmer overnight; I can start with small bioinformatics tasks."
+    }
+  ],
+  "reflections": [
+    {
+      "date": "2022-12-20",
+      "period": "Class 12 career review",
+      "prompts_answered": {
+        "what_energised_me": "Biology diagrams, lab demonstrations and learning how diseases work",
+        "what_drained_me": "Physics numericals and making a career choice only because it is expected",
+        "what_i_will_try_next": "Explore both medicine and research before deciding"
+      }
+    },
+    {
+      "date": "2023-12-20",
+      "period": "B.Sc. Year 1 review",
+      "prompts_answered": {
+        "what_energised_me": "Lab practicals and microbiology",
+        "what_drained_me": "Long lab reports and statistics",
+        "what_i_will_try_next": "Use templates for lab notes and practise statistics in small steps"
+      }
+    },
+    {
+      "date": "2025-05-20",
+      "period": "Final-year project review",
+      "prompts_answered": {
+        "what_energised_me": "Research questions, lab work and presenting a poster",
+        "what_drained_me": "Unclear experimental steps and writing too much detail",
+        "what_i_will_try_next": "Continue to postgraduate research and practise concise scientific writing"
+      }
+    },
+    {
+      "date": "2026-10-10",
+      "period": "M.Sc. Year 1 review",
+      "prompts_answered": {
+        "what_energised_me": "Lab rotation, biological data and research discussions",
+        "what_drained_me": "Advanced statistics and feeling slow with new software",
+        "what_i_will_try_next": "Build a basic bioinformatics workflow and plan dissertation questions with a mentor"
+      }
+    }
+  ],
+  "memories": [
+    {
+      "category": "preference",
+      "content": "Prefers visual explanations and lab examples for biology concepts.",
+      "first_seen": "2022-06-25",
+      "confidence": "High"
+    },
+    {
+      "category": "goal",
+      "content": "Wants a research-oriented biotechnology career and is considering a Ph.D. after postgraduate study.",
+      "first_seen": "2025-06-20",
+      "confidence": "Moderate"
+    },
+    {
+      "category": "learning",
+      "content": "Hands-on lab work and a clear research question help her sustain attention.",
+      "first_seen": "2023-09-10",
+      "confidence": "High"
+    },
+    {
+      "category": "skill_gap",
+      "content": "Statistics, bioinformatics and concise scientific writing are active development areas.",
+      "first_seen": "2026-10-10",
+      "confidence": "High"
+    },
+    {
+      "category": "interest",
+      "content": "Biology, healthcare impact, research and data/technology form her strongest interest overlap.",
+      "first_seen": "2026-10-10",
+      "confidence": "High"
+    }
+  ],
+  "mentor_conversations": [
+    {
+      "date": "2022-12-15",
+      "topic": "Medicine or research?",
+      "messages": [
+        {
+          "role": "student",
+          "text": "I like Biology and healthcare, but I am not sure I want to become a doctor. I also like learning how things work in a lab."
+        },
+        {
+          "role": "mentor",
+          "text": "Both paths can make a difference. You can explore clinical careers and research careers separately. A small lab project, a conversation with a researcher and a review of degree options will give you better evidence than choosing only from what people around you suggest."
+        }
+      ]
+    },
+    {
+      "date": "2025-06-20",
+      "topic": "Should I pursue postgraduate study?",
+      "messages": [
+        {
+          "role": "student",
+          "text": "My final project was challenging but I enjoyed it. I want to continue research, but I am nervous that I am not good enough yet."
+        },
+        {
+          "role": "mentor",
+          "text": "You do not need to be fully confident before starting. Your project showed that you can document work, learn methods and discuss limitations. Postgraduate study is a chance to build those skills, and ACIS can help track what is improving."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-10",
+      "topic": "Biology and data skills",
+      "messages": [
+        {
+          "role": "student",
+          "text": "I am interested in bioinformatics but coding and statistics seem difficult. Should I focus only on lab work?"
+        },
+        {
+          "role": "mentor",
+          "text": "Keep your lab strength and add data skills gradually. Start with basic statistics and one small sequence-analysis workflow. You can compare how you feel about the work after a few weeks rather than deciding now that it is or is not for you."
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": 2022,
+      "date": "2022-06-20",
+      "event": "Started her ACIS journey in Class 12; initial interests were Biology, healthcare and science.",
+      "stage": "explore"
+    },
+    {
+      "year": 2022,
+      "date": "2022-07-10",
+      "event": "Completed science and reasoning assessment.",
+      "stage": "explore"
+    },
+    {
+      "year": 2023,
+      "date": "2023-06-15",
+      "event": "Chose a life-science undergraduate route after exploring clinical and research options.",
+      "stage": "decide"
+    },
+    {
+      "year": 2023,
+      "date": "2023-09-10",
+      "event": "First undergraduate lab reflections strengthened biotechnology recommendations.",
+      "stage": "learn"
+    },
+    {
+      "year": 2024,
+      "date": "2024-04-15",
+      "event": "Completed a community health survey activity; social-impact interest increased.",
+      "stage": "learn"
+    },
+    {
+      "year": 2024,
+      "date": "2024-10-01",
+      "event": "Completed literature review project on antibiotic resistance and presented a poster.",
+      "stage": "learn"
+    },
+    {
+      "year": 2025,
+      "date": "2025-06-20",
+      "event": "Completed her undergraduate degree and chose postgraduate research study.",
+      "stage": "learn"
+    },
+    {
+      "year": 2025,
+      "date": "2025-08-15",
+      "event": "Started M.Sc. Biotechnology and joined a lab rotation.",
+      "stage": "build"
+    },
+    {
+      "year": 2026,
+      "date": "2026-10-10",
+      "event": "Postgraduate reflection added bioinformatics and data-analysis skills to the growth roadmap.",
+      "stage": "build"
+    }
+  ],
+  "adaptation_summary": {
+    "start_state": "A Class 12 student with high Biology and science interest and some healthcare interest; ACIS initially showed clinical and research careers together.",
+    "major_shifts": [
+      "Lab practicals and undergraduate project evidence increased biotechnology research over clinical careers.",
+      "A community health activity raised social-impact interest without replacing her science focus.",
+      "Research poster and supervised internship strengthened research methods and academic research options.",
+      "Postgraduate lab rotation increased technology/data interest, adding bioinformatics and data skills as adjacent options."
+    ],
+    "what_stayed_stable": "Science and Biology stayed consistently high; recommendations shifted based on experiences rather than one assessment.",
+    "models_separation_example": {
+      "career_model": "Maintains biotechnology research as the leading fit and keeps academic research and public health as adjacent options.",
+      "learning_model": "Prioritises diagrams, lab practice, research questions and manageable reading sessions.",
+      "growth_model": "Tracks lab techniques, biology, genetics, research methods and communication; highlights statistics and bioinformatics gaps."
+    }
+  }
+}

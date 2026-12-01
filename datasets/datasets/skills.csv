@@ -1,0 +1,199 @@
+slug,name,category,source_key
+programming_fundamentals,Programming fundamentals,technical,acis_curated
+python,Python,technical,acis_curated
+c_cpp,C / C++,technical,acis_curated
+data_structures,Data structures,technical,acis_curated
+algorithms,Algorithms,technical,acis_curated
+git,Git & version control,technical,acis_curated
+sql,SQL & databases,technical,acis_curated
+web_development,Web development,technical,acis_curated
+statistics,Statistics,math,acis_curated
+linear_algebra,Linear algebra,math,acis_curated
+calculus,Calculus,math,acis_curated
+machine_learning,Machine learning,technical,acis_curated
+deep_learning,Deep learning,technical,acis_curated
+data_analysis,Data analysis,technical,acis_curated
+data_visualization,Data visualisation,technical,acis_curated
+electronics_basics,Electronics basics,engineering,acis_curated
+embedded_systems,Embedded systems,engineering,acis_curated
+cad,CAD modelling,engineering,acis_curated
+mechanics,Engineering mechanics,engineering,acis_curated
+control_systems,Control systems,engineering,acis_curated
+ros,Robotics software (ROS),engineering,acis_curated
+design_thinking,Design thinking,design,acis_curated
+figma,Interface design tools,design,acis_curated
+user_research,User research,design,acis_curated
+visual_design,Visual design,design,acis_curated
+biology_basics,Biology fundamentals,science,acis_curated
+lab_techniques,Laboratory techniques,science,acis_curated
+bioinformatics,Bioinformatics,science,acis_curated
+research_methods,Research methods,science,acis_curated
+communication,Communication,soft,acis_curated
+writing,Writing,soft,acis_curated
+critical_thinking,Critical thinking,soft,acis_curated
+problem_solving,Problem solving,soft,acis_curated
+teamwork,Teamwork,soft,acis_curated
+public_speaking,Public speaking,soft,acis_curated
+accounting,Accounting,business,acis_curated
+financial_analysis,Financial analysis,business,acis_curated
+business_strategy,Business strategy,business,acis_curated
+networking_basics,Computer networking,technical,acis_curated
+security_fundamentals,Security fundamentals,technical,acis_curated
+legal_reasoning,Legal reasoning,law,acis_curated
+entrepreneurship,Entrepreneurship,business,acis_curated
+clinical_basics,Clinical foundations,health,acis_curated
+javascript,JavaScript,technical,acis_curated
+typescript,TypeScript,technical,acis_curated
+react,React & front-end frameworks,technical,acis_curated
+nodejs_backend,Back-end development (Node.js / APIs),technical,acis_curated
+api_design,API design,technical,acis_curated
+mobile_development,Mobile app development,technical,acis_curated
+cloud_computing,Cloud computing,technical,acis_curated
+devops_ci_cd,DevOps & CI/CD,technical,acis_curated
+linux,Linux & command line,technical,acis_curated
+operating_systems,Operating systems,technical,acis_curated
+computer_architecture,Computer architecture,technical,acis_curated
+system_design,Software system design,technical,acis_curated
+software_testing,Software testing & QA,technical,acis_curated
+data_engineering,Data engineering & pipelines,technical,acis_curated
+game_development,Game development,technical,acis_curated
+digital_logic,Digital logic design,engineering,acis_curated
+vlsi_design,VLSI & chip design,engineering,acis_curated
+product_management,Product management,business,acis_curated
+discrete_math,Discrete mathematics,math,acis_curated
+probability,Probability,math,acis_curated
+optimization,Optimisation,math,acis_curated
+econometrics,Econometrics,math,acis_curated
+actuarial_modelling,Actuarial modelling,math,acis_curated
+structural_analysis,Structural analysis,engineering,acis_curated
+thermodynamics,Thermodynamics,engineering,acis_curated
+fluid_mechanics,Fluid mechanics,engineering,acis_curated
+circuit_analysis,Circuit analysis,engineering,acis_curated
+power_systems,Power systems,engineering,acis_curated
+chemical_process,Chemical process engineering,engineering,acis_curated
+materials_science,Materials science,engineering,acis_curated
+aerodynamics,Aerodynamics & flight mechanics,engineering,acis_curated
+signal_processing,Signal processing,engineering,acis_curated
+manufacturing,Manufacturing processes,engineering,acis_curated
+surveying_gis,Surveying & GIS,engineering,acis_curated
+architectural_design,Architectural design,design,acis_curated
+graphic_design,Graphic design,design,acis_curated
+typography,Typography,design,acis_curated
+illustration,Drawing & illustration,design,acis_curated
+animation,Animation,design,acis_curated
+three_d_modelling,3D modelling,design,acis_curated
+video_editing,Video editing,design,acis_curated
+photography,Photography,design,acis_curated
+sound_design,Audio & sound design,design,acis_curated
+fashion_design,Fashion design,design,acis_curated
+interior_design,Interior design,design,acis_curated
+art_history,Art & design history,design,acis_curated
+filmmaking,Filmmaking & direction,design,acis_curated
+physics_fundamentals,Physics fundamentals,science,acis_curated
+chemistry_fundamentals,Chemistry fundamentals,science,acis_curated
+analytical_chemistry,Analytical chemistry,science,acis_curated
+ecology,Ecology & environment,science,acis_curated
+genetics,Genetics,science,acis_curated
+geology,Geology & earth science,science,acis_curated
+remote_sensing,Remote sensing,science,acis_curated
+agronomy,Agronomy & crop science,science,acis_curated
+astronomy,Astronomy & space science,science,acis_curated
+forensic_analysis,Forensic analysis,science,acis_curated
+scientific_writing,Scientific writing,science,acis_curated
+field_research,Field research,science,acis_curated
+anatomy_physiology,Anatomy & physiology,health,acis_curated
+pharmacology,Pharmacology,health,acis_curated
+nursing_care,Nursing care,health,acis_curated
+patient_communication,Patient communication,health,acis_curated
+psychology_fundamentals,Psychology fundamentals,health,acis_curated
+counselling,Counselling skills,health,acis_curated
+nutrition_science,Nutrition science,health,acis_curated
+epidemiology,Epidemiology,health,acis_curated
+public_health,Public health,health,acis_curated
+veterinary_science,Veterinary science,health,acis_curated
+physiotherapy,Physiotherapy & rehabilitation,health,acis_curated
+dental_science,Dental science,health,acis_curated
+medical_ethics,Medical ethics,health,acis_curated
+marketing,Marketing,business,acis_curated
+digital_marketing,Digital marketing & SEO,business,acis_curated
+market_research,Market research,business,acis_curated
+sales,Sales,business,acis_curated
+hr_management,People & HR management,business,acis_curated
+operations_management,Operations management,business,acis_curated
+economics,Economics,business,acis_curated
+project_management,Project management,business,acis_curated
+negotiation,Negotiation,business,acis_curated
+risk_management,Risk management,business,acis_curated
+taxation_audit,Taxation & auditing,business,acis_curated
+brand_strategy,Brand strategy,business,acis_curated
+consulting_skills,Consulting & structured problem solving,business,acis_curated
+constitutional_law,Constitutional law,law,acis_curated
+corporate_law,Corporate & commercial law,law,acis_curated
+criminal_law,Criminal law & procedure,law,acis_curated
+contract_drafting,Contract drafting,law,acis_curated
+legal_research,Legal research,law,acis_curated
+intellectual_property,Intellectual property law,law,acis_curated
+court_advocacy,Court advocacy,law,acis_curated
+compliance,Regulatory compliance,law,acis_curated
+public_policy,Public policy,law,acis_curated
+public_administration,Public administration,law,acis_curated
+current_affairs,Current affairs & general awareness,law,acis_curated
+journalism_reporting,News reporting,media,acis_curated
+editing,Editing & proofreading,media,acis_curated
+interviewing,Interviewing,media,acis_curated
+fact_checking,Fact-checking & verification,media,acis_curated
+broadcasting,Broadcast & on-camera skills,media,acis_curated
+copywriting,Copywriting,media,acis_curated
+content_strategy,Content strategy,media,acis_curated
+social_media,Social media management,media,acis_curated
+translation,Translation & multilingual skills,media,acis_curated
+storytelling,Storytelling,media,acis_curated
+data_journalism,Data journalism,media,acis_curated
+leadership,Leadership,soft,acis_curated
+empathy,Empathy & active listening,soft,acis_curated
+time_management,Time management,soft,acis_curated
+ethics,Professional ethics,soft,acis_curated
+adaptability,Adaptability,soft,acis_curated
+creativity,Creative thinking,soft,acis_curated
+community_development,Community development,social,acis_curated
+social_research,Social research & surveys,social,acis_curated
+urban_planning,Urban & regional planning,social,acis_curated
+ngo_management,NGO & programme management,social,acis_curated
+fundraising,Fundraising & grant writing,social,acis_curated
+teaching_pedagogy,Teaching & pedagogy,social,acis_curated
+curriculum_design,Curriculum design,social,acis_curated
+special_education,Special & inclusive education,social,acis_curated
+aviation_basics,Aviation fundamentals,vocational,acis_curated
+physical_fitness,Physical fitness & discipline,vocational,acis_curated
+sports_science,Sports science & coaching,vocational,acis_curated
+culinary_skills,Culinary skills,vocational,acis_curated
+hospitality_management,Hospitality management,vocational,acis_curated
+first_aid,First aid,health,acis_curated
+quantitative_aptitude,Quantitative aptitude (entrance-exam style),math,acis_curated
+logical_reasoning,Logical and analytical reasoning,math,acis_curated
+english_verbal_ability,English comprehension and verbal ability,soft,acis_curated
+general_awareness,General knowledge and current affairs awareness,social,acis_curated
+exam_strategy,Exam preparation strategy and time management,soft,acis_curated
+acting_performance,Acting and stage performance,design,acis_curated
+dance_movement,Dance and movement,design,acis_curated
+stagecraft,"Stagecraft, production and theatre management",design,acis_curated
+banking_operations,Banking operations and retail banking products,business,acis_curated
+financial_planning,Personal financial planning and investing basics,business,acis_curated
+farm_management,Farm and agri-enterprise management,science,acis_curated
+crop_science,Crop and soil science,science,acis_curated
+food_science,Food science and processing,science,acis_curated
+industrial_design,Industrial and product design,design,acis_curated
+supply_chain_management,Supply chain and logistics management,business,acis_curated
+renewable_energy,Renewable energy systems,engineering,acis_curated
+educational_technology,Educational technology and digital learning design,social,acis_curated
+counselling_assessment,Psychometric assessment and career counselling,social,acis_curated
+organisational_behaviour,Organisational behaviour and workplace psychology,social,acis_curated
+ayush_systems,"AYUSH systems of medicine (Ayurveda, Homoeopathy, Unani)",health,acis_curated
+forestry_wildlife,Forestry and wildlife conservation,science,acis_curated
+video_production_broadcast,Video production for broadcast and digital media,media,acis_curated
+audience_analytics,Audience analytics and creator economy basics,media,acis_curated
+gst_income_tax,GST and income-tax practice,business,acis_curated
+data_cleaning,Data cleaning and spreadsheet analysis,technical,acis_curated
+regional_languages,Working in Indian regional languages,media,acis_curated
+legal_internships_moots,Moot court and legal drafting practice,law,acis_curated
+research_proposal_writing,Research proposal and grant writing,science,acis_curated

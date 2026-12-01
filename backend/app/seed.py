@@ -10,7 +10,7 @@ from sqlalchemy.orm import Session
 from app import models as m
 from app.services.embeddings import embed
 
-DATA_DIR = Path(__file__).resolve().parents[2] / "datasets"
+DATA_DIR = Path(__file__).resolve().parents[2] / "datasets" / "datasets"
 
 
 def _csv(name):
@@ -121,9 +121,12 @@ def seed(db: Session, data_dir: Path | None = None) -> dict:
     for r in _csv("market_updates.csv"):
         if not r["url"] or not r["retrieved_on"]:
             continue
-        db.add(m.MarketUpdate(title=r["title"], summary=r["summary"], url=r["url"],
-                              retrieved_on=_date(r["retrieved_on"]), career_slugs=r["careers"].split(";"),
-                              source_id=sources.get(r["source_key"]), embedding=embed(r["title"])))
+        row = db.scalars(select(m.MarketUpdate).where(m.MarketUpdate.url == r["url"])).first() or m.MarketUpdate(
+            url=r["url"])
+        row.title, row.summary = r["title"], r["summary"]
+        row.retrieved_on, row.career_slugs = _date(r["retrieved_on"]), r["careers"].split(";")
+        row.source_id, row.embedding = sources.get(r["source_key"]), embed(r["title"])
+        db.add(row)
         mu += 1
 
     db.commit()

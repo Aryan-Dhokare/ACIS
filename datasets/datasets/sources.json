@@ -1,0 +1,362 @@
+[
+  {
+    "key": "acis_curated",
+    "name": "ACIS curated sample",
+    "url": "",
+    "licence": "Project-authored; CC BY 4.0 intended",
+    "attribution": "Written by the ACIS team as starter data. Career names and skill vocabulary follow the general categories used by O*NET and ESCO, but no records were copied from them.",
+    "last_verified": null,
+    "note": "Interest/aptitude weights, theory_level and session_minutes are the team's own annotations, not published statistics. Replace with real imports (an ESCO/O*NET import script has not been written yet) for the final evaluation."
+  },
+  {
+    "key": "freecodecamp",
+    "name": "freeCodeCamp",
+    "url": "https://www.freecodecamp.org/",
+    "licence": "Free curriculum; see site terms (code under BSD-3-Clause)",
+    "attribution": "freeCodeCamp.org",
+    "last_verified": null,
+    "note": "Link points to the site; course pages not individually verified."
+  },
+  {
+    "key": "nptel",
+    "name": "NPTEL",
+    "url": "https://nptel.ac.in/",
+    "licence": "See NPTEL terms of use",
+    "attribution": "NPTEL, Ministry of Education, Govt. of India / IITs and IISc",
+    "last_verified": null,
+    "note": "Link points to the catalogue; individual courses must be checked before use."
+  },
+  {
+    "key": "swayam",
+    "name": "SWAYAM",
+    "url": "https://swayam.gov.in/",
+    "licence": "See SWAYAM terms of use",
+    "attribution": "SWAYAM, Ministry of Education, Govt. of India",
+    "last_verified": null,
+    "note": "Link points to the portal."
+  },
+  {
+    "key": "cs50",
+    "name": "Harvard CS50",
+    "url": "https://cs50.harvard.edu/",
+    "licence": "CC BY-NC-SA 4.0 (course materials)",
+    "attribution": "Harvard University / CS50",
+    "last_verified": null,
+    "note": ""
+  },
+  {
+    "key": "khan",
+    "name": "Khan Academy",
+    "url": "https://www.khanacademy.org/",
+    "licence": "CC BY-NC-SA (most content)",
+    "attribution": "Khan Academy",
+    "last_verified": null,
+    "note": ""
+  },
+  {
+    "key": "others",
+    "name": "Other free providers",
+    "url": "",
+    "licence": "Per provider",
+    "attribution": "fast.ai, Kaggle, MIT OpenCourseWare, The Odin Project",
+    "last_verified": null,
+    "note": "Per-resource URLs are the providers' main pages."
+  },
+  {
+    "key": "mozilla_mdn",
+    "name": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/",
+    "licence": "Content CC BY-SA (see site terms)",
+    "attribution": "Mozilla and individual contributors",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "kaggle",
+    "name": "Kaggle Learn",
+    "url": "https://www.kaggle.com/learn",
+    "licence": "See Kaggle terms of use",
+    "attribution": "Kaggle",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "mit_ocw",
+    "name": "MIT OpenCourseWare",
+    "url": "https://ocw.mit.edu/",
+    "licence": "Mostly CC BY-NC-SA 4.0 (see each course page)",
+    "attribution": "Massachusetts Institute of Technology",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "openstax",
+    "name": "OpenStax",
+    "url": "https://openstax.org/",
+    "licence": "Textbooks are CC BY 4.0 unless stated on the book page",
+    "attribution": "OpenStax, Rice University",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "phet",
+    "name": "PhET Interactive Simulations",
+    "url": "https://phet.colorado.edu/",
+    "licence": "Simulations CC BY 4.0 unless stated",
+    "attribution": "University of Colorado Boulder",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "who",
+    "name": "World Health Organization learning platforms",
+    "url": "https://openwho.org/",
+    "licence": "See WHO terms of use",
+    "attribution": "World Health Organization",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "google_news_initiative",
+    "name": "Google News Initiative Training Center",
+    "url": "https://newsinitiative.withgoogle.com/",
+    "licence": "See Google terms",
+    "attribution": "Google News Initiative",
+    "last_verified": "2026-12-01",
+    "note": "Page opened on 2026-12-01; it lists lessons on search, verification, data journalism and partner courses. Individual lesson links not checked."
+  },
+  {
+    "key": "gov_india",
+    "name": "Government of India portals",
+    "url": "https://www.india.gov.in/",
+    "licence": "See each portal's terms and the Government Open Data licence where stated",
+    "attribution": "Government of India ministries, councils and agencies",
+    "last_verified": null,
+    "note": "Links point to the provider's pages; individual pages have not been link-checked yet (run scripts/check_links.py)."
+  },
+  {
+    "key": "nats",
+    "name": "National Apprenticeship Training Scheme (NATS)",
+    "url": "https://nats.education.gov.in/about-us.php",
+    "licence": "Official government information; see site terms",
+    "attribution": "Ministry of Education, Government of India",
+    "last_verified": "2026-12-01",
+    "note": "Page opened on 2026-12-01; eligibility text paraphrased from the About page, which states no deadline."
+  },
+  {
+    "key": "dst_inspire",
+    "name": "INSPIRE-SHE (Department of Science & Technology)",
+    "url": "https://www.indiascienceandtechnology.gov.in/nurturing-minds/scholarships/post-graduation/inspire-she-innovation-science-pursuit-inspired",
+    "licence": "Official government information; see site terms",
+    "attribution": "Department of Science & Technology, Government of India",
+    "last_verified": "2026-12-01",
+    "note": "Page opened on 2026-12-01; it states eligibility and benefits but no application deadline or process."
+  },
+  {
+    "key": "nsp",
+    "name": "National Scholarship Portal",
+    "url": "https://scholarships.gov.in/Students",
+    "licence": "Official government information; see site terms",
+    "attribution": "National Scholarship Portal, Government of India",
+    "last_verified": "2026-12-01",
+    "note": "Student page opened on 2026-12-01; it showed academic year 2026-27 with a student closing date of 31-10-2026. Dates change every cycle."
+  },
+  {
+    "key": "pib",
+    "name": "Press Information Bureau",
+    "url": "https://www.pib.gov.in/",
+    "licence": "Government press releases; see site terms",
+    "attribution": "Press Information Bureau, Government of India",
+    "last_verified": "2026-12-01",
+    "note": "Release PRID=2061909 (4 Oct 2024) opened on 2026-12-01. It describes the PM Internship Scheme pilot; the live portal (pminternship.mca.gov.in) could not be opened, so current-round details are unverified."
+  },
+  {
+    "key": "outreachy",
+    "name": "Outreachy",
+    "url": "https://www.outreachy.org/apply/eligibility/",
+    "licence": "See Outreachy terms",
+    "attribution": "Outreachy",
+    "last_verified": "2026-12-01",
+    "note": "Eligibility page opened on 2026-12-01; it said applications were closed and gave an internship period of 7 Dec 2026 to 8 Mar 2027."
+  },
+  {
+    "key": "teach_for_india",
+    "name": "Teach For India",
+    "url": "https://www.teachforindia.org/how-to-be-a-fellow",
+    "licence": "See Teach For India terms",
+    "attribution": "Teach For India",
+    "last_verified": "2026-12-01",
+    "note": "Page opened on 2026-12-01; it covered the 2027 cohort but gave no opening/closing dates."
+  },
+  {
+    "key": "gsoc",
+    "name": "Google Summer of Code",
+    "url": "https://developers.google.com/open-source/gsoc/timeline",
+    "licence": "See Google terms",
+    "attribution": "Google Open Source",
+    "last_verified": "2026-12-01",
+    "note": "Timeline page opened on 2026-12-01; it showed the 2026 schedule only. The next cycle's dates were not published on that page."
+  },
+  {
+    "key": "weforum",
+    "name": "World Economic Forum",
+    "url": "https://www.weforum.org/",
+    "licence": "See WEF terms of use",
+    "attribution": "World Economic Forum",
+    "last_verified": "2026-12-01",
+    "note": "Future of Jobs Report 2025 press release opened on 2026-12-01."
+  },
+  {
+    "key": "newsonair",
+    "name": "All India Radio News (Prasar Bharati)",
+    "url": "https://www.newsonair.gov.in/",
+    "licence": "See site terms",
+    "attribution": "All India Radio News",
+    "last_verified": "2026-12-01",
+    "note": "Article on YUVA AI for ALL opened on 2026-12-01."
+  },
+  {
+    "key": "pmrf",
+    "name": "Prime Minister's Research Fellowship (PMRF)",
+    "url": "https://www.pmrf.in/guidelines.html",
+    "licence": "See site terms",
+    "attribution": "Ministry of Education, Government of India (PMRF portal)",
+    "last_verified": "2026-12-01",
+    "note": "Guidelines page and PMRF documents read via search results on 2026-12-01."
+  },
+  {
+    "key": "sih",
+    "name": "Smart India Hackathon",
+    "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2083154",
+    "licence": "Government of India press material; see PIB terms",
+    "attribution": "Ministry of Education / AICTE (Smart India Hackathon), PIB",
+    "last_verified": "2026-12-01",
+    "note": "PIB background document on SIH 2024 and SIH guidelines PDFs read via search results on 2026-12-01. Portal: https://www.sih.gov.in/ (home page not opened)."
+  },
+  {
+    "key": "nmmss",
+    "name": "National Means-cum-Merit Scholarship Scheme (NMMSS)",
+    "url": "https://dsel.education.gov.in/scheme/nmmss",
+    "licence": "See site terms",
+    "attribution": "Department of School Education and Literacy, Ministry of Education",
+    "last_verified": "2026-12-01",
+    "note": "Scheme page and PIB note read via search results on 2026-12-01."
+  },
+  {
+    "key": "hbcse",
+    "name": "HBCSE National Olympiad Programme",
+    "url": "https://olympiads.hbcse.tifr.res.in/",
+    "licence": "See site terms",
+    "attribution": "Homi Bhabha Centre for Science Education (TIFR)",
+    "last_verified": "2026-12-01",
+    "note": "Official site pages and 2025-26 / 2026-27 brochures appeared in search results on 2026-12-01."
+  },
+  {
+    "key": "pib_aishe",
+    "name": "AISHE 2021-22 (Ministry of Education) via PIB",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1999713",
+    "licence": "Government of India press material",
+    "attribution": "PIB / Ministry of Education",
+    "last_verified": "2026-12-01",
+    "note": "Press release dated 25 Jan 2024. Later AISHE editions may exist; check education.gov.in."
+  },
+  {
+    "key": "pib_udise",
+    "name": "UDISE+ 2021-22 (Ministry of Education) via PIB",
+    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1873307",
+    "licence": "Government of India press material",
+    "attribution": "PIB / Ministry of Education",
+    "last_verified": "2026-12-01",
+    "note": "Press release dated 3 Nov 2022. Later UDISE+ editions may exist."
+  },
+  {
+    "key": "nta",
+    "name": "National Testing Agency",
+    "url": "https://nta.ac.in/",
+    "licence": "See site terms",
+    "attribution": "National Testing Agency, Government of India",
+    "last_verified": null,
+    "note": "Official exam site named in exams.csv; page not opened during this update."
+  },
+  {
+    "key": "ncert",
+    "name": "NCERT",
+    "url": "https://ncert.nic.in/",
+    "licence": "See site terms",
+    "attribution": "NCERT",
+    "last_verified": null,
+    "note": "Official site; page not individually verified."
+  },
+  {
+    "key": "cbse",
+    "name": "Central Board of Secondary Education",
+    "url": "https://www.cbse.gov.in/",
+    "licence": "See site terms",
+    "attribution": "CBSE",
+    "last_verified": null,
+    "note": "Official site named in school_streams.csv; page not opened."
+  },
+  {
+    "key": "cisce",
+    "name": "Council for the Indian School Certificate Examinations",
+    "url": "https://www.cisce.org/",
+    "licence": "See site terms",
+    "attribution": "CISCE",
+    "last_verified": null,
+    "note": "Official site named in school_streams.csv; page not opened."
+  },
+  {
+    "key": "nios",
+    "name": "National Institute of Open Schooling",
+    "url": "https://www.nios.ac.in/",
+    "licence": "See site terms",
+    "attribution": "NIOS",
+    "last_verified": null,
+    "note": "Official site named in school_streams.csv; page not opened."
+  },
+  {
+    "key": "upsc",
+    "name": "Union Public Service Commission",
+    "url": "https://upsc.gov.in/",
+    "licence": "See site terms",
+    "attribution": "UPSC",
+    "last_verified": null,
+    "note": "Official site named in exams.csv; page not opened."
+  },
+  {
+    "key": "icai",
+    "name": "Institute of Chartered Accountants of India",
+    "url": "https://www.icai.org/",
+    "licence": "See site terms",
+    "attribution": "ICAI",
+    "last_verified": null,
+    "note": "Official site named in exams.csv; page not opened."
+  },
+  {
+    "key": "ncs",
+    "name": "National Career Service",
+    "url": "https://www.ncs.gov.in/",
+    "licence": "See site terms",
+    "attribution": "Ministry of Labour and Employment, Government of India",
+    "last_verified": null,
+    "note": "Official job and career portal; not opened during this update."
+  },
+  {
+    "key": "skill_india",
+    "name": "Skill India Digital Hub",
+    "url": "https://www.skillindiadigital.gov.in/",
+    "licence": "See site terms",
+    "attribution": "Ministry of Skill Development and Entrepreneurship",
+    "last_verified": null,
+    "note": "Not opened during this update."
+  },
+  {
+    "key": "acis_illustrative",
+    "name": "ACIS illustrative / synthetic data",
+    "url": "",
+    "licence": "Project-authored; CC BY 4.0 intended",
+    "attribution": "Written by the ACIS team",
+    "last_verified": "",
+    "note": "SYNTHETIC / ILLUSTRATIVE. Role titles, experience bands and salary ranges are planning illustrations authored by the team, not statistics from any survey. Replace with sourced data (for example PLFS, AICTE or institute placement reports) before showing as fact."
+  }
+]

@@ -1,10 +1,13 @@
 "use client";
 import { Suspense, useEffect, useMemo, useState, type FormEvent } from "react";
 import { useSearchParams } from "next/navigation";
-import { Bar, BarChart, CartesianGrid, ResponsiveContainer, Tooltip, XAxis, YAxis } from "recharts";
+import {
+  Bar, BarChart, CartesianGrid, Legend, PolarAngleAxis, PolarGrid, PolarRadiusAxis,
+  Radar, RadarChart, ResponsiveContainer, Tooltip, XAxis, YAxis,
+} from "recharts";
 import { NeedsAssessment, ModelTag } from "@/components/domain";
-import { AsyncPanel, Panel, SkillBar } from "@/components/panels";
-import { Button, Chip, EmptyState, Notice, PageHeader, SelectField } from "@/components/ui";
+import { AsyncPanel, Panel, SkillBar, Stat } from "@/components/panels";
+import { Button, Card, Chip, EmptyState, Notice, PageHeader, SelectField } from "@/components/ui";
 import { ApiError } from "@/lib/api";
 import { acis } from "@/lib/endpoints";
 import { humanize } from "@/lib/format";
@@ -33,8 +36,21 @@ function Skills() {
   const byCategory = useMemo(() => {
     const m = new Map<string, number[]>();
     for (const s of mine.data ?? []) m.set(s.category || "other", [...(m.get(s.category || "other") ?? []), s.level]);
-    return [...m.entries()].map(([cat, lv]) => ({ category: humanize(cat), level: Math.round((lv.reduce((a, b) => a + b, 0) / lv.length) * 10) / 10 }));
+    return [...m.entries()].map(([cat, lv]) => ({
+      category: humanize(cat),
+      level: Math.round((lv.reduce((a, b) => a + b, 0) / lv.length) * 10) / 10,
+      count: lv.length,
+    }));
   }, [mine.data]);
+
+  const gapChartData = useMemo(() => {
+    return (gap.data?.skills ?? []).slice(0, 8).map((s) => ({
+      skill: s.skill.length > 20 ? `${s.skill.slice(0, 19)}…` : s.skill,
+      fullSkill: s.skill,
+      current: s.current_level,
+      required: s.required_level,
+    }));
+  }, [gap.data]);
 
   async function save(e: FormEvent) {
     e.preventDefault();
@@ -47,10 +63,95 @@ function Skills() {
   if (portfolio.data === null && !portfolio.loading && !preset) return <><PageHeader title="Skills" /><NeedsAssessment /></>;
   const order = gap.data?.skills ?? [];
   const learnFirst = new Set(order.filter((s) => s.status !== "met").slice(0, 3).map((s) => s.slug));
+  const metCount = order.filter((s) => s.status === "met").length;
+  const inProgCount = order.filter((s) => s.status === "in_progress").length;
+  const missingCount = order.filter((s) => s.status === "missing").length;
+  const sortedMine = [...(mine.data ?? [])].sort((a, b) => b.level - a.level || a.name.localeCompare(b.name));
 
   return (
-    <div>
-      <PageHeader eyebrow="Growth model" title="Skills dashboard" description="Where you stand against what a career asks for, and the skills worth learning first. Levels run from 1 (beginner) to 5 (expert) and are set by you." />
+    <div className="space-y-6">
+      <PageHeader
+        eyebrow="Growth model · Skill Matrix"
+        title="Skills dashboard"
+        description="Where you stand against what a career asks for, and the skills worth learning first. Levels run from 1 (beginner) to 5 (expert) and are set by you."
+      />
+
+      <Card className="p-5">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+          <Stat label="Skills tracked" value={mine.data?.length ?? 0} />
+          <Stat label="Skills met" value={metCount} hint={gap.data?.career ? `for ${gap.data.career}` : undefined} />
+          <Stat label="In progress" value={inProgCount} />
+          <Stat label="To start" value={missingCount} />
+        </div>
+        {order.length > 0 && (
+          <div className="mt-4">
+            <div className="flex h-2.5 overflow-hidden rounded-full bg-ink/10" role="img" aria-label={`Skill readiness: ${metCount} met, ${inProgCount} in progress, ${missingCount} to start`}>
+              <div className="bg-ok transition-[width] duration-500" style={{ width: `${(metCount / order.length) * 100}%` }} />
+              <div className="bg-growth transition-[width] duration-500" style={{ width: `${(inProgCount / order.length) * 100}%` }} />
+            </div>
+            <div className="mt-2 flex flex-wrap gap-4 text-xs text-ink-faint">
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-ok" aria-hidden />Met ({metCount})</span>
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-growth" aria-hidden />In progress ({inProgCount})</span>
+              <span className="inline-flex items-center gap-1.5"><span className="h-2 w-2 rounded-full bg-ink/20" aria-hidden />To start ({missingCount})</span>
+            </div>
+          </div>
+        )}
+      </Card>
+
+      <div className="grid gap-5 lg:grid-cols-2">
+        <Panel title="Skill gap comparison" aside={gap.data?.career && <span className="text-xs text-ink-faint">{gap.data.career}</span>}>
+          {gapChartData.length > 0 ? (
+            <div className="h-64" role="img" aria-label={`Your skill levels compared against required levels for ${gap.data?.career ?? "selected career"}`}>
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart data={gapChartData} layout="vertical" margin={{ left: 10, right: 16, top: 4, bottom: 4 }}>
+                  <CartesianGrid stroke="#E4DDD0" horizontal={false} />
+                  <XAxis type="number" domain={[0, 5]} ticks={[0, 1, 2, 3, 4, 5]} tick={{ fontSize: 11, fill: "#47525E" }} />
+                  <YAxis type="category" dataKey="skill" width={128} tick={{ fontSize: 11, fill: "#47525E" }} />
+                  <Tooltip />
+                  <Legend wrapperStyle={{ fontSize: 12 }} />
+                  <Bar dataKey="current" name="Your level" fill="#B96A0B" radius={[0, 3, 3, 0]} />
+                  <Bar dataKey="required" name="Required" fill="#26418F" radius={[0, 3, 3, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+          ) : (
+            <p className="text-sm text-ink-soft">Choose a career below to visualise how your skills compare to its requirements.</p>
+          )}
+        </Panel>
+
+        <Panel title="Skill profile by category" aside={<span className="text-xs text-ink-faint">Average level (1–5)</span>}>
+          <AsyncPanel state={mine} rows={2}>
+            {(rows) => rows.length === 0 ? (
+              <p className="text-sm text-ink-soft">Record a skill below (or finish a project) to see your skill profile across categories.</p>
+            ) : byCategory.length >= 3 ? (
+              <div className="h-64" role="img" aria-label="Skill category radar chart">
+                <ResponsiveContainer width="100%" height="100%">
+                  <RadarChart data={byCategory} outerRadius="72%">
+                    <PolarGrid stroke="#E4DDD0" />
+                    <PolarAngleAxis dataKey="category" tick={{ fontSize: 11, fill: "#47525E" }} />
+                    <PolarRadiusAxis domain={[0, 5]} tickCount={6} tick={{ fontSize: 9, fill: "#6F7A86" }} axisLine={false} />
+                    <Radar name="Average level" dataKey="level" stroke="#B96A0B" strokeWidth={2} fill="#B96A0B" fillOpacity={0.22} />
+                    <Tooltip formatter={(val: unknown) => [`${val} / 5`, "Avg level"]} />
+                  </RadarChart>
+                </ResponsiveContainer>
+              </div>
+            ) : (
+              <div className="h-64" role="img" aria-label="Average skill level by category">
+                <ResponsiveContainer width="100%" height="100%">
+                  <BarChart data={byCategory} margin={{ left: -20, right: 8 }}>
+                    <CartesianGrid stroke="#E4DDD0" vertical={false} />
+                    <XAxis dataKey="category" tick={{ fontSize: 11, fill: "#47525E" }} />
+                    <YAxis domain={[0, 5]} ticks={[0, 1, 2, 3, 4, 5]} tick={{ fontSize: 11, fill: "#47525E" }} />
+                    <Tooltip />
+                    <Bar dataKey="level" name="Avg level" fill="#B96A0B" radius={[3, 3, 0, 0]} />
+                  </BarChart>
+                </ResponsiveContainer>
+              </div>
+            )}
+          </AsyncPanel>
+        </Panel>
+      </div>
+
       <div className="grid gap-5 lg:grid-cols-[3fr_2fr]">
         <Panel title="Skill gap">
           <SelectField label="Career to measure against" value={career} onChange={(e) => setCareer(e.target.value)} placeholder="Choose a career" options={(careers.data ?? []).map((c) => ({ value: c.slug, label: c.name }))} fieldClassName="mb-4" />
@@ -80,17 +181,20 @@ function Skills() {
               <Button type="submit" loading={busy} className="w-full">Save level</Button>
             </form>
           </Panel>
-          <Panel title="Your skill map">
+          <Panel title="Recorded skills" aside={<span className="text-xs text-ink-faint">{sortedMine.length} tracked</span>}>
             <AsyncPanel state={mine} rows={2}>
               {(rows) => rows.length === 0 ? <p className="text-sm text-ink-soft">You haven&apos;t recorded any skills yet. Add one above, or finish a project and ACIS will do it for you.</p> : (
-                <>
-                  <div className="h-52" role="img" aria-label="Average skill level by category">
-                    <ResponsiveContainer width="100%" height="100%">
-                      <BarChart data={byCategory} margin={{ left: -20, right: 8 }}><CartesianGrid stroke="#E4DDD0" vertical={false} /><XAxis dataKey="category" tick={{ fontSize: 11, fill: "#47525E" }} /><YAxis domain={[0, 5]} ticks={[0, 1, 2, 3, 4, 5]} tick={{ fontSize: 11, fill: "#47525E" }} /><Tooltip /><Bar dataKey="level" fill="#B96A0B" radius={[3, 3, 0, 0]} /></BarChart>
-                    </ResponsiveContainer>
-                  </div>
-                  <ul className="mt-3 flex flex-wrap gap-1.5">{rows.map((s) => <Chip key={s.slug} tone="growth">{s.name} · {s.level}</Chip>)}</ul>
-                </>
+                <ul className="divide-y divide-line text-sm">
+                  {sortedMine.map((s) => (
+                    <li key={s.slug} className="flex items-center justify-between gap-2 py-2">
+                      <div className="min-w-0">
+                        <p className="truncate font-medium">{s.name}</p>
+                        <p className="text-xs text-ink-faint">{humanize(s.category)}</p>
+                      </div>
+                      <Chip tone="growth">Level {s.level} · {SKILL_LEVELS[s.level]}</Chip>
+                    </li>
+                  ))}
+                </ul>
               )}
             </AsyncPanel>
           </Panel>

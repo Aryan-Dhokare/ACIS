@@ -116,5 +116,6 @@ export const acis = {
     consent: () => http.get<{ research_consent: boolean }>("/research/consent"),
     setConsent: (consent: boolean) => http.put<{ research_consent: boolean }>("/research/consent", { consent }),
     log: (limit = 50) => http.get<T.LogEntry[]>(`/research/my-log${qs({ limit })}`),
+    myData: () => http.get<T.MyDataSummary>("/research/my-data"),
   },
 };

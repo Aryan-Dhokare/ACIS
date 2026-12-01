@@ -1,0 +1,333 @@
+{
+  "meta": {
+    "synthetic": true,
+    "disclaimer": "ALL DATA IN THIS FILE IS SYNTHETIC. Riya is a fictional person. Names of schools, firms and organisations marked fictional are invented; marks, scores, dates, journal text and conversations are invented for testing ACIS. Real exams, boards, institutions and dataset slugs are used only as reference points and imply nothing about real admissions or cut-offs.",
+    "schema_note": "Keys are grouped like the ACIS table groups in the README (accounts, Career/Learning/Growth models, recommendations, memory, roadmaps, opportunities). The backend code was not available when this was written, so column names may need mapping before import. Every career, skill, degree, exam, resource and opportunity reference uses a slug or title from the enhanced datasets folder.",
+    "profile_id": "synthetic-riya-0001",
+    "generated_on": "2026-12-01",
+    "data_as_of": "2026-12-01",
+    "acis_timeline": {"joined": "2016-09-05", "joined_at": "Class 6", "current_or_end_date": "2026-12-01", "current_stage_at_end": "build", "end_status": "Currently studying: B.Arch, Year 4 (Semester 7)", "years_on_acis": 10.2}
+  },
+  "user": {
+    "id": "synthetic-user-riya-0001",
+    "email": "riya.synthetic@example.com",
+    "role": "student",
+    "created_at": "2016-09-05",
+    "guardian_consent": {"required_at_signup": true, "given_by": "Mother (synthetic)", "date": "2016-09-05", "reconfirmed_on_turning_18": "2023-03-14"},
+    "research_export_opt_in": true
+  },
+  "student_profile": {
+    "full_name": "Riya Iyer",
+    "date_of_birth": "2005-03-14",
+    "gender": "female",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "home_language": "Tamil",
+    "languages": ["Tamil", "English", "Hindi"],
+    "family_context": "Mother teaches mathematics at a school; father is a site engineer. Grandmother draws daily kolam patterns. Both parents support design but wanted a stable professional degree.",
+    "first_generation_graduate": false,
+    "accessibility_needs": "Mild myopia; prefers larger screens for drawing review",
+    "current_education": {"degree_slug": "barch", "institution_slug": "cept_ahmedabad", "programme": "B.Arch", "start_year": 2023, "expected_end_year": 2028, "current_year": 4, "current_semester": 7, "cgpa_scale_10": 8.2, "cgpa_as_of": "Semester 6 (May 2026)"},
+    "acis_life_stage_history": [
+      {"stage": "explore", "from": "2016-09-05", "to": "2020-06-30"},
+      {"stage": "decide", "from": "2020-07-01", "to": "2023-05-31"},
+      {"stage": "learn", "from": "2023-06-01", "to": "2025-01-31"},
+      {"stage": "build", "from": "2025-02-01", "to": null}
+    ]
+  },
+  "education_history": {
+    "schools": [
+      {"name": "Vidyashram Garden School", "fictional": true, "city": "Chennai", "board": "CISCE", "classes": "Class 1-12", "years": "2011-2023"}
+    ],
+    "board_exams": [
+      {
+        "exam_slug": "cisce_board", "level": "ICSE Class 10", "year": 2021,
+        "note": "Board exam cancelled that year; result computed through the board's internal assessment scheme.",
+        "percentage": 92.4,
+        "subjects": {"English Language": 90, "English Literature": 88, "Hindi (second language)": 91, "History and Civics": 93, "Geography": 92, "Mathematics": 97, "Physics": 91, "Chemistry": 86, "Biology": 88, "Computer Applications": 95, "Art": 94}
+      },
+      {
+        "exam_slug": "cisce_board", "level": "ISC Class 12", "year": 2023,
+        "stream": "Science (PCM) with Art",
+        "percentage": 85.0,
+        "subjects": {"English": 84, "Physics": 80, "Chemistry": 74, "Mathematics": 95, "Art": 92},
+        "note": "Total 425 out of 500. Chemistry was the weakest paper."
+      }
+    ],
+    "class_9_10_subjects": ["English", "Hindi", "History and Civics", "Geography", "Mathematics", "Physics", "Chemistry", "Biology", "Computer Applications", "Art"],
+    "class_11_12_subjects": ["English", "Physics", "Chemistry", "Mathematics", "Art"],
+    "stream_chosen": {"stream": "Science (PCM) with Art", "decided_on": "2021-06-18", "alternatives_considered": ["Humanities with Art (for design entrance exams)", "Commerce"], "school_stream_slug": "science_pcm"},
+    "entrance_exams": [
+      {"exam_slug": "nata", "year": 2023, "attempts": 2, "best_score": "142 out of 200", "outcome": "Used for B.Arch admission"},
+      {"exam_slug": "jee_main", "year": 2023, "paper": "Paper 2 (B.Arch)", "session": "January", "score": "NTA percentile 94.8", "outcome": "Backup route"},
+      {"exam_slug": "uceed", "year": 2023, "outcome": "Did not shortlist a B.Des seat she wanted; decided architecture was the better fit anyway"},
+      {"exam_slug": "nid_dat", "year": 2023, "outcome": "Registered; chose not to continue to the studio round after receiving the B.Arch offer"}
+    ],
+    "degrees": [
+      {"degree_slug": "barch", "institution_slug": "cept_ahmedabad", "start": "2023-07", "expected_end": "2028-05", "status": "in_progress", "admission_route": "NATA score and the institute's admission process"}
+    ]
+  },
+  "academic_records": [
+    {"period": "Class 6 (2016-17)", "overall": "A grade (school grading)", "strong": ["Art", "Mathematics"], "weak": ["Hindi writing"]},
+    {"period": "Class 8 (2018-19)", "overall_percentage": 91.0, "strong": ["Mathematics", "Art", "Geography"], "weak": ["Hindi"]},
+    {"period": "Class 10 (2020-21)", "overall_percentage": 92.4, "strong": ["Mathematics", "Computer Applications", "Art"], "weak": ["Chemistry"]},
+    {"period": "Class 12 (2022-23)", "overall_percentage": 85.0, "strong": ["Mathematics", "Art"], "weak": ["Chemistry"]},
+    {"period": "B.Arch Year 1 (2023-24)", "sgpa_scale_10": [8.4, 8.0], "studio_note": "Strong jury response on the basic design studio; lost marks on building construction drawings submitted late"},
+    {"period": "B.Arch Year 2 (2024-25)", "sgpa_scale_10": [8.3, 8.1], "weak": ["Structures and Mechanics"]},
+    {"period": "B.Arch Year 3 (2025-26)", "sgpa_scale_10": [8.2, 8.1], "studio_note": "Urban design studio was her best; structures remained a struggle"},
+    {"period": "B.Arch Year 4 (2026-27, in progress)", "semester_7": "Result pending"}
+  ],
+  "interests_timeline": [
+    {"date": "2016-09-12", "stage": "explore", "source": "onboarding quiz (age-adapted)", "scores": {"technology": 0.2, "engineering": 0.25, "mathematics": 0.55, "science": 0.45, "healthcare": 0.1, "arts_design": 0.85, "business": 0.1, "social_impact": 0.3, "law_governance": 0.05, "writing_media": 0.4}},
+    {"date": "2018-11-03", "stage": "explore", "source": "activity log and quiz", "scores": {"technology": 0.3, "engineering": 0.35, "mathematics": 0.65, "science": 0.45, "healthcare": 0.1, "arts_design": 0.88, "business": 0.1, "social_impact": 0.3, "law_governance": 0.05, "writing_media": 0.35}},
+    {"date": "2020-08-10", "stage": "explore", "source": "reflection plus Python project signals", "scores": {"technology": 0.5, "engineering": 0.5, "mathematics": 0.75, "science": 0.45, "healthcare": 0.05, "arts_design": 0.9, "business": 0.15, "social_impact": 0.4, "law_governance": 0.05, "writing_media": 0.3}},
+    {"date": "2021-06-15", "stage": "decide", "source": "stream decision session", "scores": {"technology": 0.45, "engineering": 0.6, "mathematics": 0.75, "science": 0.4, "healthcare": 0.05, "arts_design": 0.92, "business": 0.15, "social_impact": 0.45, "law_governance": 0.05, "writing_media": 0.3}},
+    {"date": "2023-09-20", "stage": "learn", "source": "first-year studio reflections", "scores": {"technology": 0.5, "engineering": 0.55, "mathematics": 0.7, "science": 0.35, "healthcare": 0.05, "arts_design": 0.95, "business": 0.15, "social_impact": 0.55, "law_governance": 0.1, "writing_media": 0.3}},
+    {"date": "2025-02-14", "stage": "build", "source": "urban studio and GIS project", "scores": {"technology": 0.6, "engineering": 0.5, "mathematics": 0.7, "science": 0.35, "healthcare": 0.05, "arts_design": 0.93, "business": 0.2, "social_impact": 0.7, "law_governance": 0.15, "writing_media": 0.3}},
+    {"date": "2026-11-20", "stage": "build", "source": "post-internship reflection", "scores": {"technology": 0.62, "engineering": 0.5, "mathematics": 0.7, "science": 0.35, "healthcare": 0.05, "arts_design": 0.92, "business": 0.25, "social_impact": 0.72, "law_governance": 0.15, "writing_media": 0.3}}
+  ],
+  "interest_overlap_notes": "Maths and art stayed high together from Class 6 onward, through kolam symmetry, geometric drawing and later parametric design. Technology and social-impact interests grew slowly after Class 10 and after the urban design studio.",
+  "aptitude_results": [
+    {"date": "2017-02-20", "stage": "explore", "instrument": "ACIS age-adapted puzzle set", "scores": {"logical": 0.55, "verbal": 0.5, "numerical": 0.6, "spatial": 0.82, "creative": 0.88}, "note": "Short, game-style tasks; confidence Emerging"},
+    {"date": "2020-09-08", "stage": "explore", "instrument": "ACIS aptitude set v1", "scores": {"logical": 0.7, "verbal": 0.58, "numerical": 0.78, "spatial": 0.88, "creative": 0.9}},
+    {"date": "2022-08-30", "stage": "decide", "instrument": "ACIS aptitude set v1 (retake)", "scores": {"logical": 0.74, "verbal": 0.6, "numerical": 0.8, "spatial": 0.9, "creative": 0.92}},
+    {"date": "2025-03-05", "stage": "build", "instrument": "ACIS aptitude set v1 (retake)", "scores": {"logical": 0.76, "verbal": 0.64, "numerical": 0.78, "spatial": 0.9, "creative": 0.9}}
+  ],
+  "personality_results": [
+    {"date": "2020-09-08", "scores": {"openness": 0.88, "conscientiousness": 0.5, "extraversion": 0.3, "agreeableness": 0.68, "emotional_stability": 0.48}},
+    {"date": "2023-09-20", "scores": {"openness": 0.9, "conscientiousness": 0.55, "extraversion": 0.35, "agreeableness": 0.68, "emotional_stability": 0.5}},
+    {"date": "2026-11-20", "scores": {"openness": 0.9, "conscientiousness": 0.62, "extraversion": 0.4, "agreeableness": 0.66, "emotional_stability": 0.58}}
+  ],
+  "personality_summary": "Curious, imaginative and quietly determined. Prefers working alone first and sharing later. Perfectionism and jury anxiety used to cause late submissions; conscientiousness and stability have risen slowly with deadline planning.",
+  "learning_preferences": [
+    {"date": "2016-09-12", "preferred_formats": ["interactive", "video"], "session_minutes": 25, "theory_tolerance": 0.2, "prefers_projects": true, "notes": "Likes drawing along with tutorials"},
+    {"date": "2020-09-08", "preferred_formats": ["project", "interactive", "video"], "session_minutes": 35, "theory_tolerance": 0.3, "prefers_projects": true, "abandoned_pattern": "Drops long theory-heavy videos after about 15 minutes"},
+    {"date": "2023-09-20", "preferred_formats": ["project", "interactive", "reading"], "session_minutes": 45, "theory_tolerance": 0.4, "prefers_projects": true, "notes": "Reads architecture essays when tied to a studio brief"},
+    {"date": "2026-11-20", "preferred_formats": ["project", "interactive", "reading"], "session_minutes": 50, "theory_tolerance": 0.45, "prefers_projects": true, "notes": "Will sit through structured theory if it unlocks a design experiment"}
+  ],
+  "skills": [
+    {"skill_slug": "illustration", "level_history": [{"date": "2016-09", "level": 1}, {"date": "2020-09", "level": 2}, {"date": "2023-09", "level": 3}], "evidence": "Sketchbooks, school art club, studio drawings"},
+    {"skill_slug": "visual_design", "level_history": [{"date": "2018-11", "level": 1}, {"date": "2021-06", "level": 2}, {"date": "2025-02", "level": 3}], "evidence": "Posters, studio presentation boards"},
+    {"skill_slug": "design_thinking", "level_history": [{"date": "2021-06", "level": 1}, {"date": "2024-06", "level": 2}, {"date": "2026-08", "level": 3}], "evidence": "Studio briefs and the redesign sketchbook"},
+    {"skill_slug": "architectural_design", "level_history": [{"date": "2023-09", "level": 1}, {"date": "2024-09", "level": 2}, {"date": "2026-06", "level": 3}], "evidence": "Semester 1-6 studio juries"},
+    {"skill_slug": "cad", "level_history": [{"date": "2023-10", "level": 1}, {"date": "2024-05", "level": 2}, {"date": "2026-02", "level": 3}], "evidence": "Drafting and modelling studio submissions"},
+    {"skill_slug": "three_d_modelling", "level_history": [{"date": "2021-02", "level": 1}, {"date": "2024-05", "level": 2}, {"date": "2026-03", "level": 3}], "evidence": "Blender models, then studio 3D models"},
+    {"skill_slug": "python", "level_history": [{"date": "2019-08", "level": 1}, {"date": "2022-05", "level": 2}], "evidence": "Kolam generator, GIS scripts for the urban studio"},
+    {"skill_slug": "calculus", "level_history": [{"date": "2022-04", "level": 3}], "evidence": "ISC Mathematics 95"},
+    {"skill_slug": "art_history", "level_history": [{"date": "2021-03", "level": 1}, {"date": "2024-03", "level": 2}], "evidence": "Smarthistory reading and history of architecture course"},
+    {"skill_slug": "typography", "level_history": [{"date": "2022-02", "level": 1}, {"date": "2025-01", "level": 2}], "evidence": "Portfolio layout work"},
+    {"skill_slug": "photography", "level_history": [{"date": "2021-12", "level": 1}, {"date": "2024-08", "level": 2}], "evidence": "Site documentation photos"},
+    {"skill_slug": "surveying_gis", "level_history": [{"date": "2025-02", "level": 1}, {"date": "2026-05", "level": 2}], "evidence": "Chennai bus-stop accessibility study"},
+    {"skill_slug": "urban_planning", "level_history": [{"date": "2025-03", "level": 1}, {"date": "2026-08", "level": 2}], "evidence": "Urban design studio and internship exposure"},
+    {"skill_slug": "data_visualization", "level_history": [{"date": "2025-03", "level": 1}, {"date": "2026-05", "level": 2}], "evidence": "Maps and charts from public data"},
+    {"skill_slug": "user_research", "level_history": [{"date": "2024-10", "level": 1}, {"date": "2026-08", "level": 2}], "evidence": "Interviews with bus commuters and shopkeepers"},
+    {"skill_slug": "structural_analysis", "level_history": [{"date": "2024-10", "level": 1}], "evidence": "Passed with low marks; flagged as the main technical gap"},
+    {"skill_slug": "public_speaking", "level_history": [{"date": "2023-09", "level": 1}, {"date": "2025-09", "level": 2}], "evidence": "Studio juries; the 2025 peer-teaching session"},
+    {"skill_slug": "communication", "level_history": [{"date": "2020-09", "level": 2}, {"date": "2026-08", "level": 3}], "evidence": "Studio critiques and internship client meetings"},
+    {"skill_slug": "time_management", "level_history": [{"date": "2021-06", "level": 1}, {"date": "2025-09", "level": 2}], "evidence": "Fewer late submissions after weekly planning"},
+    {"skill_slug": "teamwork", "level_history": [{"date": "2022-09", "level": 2}, {"date": "2026-03", "level": 3}], "evidence": "Group studio projects"},
+    {"skill_slug": "project_management", "level_history": [{"date": "2026-08", "level": 2}], "evidence": "Coordinated a six-person site documentation team"}
+  ],
+  "weaknesses_and_gaps": [
+    "Structures and mechanics theory (Level 1 against the Architect profile's expected Level 2-3 in related skills)",
+    "Jury presentations: nervous, speaks quickly",
+    "Perfectionism leading to late submissions (improving)",
+    "Chemistry and physics-heavy content in school years"
+  ],
+  "projects": [
+    {"title": "Kolam pattern generator", "project_idea_ref": null, "year": 2019, "class_or_year": "Class 9", "difficulty": 1, "hours": 18, "description": "Python program that draws symmetric dot-grid kolam patterns from simple rules, inspired by her grandmother's designs.", "skills": ["python", "illustration"], "status": "completed", "outcome": "Shown at the school science and art fair"},
+    {"title": "Everyday-object redesign sketchbook", "project_idea_ref": "Everyday-object redesign sketchbook", "year": 2021, "class_or_year": "Class 10", "difficulty": 2, "hours": 30, "description": "Redesigned five household objects with sketches, notes and a cardboard prototype.", "skills": ["industrial_design", "illustration", "user_research"], "status": "completed", "outcome": "Triggered the industrial design versus architecture comparison"},
+    {"title": "UCEED-style drawing and observation practice log", "project_idea_ref": "UCEED-style drawing and observation practice log", "year": 2022, "class_or_year": "Class 11", "difficulty": 1, "hours": 40, "description": "Six weeks of daily observation sketches used for NATA and UCEED preparation.", "skills": ["illustration", "design_thinking"], "status": "completed", "outcome": "Measured improvement in proportion and shading"},
+    {"title": "Geometry of temple floor plans", "project_idea_ref": null, "year": 2022, "class_or_year": "Class 12", "difficulty": 2, "hours": 35, "description": "Measured and redrew proportions from three local temple plans, comparing them with simple ratios.", "skills": ["architectural_design", "art_history", "calculus"], "status": "completed", "outcome": "Included in the architecture portfolio"},
+    {"title": "Courtyard housing studio project", "project_idea_ref": null, "year": 2024, "class_or_year": "B.Arch Year 2", "difficulty": 3, "hours": 120, "description": "Designed a 40-unit courtyard housing scheme with passive cooling studies.", "skills": ["architectural_design", "cad", "three_d_modelling"], "status": "completed", "outcome": "Good jury remarks on spatial planning; structure criticised"},
+    {"title": "Chennai bus-stop accessibility study", "project_idea_ref": "Public-data dashboard from data.gov.in", "year": 2025, "class_or_year": "B.Arch Year 3", "difficulty": 3, "hours": 70, "description": "Mapped 60 bus stops, scored accessibility with a checklist, and built a simple map dashboard with Python and a GIS tool.", "skills": ["surveying_gis", "python", "data_visualization", "user_research"], "status": "completed", "outcome": "Best project of the urban design studio"},
+    {"title": "Internal hackathon: smart-education space", "project_idea_ref": "Hackathon problem-statement analysis", "year": 2025, "class_or_year": "B.Arch Year 3", "difficulty": 2, "hours": 20, "description": "Design lead in a mixed team of architecture and computer-science students; proposed a modular classroom layout and a small app prototype.", "skills": ["design_thinking", "teamwork", "visual_design"], "status": "completed", "outcome": "Team was not nominated beyond the internal round; useful practice"},
+    {"title": "Parametric facade experiment", "project_idea_ref": null, "year": 2026, "class_or_year": "B.Arch Year 4", "difficulty": 3, "hours": 45, "description": "Generates perforated facade patterns whose openings respond to sun angle using Python scripting and a parametric modelling tool.", "skills": ["python", "three_d_modelling", "architectural_design"], "status": "in_progress", "outcome": "Planned portfolio centrepiece"}
+  ],
+  "activities_and_achievements": [
+    {"type": "club", "name": "School art club", "years": "2016-2023", "role": "Member, then secretary in Class 11-12"},
+    {"type": "club", "name": "School maths club", "years": "2018-2021", "role": "Member"},
+    {"type": "competition", "name": "Inter-school art contest (city level)", "year": 2019, "result": "Second place"},
+    {"type": "volunteering", "name": "Colour-a-wall community mural", "year": 2022, "role": "Pattern designer"},
+    {"type": "college_club", "name": "Architecture students' design society", "years": "2023-present", "role": "Exhibition team, then design lead in 2025"},
+    {"type": "workshop", "name": "Introductory parametric design workshop", "year": 2024, "role": "Participant"},
+    {"type": "internship", "name": "Summer internship at Lattice Studio (fictional architecture practice), Bengaluru", "period": "2026-06-01 to 2026-07-31", "role": "Intern: drawings, model-making, site documentation"},
+    {"type": "peer_teaching", "name": "Beginners' Python-for-designers session for juniors", "year": 2025, "role": "Instructor"}
+  ],
+  "resource_feedback": [
+    {"resource_slug": "krita_manual", "date": "2020-10-12", "rating": 4, "completed": true, "comment": "Good for learning brushes while drawing"},
+    {"resource_slug": "inkscape_learn", "date": "2020-11-20", "rating": 4, "completed": true, "comment": "Used it for symmetric patterns"},
+    {"resource_slug": "blender_tutorials", "date": "2021-02-10", "rating": 5, "completed": false, "comment": "Loved the modelling videos; skipped the long animation theory"},
+    {"resource_slug": "kaggle_python", "date": "2019-09-02", "rating": 4, "completed": true, "comment": "Short lessons worked well"},
+    {"resource_slug": "khan_art_history", "date": "2021-03-05", "rating": 3, "completed": false, "comment": "Too much talking; wanted more examples"},
+    {"resource_slug": "smarthistory", "date": "2021-04-18", "rating": 5, "completed": true, "comment": "Short essays with images"},
+    {"resource_slug": "uceed_info", "date": "2022-05-01", "rating": 4, "completed": true, "comment": "Clear on the exam structure"},
+    {"resource_slug": "council_of_architecture", "date": "2022-10-09", "rating": 3, "completed": true, "comment": "Needed to understand the registration and course norms"},
+    {"resource_slug": "kaggle_viz", "date": "2025-03-02", "rating": 4, "completed": true, "comment": "Helped with the bus-stop dashboard"},
+    {"resource_slug": "nptel_catalogue_civil", "date": "2025-10-10", "rating": 2, "completed": false, "comment": "Structures lectures were too long; stopped after week 2"},
+    {"resource_slug": "mohua", "date": "2025-04-10", "rating": 4, "completed": true, "comment": "Useful for urban policy context"}
+  ],
+  "career_exploration": {
+    "recommendation_snapshots": [
+      {"date": "2016-09-12", "stage": "explore", "top_careers": [
+        {"career_slug": "graphic_designer", "score": 0.62, "confidence": "Emerging"},
+        {"career_slug": "fine_artist", "score": 0.6, "confidence": "Emerging"},
+        {"career_slug": "animator_vfx", "score": 0.55, "confidence": "Emerging"}],
+       "why": "Very high art and design interest with strong spatial and creative aptitude.", "what_could_change_it": "More activities in maths, building and making would widen the list."},
+      {"date": "2018-11-03", "stage": "explore", "top_careers": [
+        {"career_slug": "graphic_designer", "score": 0.66, "confidence": "Emerging"},
+        {"career_slug": "architect", "score": 0.61, "confidence": "Emerging"},
+        {"career_slug": "fine_artist", "score": 0.55, "confidence": "Emerging"},
+        {"career_slug": "animator_vfx", "score": 0.58, "confidence": "Emerging"}],
+       "why": "Maths interest rose alongside art; architecture appears where both meet.", "what_could_change_it": "Hands-on spatial projects and exposure to buildings would strengthen or weaken the architect match."},
+      {"date": "2020-08-10", "stage": "explore", "top_careers": [
+        {"career_slug": "architect", "score": 0.7, "confidence": "Moderate"},
+        {"career_slug": "ux_designer", "score": 0.66, "confidence": "Moderate"},
+        {"career_slug": "industrial_designer", "score": 0.6, "confidence": "Emerging"},
+        {"career_slug": "graphic_designer", "score": 0.62, "confidence": "Moderate"},
+        {"career_slug": "data_scientist", "score": 0.52, "confidence": "Emerging"}],
+       "why": "Python project plus high maths and spatial scores added technology-linked routes.", "what_could_change_it": "How she enjoys sustained coding versus drawing would move data_scientist up or down."},
+      {"date": "2021-06-15", "stage": "decide", "top_careers": [
+        {"career_slug": "architect", "score": 0.76, "confidence": "Moderate"},
+        {"career_slug": "industrial_designer", "score": 0.68, "confidence": "Moderate"},
+        {"career_slug": "ux_designer", "score": 0.66, "confidence": "Moderate"},
+        {"career_slug": "urban_planner", "score": 0.52, "confidence": "Emerging"},
+        {"career_slug": "data_scientist", "score": 0.5, "confidence": "Emerging"}],
+       "why": "Redesign project energy and consistent positive feedback on architecture content. Data science dropped because she preferred making objects to tuning code.", "what_could_change_it": "UCEED / NATA practice results and how she handles drawing under timed conditions."},
+      {"date": "2023-06-20", "stage": "learn", "top_careers": [
+        {"career_slug": "architect", "score": 0.8, "confidence": "High"},
+        {"career_slug": "urban_planner", "score": 0.6, "confidence": "Moderate"},
+        {"career_slug": "ux_designer", "score": 0.6, "confidence": "Moderate"},
+        {"career_slug": "industrial_designer", "score": 0.58, "confidence": "Moderate"}],
+       "why": "Admitted to B.Arch; first-year studio feedback and rising satisfaction.", "what_could_change_it": "Performance in structures and construction courses; interest in non-building design."},
+      {"date": "2025-02-14", "stage": "build", "top_careers": [
+        {"career_slug": "architect", "score": 0.82, "confidence": "High"},
+        {"career_slug": "urban_planner", "score": 0.71, "confidence": "Moderate"},
+        {"career_slug": "ux_designer", "score": 0.64, "confidence": "Moderate"},
+        {"career_slug": "data_analyst", "score": 0.5, "confidence": "Emerging"}],
+       "why": "Urban studio and the data-driven bus-stop project raised planning and data-skill signals.", "what_could_change_it": "Whether she keeps choosing urban and data electives over pure building design."},
+      {"date": "2026-11-20", "stage": "build", "top_careers": [
+        {"career_slug": "architect", "score": 0.84, "confidence": "High"},
+        {"career_slug": "urban_planner", "score": 0.74, "confidence": "Moderate"},
+        {"career_slug": "ux_designer", "score": 0.62, "confidence": "Moderate"},
+        {"career_slug": "industrial_designer", "score": 0.55, "confidence": "Emerging"}],
+       "why": "Internship confirmed she enjoys design development and parametric work. Urban planning stays strong because of her social-impact interest and GIS skills.", "what_could_change_it": "Thesis topic, whether she prefers practice or research, and M.Arch exposure.",
+       "interdisciplinary_note": "ACIS has no separate 'computational designer' career. The profile is surfaced through Architect plus skill gaps in python, data_visualization and structural_analysis, with urban_planner as a second path."}
+    ],
+    "career_history": [
+      {"date": "2018-11-03", "change": "architect enters the top four", "trigger": "Maths interest rose to 0.65 while art stayed above 0.85"},
+      {"date": "2020-08-10", "change": "ux_designer and data_scientist appear; confidence moves to Moderate", "trigger": "Python kolam project and strong numerical aptitude"},
+      {"date": "2021-06-15", "change": "data_scientist drops; architect leads", "trigger": "Student feedback said she enjoyed making and drawing more than debugging; redesign sketchbook rated 5"},
+      {"date": "2023-06-20", "change": "architect confidence becomes High", "trigger": "Admission, studio results and steady ratings across two semesters (stable, not a one-off click)"},
+      {"date": "2025-02-14", "change": "urban_planner rises to Moderate", "trigger": "Urban studio, GIS project, and social-impact interest growing from 0.55 to 0.7"}
+    ],
+    "recommendation_feedback": [
+      {"date": "2020-08-12", "career_slug": "data_scientist", "reaction": "not_for_me_yet", "comment": "I like the art side of the Python project more than the data side."},
+      {"date": "2021-06-18", "career_slug": "architect", "reaction": "like", "comment": "This feels right. Mum is happy too."},
+      {"date": "2021-06-18", "career_slug": "industrial_designer", "reaction": "interested", "comment": "I want to try product design workshops."},
+      {"date": "2025-02-16", "career_slug": "urban_planner", "reaction": "interested", "comment": "Cities and people. I did not expect this."},
+      {"date": "2026-11-21", "career_slug": "ux_designer", "reaction": "neutral", "comment": "Keep it as a backup, mainly for design-tech jobs."}
+    ],
+    "opportunities_tracked": [
+      {"title": "National Scholarship Portal (central and state scholarship schemes)", "status": "checked_only", "date": "2023-07-10", "note": "Family income was above typical limits; did not apply (synthetic)"},
+      {"title": "Smart India Hackathon (national student innovation competition)", "status": "followed", "date": "2025-08-20", "note": "Took part in the college internal round only"}
+    ]
+  },
+  "goals": {
+    "short_term": [
+      {"goal": "Finish Semester 7 studio and start the thesis proposal", "target": "2027-03"},
+      {"goal": "Complete the parametric facade experiment and add it to the portfolio", "target": "2027-01"}
+    ],
+    "medium_term": [
+      {"goal": "Choose between a practice job and an M.Arch in computational or urban design", "target": "2028-01"},
+      {"goal": "Reach Level 2 in structural_analysis", "target": "2027-12"}
+    ],
+    "long_term": [
+      {"goal": "Become a licensed architect working on climate-responsive public and urban projects", "target": "2033"}
+    ],
+    "parent_expectation_note": "Parents prefer a stable salaried role in the first two years; student wants to try research-led design"
+  },
+  "roadmaps": [
+    {"id": "riya-road-2021", "created": "2021-06-20", "stage": "decide", "target_career_slug": "architect", "status": "completed",
+     "items": [
+       {"title": "Daily observation sketching for six weeks", "type": "project", "status": "done"},
+       {"title": "Read NATA and UCEED official information", "type": "resource", "resource_slug": "uceed_info", "status": "done"},
+       {"title": "Maintain Mathematics above 90 in Class 11-12", "type": "milestone", "status": "done"},
+       {"title": "Sit NATA and JEE Main Paper 2", "type": "exam", "status": "done"}]},
+    {"id": "riya-road-2026", "created": "2026-08-25", "stage": "build", "target_career_slug": "architect", "secondary_career_slug": "urban_planner", "status": "active",
+     "items": [
+       {"title": "Close the structures gap with a short applied course", "type": "skill_gap", "skill_slug": "structural_analysis", "status": "in_progress", "note": "Chose a project-led module after dropping a long lecture series"},
+       {"title": "Finish the parametric facade experiment", "type": "project", "status": "in_progress"},
+       {"title": "Add the bus-stop study to the portfolio with a short case write-up", "type": "portfolio", "status": "todo"},
+       {"title": "Practise three 5-minute jury pitches with peers", "type": "skill", "skill_slug": "public_speaking", "status": "todo"},
+       {"title": "Read the official GATE information and decide on M.Arch routes", "type": "exam_research", "exam_slug": "gate", "status": "todo"},
+       {"title": "Shortlist two summer research or studio internships", "type": "opportunity", "status": "todo"}]}
+  ],
+  "journal_entries": [
+    {"date": "2017-01-22", "stage": "explore", "text": "Paati drew a big kolam today. I counted the dots and found a pattern. Dots go 1, 3, 5, 7 and then back down. It is like drawing and maths together."},
+    {"date": "2020-06-04", "stage": "explore", "text": "Online classes are boring. I made my first drawing program in Python and it made a flower with 12 petals. I want to make it draw other kolams. I also want to draw by hand more."},
+    {"date": "2021-06-18", "stage": "decide", "text": "Chose Science with Art. Maths is my best subject and I do not mind Physics. Chemistry is the problem. If I get architecture, I will not need much chemistry, I think."},
+    {"date": "2022-11-12", "stage": "decide", "text": "NATA drawing practice makes my hands shake when the timer runs. Maybe it is not talent, just nerves. I will practise with a timer every day."},
+    {"date": "2024-10-15", "stage": "learn", "text": "Structures exam was hard. I passed but my marks were low. I understand shapes, not formulas. I need a better way to learn it."},
+    {"date": "2025-09-09", "stage": "build", "text": "Taught juniors Python today. I was so nervous but they liked the pattern-drawing example. Teaching was easier than jury."},
+    {"date": "2026-08-02", "stage": "build", "text": "Internship ended. I liked making facade options and testing them in a script. I did not like long hours of drawing only door schedules. I want to blend design and code."}
+  ],
+  "reflections": [
+    {"date": "2020-12-15", "period": "Class 10 term review", "prompts_answered": {"what_energised_me": "Making patterns and drawing digitally", "what_drained_me": "Chemistry numericals", "what_i_will_try_next": "A product design workshop and a longer Python project"}},
+    {"date": "2023-12-20", "period": "B.Arch first-year review", "prompts_answered": {"what_energised_me": "Basic design studio and model-making", "what_drained_me": "Late-night drawing deadlines", "what_i_will_try_next": "Weekly planning with buffer days"}},
+    {"date": "2025-12-18", "period": "Year 3 review", "prompts_answered": {"what_energised_me": "Urban studio fieldwork and the data map", "what_drained_me": "Structures lectures", "what_i_will_try_next": "A smaller, project-based way to learn structures"}},
+    {"date": "2026-11-20", "period": "Post-internship review", "prompts_answered": {"what_energised_me": "Parametric experiments and client meetings", "what_drained_me": "Repetitive drawing tasks", "what_i_will_try_next": "Choose a thesis that uses data and design"}}
+  ],
+  "memories": [
+    {"category": "preference", "content": "Learns best by making something; leaves long theory videos after about 15 minutes.", "first_seen": "2020-09-08", "confidence": "High"},
+    {"category": "interest", "content": "Maths and art together are her strongest pull; kolam symmetry was the first example.", "first_seen": "2016-09-12", "confidence": "High"},
+    {"category": "experience", "content": "Urban studio bus-stop study was her proudest project.", "first_seen": "2025-12-18", "confidence": "High"},
+    {"category": "constraint", "content": "Structures and mechanics theory is a persistent weak area.", "first_seen": "2024-10-15", "confidence": "High"},
+    {"category": "goal", "content": "Wants to combine design with code, possibly through M.Arch in computational or urban design.", "first_seen": "2026-08-02", "confidence": "Moderate"},
+    {"category": "wellbeing", "content": "Gets anxious before timed or public assessments; improves with rehearsal.", "first_seen": "2022-11-12", "confidence": "Moderate"}
+  ],
+  "mentor_conversations": [
+    {"date": "2021-06-16", "topic": "Architecture or product design?", "messages": [
+      {"role": "student", "text": "I like both architecture and product design. How do I choose?"},
+      {"role": "mentor", "text": "Your ratings show you enjoy both making objects and thinking about spaces. NATA and UCEED prepare you for different seats, so you do not need to decide today. Try a product design workshop and keep a sketching log for six weeks. We can compare what you enjoy after that."}]},
+    {"date": "2025-02-16", "topic": "Why is urban planning appearing?", "messages": [
+      {"role": "student", "text": "Why is Urban Planner on my list now?"},
+      {"role": "mentor", "text": "Three things changed: your urban studio feedback, the GIS skills you logged, and your growing interest in social impact. It is a Moderate match, not a decision. A thesis or internship in urban design would show whether it fits."}]},
+    {"date": "2026-11-21", "topic": "Design plus code", "messages": [
+      {"role": "student", "text": "Is there a career where I can mix parametric design and architecture?"},
+      {"role": "mentor", "text": "ACIS lists Architect as your strongest match. Computational design is usually a specialisation inside architecture practice or in M.Arch programmes. Your skill gaps are structural_analysis and more advanced python. A roadmap with a small structures module and the facade project would build both."}]}
+  ],
+  "timeline": [
+    {"year": 2016, "date": "2016-09-05", "event": "Joined ACIS in Class 6 with guardian consent", "stage": "explore"},
+    {"year": 2017, "date": "2017-02-20", "event": "First aptitude puzzle set: strong spatial and creative scores", "stage": "explore"},
+    {"year": 2018, "date": "2018-11-03", "event": "Joined maths club; architect appears among suggestions", "stage": "explore"},
+    {"year": 2019, "date": "2019-09-02", "event": "Built the kolam generator in Python", "stage": "explore"},
+    {"year": 2020, "date": "2020-08-10", "event": "Class 10 starts online; ux_designer and data_scientist appear", "stage": "explore"},
+    {"year": 2021, "date": "2021-05-20", "event": "ICSE Class 10 result by internal assessment: 92.4%", "stage": "explore"},
+    {"year": 2021, "date": "2021-06-18", "event": "Chose Science (PCM) with Art", "stage": "decide"},
+    {"year": 2022, "date": "2022-11-12", "event": "Journal: timed-drawing anxiety; practice plan added", "stage": "decide"},
+    {"year": 2023, "date": "2023-01-15", "event": "Sat NATA and JEE Main Paper 2; also UCEED", "stage": "decide"},
+    {"year": 2023, "date": "2023-05-10", "event": "ISC Class 12 result: 85.0%", "stage": "decide"},
+    {"year": 2023, "date": "2023-07-24", "event": "Started B.Arch at CEPT University", "stage": "learn"},
+    {"year": 2024, "date": "2024-10-15", "event": "Structures flagged as persistent gap", "stage": "learn"},
+    {"year": 2025, "date": "2025-02-14", "event": "Bus-stop study: urban_planner rises; stage moves to Build", "stage": "build"},
+    {"year": 2025, "date": "2025-09-09", "event": "Taught Python for designers to juniors", "stage": "build"},
+    {"year": 2026, "date": "2026-07-31", "event": "Finished studio internship at Lattice Studio (fictional)", "stage": "build"},
+    {"year": 2026, "date": "2026-11-20", "event": "Post-internship review; new roadmap for thesis and M.Arch research", "stage": "build"}
+  ],
+  "adaptation_summary": {
+    "start_state": "A Class 6 student with very high art interest and good puzzle skills, shown broad creative careers with Emerging confidence.",
+    "major_shifts": [
+      "Maths rising to sit beside art moved architecture from outside the top three to the leading career.",
+      "A Python project added technology-linked suggestions; honest feedback then removed data_scientist as the lead.",
+      "Strong repeated evidence (admission, studio ratings) turned architect confidence from Moderate to High.",
+      "Urban studio and GIS work raised urban_planner without replacing architect."
+    ],
+    "what_stayed_stable": "Architect stayed on top from 2020 onward; single bad days or one low rating did not change recommendations.",
+    "models_separation_example": {
+      "career_model": "Keeps the maths + art interest and architect suitability.",
+      "learning_model": "Moves toward project-based and short sessions after she abandons long lecture series.",
+      "growth_model": "Records Python, GIS, modelling and architecture skills and the structures gap."
+    }
+  }
+}

@@ -42,8 +42,10 @@ def make_opp(db, title, slugs, deadline="default", verified="default", kind="hac
 
 
 # =============================================================== career intelligence
-def test_empty_intelligence_is_honest_not_fabricated(client):
+def test_empty_intelligence_is_honest_not_fabricated(client, db):
     h = ready_student(client)
+    db.query(m.MarketUpdate).delete()
+    db.flush()
     body = client.get("/intelligence", headers=h).json()
     assert body["items"] == [] and body["total"] == 0 and "never makes any up" in body["message"]
 
@@ -52,7 +54,8 @@ def test_intelligence_items_carry_source_and_retrieval_date(client, db):
     h = ready_student(client)
     src = make_source(db)
     make_update(db, src, "Fixture AI update", ["ai_ml_engineer"])
-    item = client.get("/intelligence", headers=h).json()["items"][0]
+    items = client.get("/intelligence", headers=h).json()["items"]
+    item = next(i for i in items if i["title"] == "Fixture AI update")
     assert item["source"] == {"name": "Fixture Source", "url": "https://example.org", "licence": "Test licence",
                               "attribution": "Test attribution", "last_verified": TODAY.isoformat()}
     assert item["retrieved_on"] == (TODAY - timedelta(days=1)).isoformat() and item["url"] and item["why_shown"]
@@ -67,8 +70,10 @@ def test_intelligence_is_personalised_and_ordered_by_relevance(client, db):
     make_update(db, src, "Unrelated note", ["lawyer"] if primary != "lawyer" else ["doctor"], days_old=0)
     items = client.get("/intelligence", headers=h).json()["items"]
     titles = [i["title"] for i in items]
-    assert titles[0] == "Primary note" and "General note" in titles and "Unrelated note" not in titles
-    assert "primary" in items[0]["why_shown"]
+    assert "Primary note" in titles and "General note" in titles and "Unrelated note" not in titles
+    assert titles.index("Primary note") < titles.index("General note")
+    primary_item = next(i for i in items if i["title"] == "Primary note")
+    assert "primary" in primary_item["why_shown"]
 
 
 def test_intelligence_career_filter_and_stale_flag_and_pagination(client, db):
@@ -78,8 +83,10 @@ def test_intelligence_career_filter_and_stale_flag_and_pagination(client, db):
     make_update(db, src, "Fresh AI news", ["ai_ml_engineer"], days_old=2)
     make_update(db, src, "Law news", ["lawyer"])
     items = client.get("/intelligence?career=ai_ml_engineer", headers=h).json()["items"]
-    assert {i["title"] for i in items} == {"Old AI news", "Fresh AI news"}
-    assert {i["title"]: i["stale"] for i in items} == {"Old AI news": True, "Fresh AI news": False}
+    by_title = {i["title"]: i for i in items}
+    assert {"Old AI news", "Fresh AI news"} <= set(by_title)
+    assert "Law news" not in by_title
+    assert by_title["Old AI news"]["stale"] is True and by_title["Fresh AI news"]["stale"] is False
     assert len(client.get("/intelligence?career=ai_ml_engineer&limit=1", headers=h).json()["items"]) == 1
     assert client.get("/intelligence?limit=0", headers=h).status_code == 422
 
@@ -150,8 +157,10 @@ def test_fetch_failure_raises_a_clean_error(monkeypatch):
 
 
 # =============================================================== opportunities
-def test_no_opportunities_means_an_honest_empty_list(client):
+def test_no_opportunities_means_an_honest_empty_list(client, db):
     h = ready_student(client)
+    db.query(m.Opportunity).delete()
+    db.flush()
     body = client.get("/opportunities", headers=h).json()
     assert body["items"] == [] and "never invents" in body["message"]
 
@@ -177,7 +186,8 @@ def test_closed_and_unverified_are_hidden_unless_asked(client, db):
     make_opp(db, "Unverified one", ["software_engineer"], verified=None)
     make_opp(db, "Fine one", ["software_engineer"])
     names = lambda q: {i["title"] for i in client.get("/opportunities" + q, headers=h).json()["items"]}
-    assert names("") == {"Fine one"}
+    default_names = names("")
+    assert "Fine one" in default_names and "Closed one" not in default_names and "Unverified one" not in default_names
     assert "Closed one" in names("?include_closed=true")
     unv = {i["title"]: i for i in client.get("/opportunities?include_unverified=true", headers=h).json()["items"]}
     assert unv["Unverified one"]["verification_note"] == "Not verified yet" and unv["Unverified one"]["needs_reverification"]
@@ -202,11 +212,16 @@ def test_opportunity_filters_pagination_and_detail(client, db):
     make_opp(db, "An internship", ["software_engineer"], kind="internship")
     make_opp(db, "A scholarship", ["software_engineer"], kind="scholarship")
     got = client.get("/opportunities?kind=scholarship", headers=h).json()["items"]
-    assert [i["title"] for i in got] == ["A scholarship"]
+    got_titles = [i["title"] for i in got]
+    assert all(i["kind"] == "scholarship" for i in got)
+    assert "A scholarship" in got_titles and "An internship" not in got_titles
     assert client.get("/opportunities?kind=lottery", headers=h).status_code == 422
-    assert [i["title"] for i in client.get("/opportunities?career=lawyer", headers=h).json()["items"]] == []
+    lawyer_items = client.get("/opportunities?career=lawyer", headers=h).json()["items"]
+    lawyer_titles = [i["title"] for i in lawyer_items]
+    assert all("lawyer" in i["career_slugs"] for i in lawyer_items)
+    assert "An internship" not in lawyer_titles and "A scholarship" not in lawyer_titles
     assert len(client.get("/opportunities?limit=1", headers=h).json()["items"]) == 1
-    oid = got[0]["id"]
+    oid = next(i["id"] for i in got if i["title"] == "A scholarship")
     assert client.get(f"/opportunities/{oid}", headers=h).json()["title"] == "A scholarship"
     assert client.get("/opportunities/999999", headers=h).status_code == 404
     assert client.get("/opportunities").status_code == 401
@@ -217,6 +232,8 @@ def test_seed_skips_opportunities_without_url_or_verification_date(db, monkeypat
     src_dir = Path(seed_module.DATA_DIR)
     data = tmp_path / "datasets"
     shutil.copytree(src_dir, data)
+    with open(src_dir / "opportunities.csv", newline="", encoding="utf-8") as f:
+        baseline = sum(1 for r in csv.DictReader(f) if r["url"] and r["verified_on"])
     with open(data / "opportunities.csv", "a", newline="") as f:
         w = csv.writer(f)
         w.writerow(["No URL", "hackathon", "P", "e", "", "", "2026-01-01", "software_engineer", "acis_curated"])
@@ -225,9 +242,24 @@ def test_seed_skips_opportunities_without_url_or_verification_date(db, monkeypat
                     "2026-11-10", "software_engineer", "acis_curated"])
     monkeypatch.setattr(seed_module, "DATA_DIR", data)
     result = seed_module.seed(db, data)
-    assert result["opportunities"] == 1
+    assert result["opportunities"] == baseline + 1
     titles = {o.title for o in db.scalars(select(m.Opportunity))}
     assert "Complete row" in titles and "No URL" not in titles and "No date" not in titles
+
+
+def test_seed_is_idempotent_and_preserves_counts(db):
+    before = {cls.__name__: db.query(cls).count() for cls in (
+        m.Source, m.Skill, m.Degree, m.Career, m.Resource, m.ProjectIdea, m.Opportunity, m.MarketUpdate
+    )}
+    seed_module.seed(db)
+    after = {cls.__name__: db.query(cls).count() for cls in (
+        m.Source, m.Skill, m.Degree, m.Career, m.Resource, m.ProjectIdea, m.Opportunity, m.MarketUpdate
+    )}
+    assert after == before
+    assert after == {
+        "Source": 40, "Skill": 198, "Degree": 98, "Career": 102,
+        "Resource": 167, "ProjectIdea": 145, "Opportunity": 11, "MarketUpdate": 4,
+    }
 
 
 def test_seed_rejects_a_dataset_that_references_unknown_skills(db, monkeypatch, tmp_path):

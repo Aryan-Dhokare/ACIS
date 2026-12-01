@@ -1,0 +1,268 @@
+career_slug,degree_slug,route_type,degree_level,exam_slugs,notes
+software_engineer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+software_engineer,bca_mca,alternative,ug,,From careers.json (existing link).
+software_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+ai_ml_engineer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+ai_ml_engineer,msc_data,alternative,pg,cuet_pg;gate,From careers.json (existing link).
+ai_ml_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+data_scientist,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+data_scientist,msc_data,alternative,pg,cuet_pg;gate,From careers.json (existing link).
+data_scientist,bsc_stats,alternative,ug,cuet_ug,From careers.json (existing link).
+robotics_engineer,btech_ece,primary,ug,jee_main;state_cet,From careers.json (existing link).
+robotics_engineer,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+electronics_embedded,btech_ece,primary,ug,jee_main;state_cet,From careers.json (existing link).
+electronics_embedded,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+mechanical_engineer,btech_mech,primary,ug,jee_main;state_cet,From careers.json (existing link).
+mechanical_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+ux_designer,bdes,primary,ug,uceed;nid_dat,From careers.json (existing link).
+ux_designer,btech_cs,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+ux_designer,mdes,next_step,pg,nid_dat;ceed,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+doctor,mbbs,primary,ug,neet_ug,From careers.json (existing link).
+doctor,md_ms,next_step,pg,neet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+biotech_researcher,bsc_biotech,primary,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+biotech_researcher,phd_research,next_step,pg,gate;ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+chartered_accountant,bcom_ca,primary,ug,cuet_ug;ca_foundation,From careers.json (existing link).
+chartered_accountant,ca_final_cma,next_step,pg,ca_foundation;icmai_foundation,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+business_analyst,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+business_analyst,btech_cs,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+entrepreneur,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+lawyer,llb,primary,ug,clat_ug;ailet,From careers.json (existing link).
+lawyer,ba_ballb_hons,alternative,ug,clat_ug;ailet,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+lawyer,bba_llb,alternative,ug,clat_ug;ailet,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+journalist,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+journalist,ma_mass_comm,next_step,pg,cuet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+teacher_educator,bed,primary,ug,state_cet,From careers.json (existing link).
+teacher_educator,ma_education,next_step,pg,cuet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+teacher_educator,bsc_bed_integrated,alternative,ug,ncet_itep,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+cybersecurity_analyst,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+full_stack_developer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+full_stack_developer,bca_mca,alternative,ug,,From careers.json (existing link).
+full_stack_developer,bsc_data_ai,alternative,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+mobile_app_developer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+mobile_app_developer,bca_mca,alternative,ug,,From careers.json (existing link).
+cloud_devops_engineer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+cloud_devops_engineer,bca_mca,alternative,ug,,From careers.json (existing link).
+data_engineer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+data_engineer,bca_mca,alternative,ug,,From careers.json (existing link).
+data_engineer,msc_data,alternative,pg,cuet_pg;gate,From careers.json (existing link).
+data_engineer,bsc_data_ai,alternative,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+game_developer,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+game_developer,bca_mca,alternative,ug,,From careers.json (existing link).
+game_developer,ba_film,alternative,ug,cuet_ug,From careers.json (existing link).
+vlsi_design_engineer,btech_ece,primary,ug,jee_main;state_cet,From careers.json (existing link).
+vlsi_design_engineer,mtech_vlsi,alternative,pg,gate,From careers.json (existing link).
+product_manager,btech_cs,primary,ug,jee_main;state_cet,From careers.json (existing link).
+product_manager,bba,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+product_manager,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+civil_engineer,btech_civil,primary,ug,jee_main;state_cet,From careers.json (existing link).
+civil_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+electrical_engineer,btech_electrical,primary,ug,jee_main;state_cet,From careers.json (existing link).
+electrical_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+chemical_engineer,btech_chemical,primary,ug,jee_main;state_cet,From careers.json (existing link).
+chemical_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+aerospace_engineer,btech_aerospace,primary,ug,jee_main;jee_advanced;state_cet,From careers.json (existing link).
+aerospace_engineer,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+biomedical_engineer,btech_biomedical,primary,ug,jee_main;state_cet,From careers.json (existing link).
+biomedical_engineer,btech_ece,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+environmental_engineer,btech_environmental,primary,ug,jee_main;state_cet,From careers.json (existing link).
+environmental_engineer,btech_civil,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+environmental_engineer,btech_chemical,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+environmental_engineer,mtech_gate,next_step,pg,gate,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+architect,barch,primary,ug,jee_main;nata,From careers.json (existing link).
+physicist_researcher,bsc_physics,primary,ug,cuet_ug;iiser_iat,From careers.json (existing link).
+physicist_researcher,bs_ms_science,alternative,ug,jee_advanced;iiser_iat,From careers.json (existing link).
+physicist_researcher,msc_physics,alternative,pg,cuet_pg;iit_jam,From careers.json (existing link).
+physicist_researcher,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+physicist_researcher,phd_research,next_step,pg,gate;ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+physicist_researcher,ugc_net_jrf,next_step,pg,ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+chemist,bsc_chemistry,primary,ug,cuet_ug;iiser_iat,From careers.json (existing link).
+chemist,bs_ms_science,alternative,ug,jee_advanced;iiser_iat,From careers.json (existing link).
+chemist,msc_chemistry,alternative,pg,cuet_pg;iit_jam,From careers.json (existing link).
+chemist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+chemist,phd_research,next_step,pg,gate;ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+statistician,bsc_math,primary,ug,cuet_ug,From careers.json (existing link).
+statistician,bsc_stats,alternative,ug,cuet_ug,From careers.json (existing link).
+statistician,msc_statistics,alternative,pg,cuet_pg;iit_jam,From careers.json (existing link).
+statistician,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+environmental_scientist,bsc_environmental,primary,ug,cuet_ug,From careers.json (existing link).
+environmental_scientist,bs_ms_science,alternative,ug,jee_advanced;iiser_iat,From careers.json (existing link).
+environmental_scientist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+environmental_scientist,bsc_geology,alternative,ug,cuet_ug,From careers.json (existing link).
+agricultural_scientist,bsc_agriculture,primary,ug,cuet_ug;state_cet,From careers.json (existing link).
+agricultural_scientist,bsc_life_sciences,alternative,ug,cuet_ug,From careers.json (existing link).
+agricultural_scientist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+agricultural_scientist,msc_agriculture,next_step,pg,,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+agricultural_scientist,phd_research,next_step,pg,gate;ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+space_scientist,bsc_physics,primary,ug,cuet_ug;iiser_iat,From careers.json (existing link).
+space_scientist,msc_physics,alternative,pg,cuet_pg;iit_jam,From careers.json (existing link).
+space_scientist,btech_space,alternative,ug,jee_main;jee_advanced,From careers.json (existing link).
+space_scientist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+forensic_scientist,bsc_forensic,primary,ug,cuet_ug,From careers.json (existing link).
+forensic_scientist,bsc_biotech,alternative,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+forensic_scientist,msc_chemistry,alternative,pg,cuet_pg;iit_jam,From careers.json (existing link).
+forensic_scientist,msc_forensic_pg,next_step,pg,cuet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+dentist,bds,primary,ug,neet_ug,From careers.json (existing link).
+dentist,mds,next_step,pg,,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+pharmacist,bpharm,primary,ug,neet_ug;state_cet,From careers.json (existing link).
+pharmacist,bsc_biotech,alternative,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+nurse,bsc_nursing,primary,ug,neet_ug,From careers.json (existing link).
+physiotherapist,bpt,primary,ug,state_cet,From careers.json (existing link).
+clinical_psychologist,ba_psychology,primary,ug,cuet_ug,From careers.json (existing link).
+clinical_psychologist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+clinical_psychologist,ma_psychology,next_step,pg,cuet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+nutritionist_dietitian,bsc_nutrition,primary,ug,cuet_ug,From careers.json (existing link).
+veterinarian,bvsc,primary,ug,neet_ug,From careers.json (existing link).
+public_health_professional,mph,primary,pg,cuet_pg,From careers.json (existing link).
+public_health_professional,mbbs,alternative,ug,neet_ug,From careers.json (existing link).
+public_health_professional,bsc_nursing,alternative,ug,neet_ug,From careers.json (existing link).
+public_health_professional,ba_sociology,alternative,ug,cuet_ug,From careers.json (existing link).
+graphic_designer,bdes,primary,ug,uceed;nid_dat,From careers.json (existing link).
+graphic_designer,bfa,alternative,ug,,From careers.json (existing link).
+graphic_designer,mdes,next_step,pg,nid_dat;ceed,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+animator_vfx,ba_film,primary,ug,cuet_ug,From careers.json (existing link).
+animator_vfx,bdes,alternative,ug,uceed;nid_dat,From careers.json (existing link).
+filmmaker,ba_film,primary,ug,cuet_ug,From careers.json (existing link).
+filmmaker,ba_media,alternative,ug,cuet_ug,From careers.json (existing link).
+filmmaker,mfa,next_step,pg,,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+photographer,bfa,primary,ug,,From careers.json (existing link).
+photographer,ba_film,alternative,ug,cuet_ug,From careers.json (existing link).
+photographer,ba_media,alternative,ug,cuet_ug,From careers.json (existing link).
+fashion_designer,bdes_fashion,primary,ug,nift_entrance;uceed;nid_dat;ceed,From careers.json (existing link).
+fashion_designer,bdes,alternative,ug,uceed;nid_dat,From careers.json (existing link).
+interior_designer,bdes,primary,ug,uceed;nid_dat,From careers.json (existing link).
+interior_designer,barch,alternative,ug,jee_main;nata,From careers.json (existing link).
+music_audio_professional,ba_music,primary,ug,,From careers.json (existing link).
+music_audio_professional,ba_film,alternative,ug,cuet_ug,From careers.json (existing link).
+music_audio_professional,mfa,next_step,pg,,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+fine_artist,bfa,primary,ug,,From careers.json (existing link).
+fine_artist,mfa,next_step,pg,,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+author_editor,ba_english,primary,ug,cuet_ug,From careers.json (existing link).
+author_editor,ba_media,alternative,ug,cuet_ug,From careers.json (existing link).
+data_journalist,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+data_journalist,ba_journalism_pg,alternative,pg,,From careers.json (existing link).
+data_journalist,bsc_stats,alternative,ug,cuet_ug,From careers.json (existing link).
+digital_marketer,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+digital_marketer,ba_media,alternative,ug,cuet_ug,From careers.json (existing link).
+digital_marketer,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+pr_communications,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+pr_communications,bba,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+pr_communications,ba_english,alternative,ug,cuet_ug,From careers.json (existing link).
+advertising_creative,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+advertising_creative,bdes,alternative,ug,uceed;nid_dat,From careers.json (existing link).
+advertising_creative,ba_english,alternative,ug,cuet_ug,From careers.json (existing link).
+translator_interpreter,ba_english,primary,ug,cuet_ug,From careers.json (existing link).
+corporate_lawyer,llb,primary,ug,clat_ug;ailet,From careers.json (existing link).
+corporate_lawyer,llm,alternative,pg,clat_pg;ailet,From careers.json (existing link).
+judicial_services_officer,llb,primary,ug,clat_ug;ailet,From careers.json (existing link).
+judicial_services_officer,judicial_route,alternative,ug,clat_ug;ailet;judicial_services,From careers.json (existing link).
+ip_lawyer,llb,primary,ug,clat_ug;ailet,From careers.json (existing link).
+ip_lawyer,llm,alternative,pg,clat_pg;ailet,From careers.json (existing link).
+company_secretary,cs_route,primary,ug,cseet,From careers.json (existing link).
+company_secretary,llb,alternative,ug,clat_ug;ailet,From careers.json (existing link).
+civil_servant,upsc_route,primary,ug,upsc_cse,From careers.json (existing link).
+civil_servant,ba_political_science,alternative,ug,cuet_ug,From careers.json (existing link).
+policy_analyst,ba_political_science,primary,ug,cuet_ug,From careers.json (existing link).
+policy_analyst,ba_economics,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+policy_analyst,ba_sociology,alternative,ug,cuet_ug,From careers.json (existing link).
+policy_analyst,mpa_ma_public_policy,next_step,pg,cuet_pg;tissnet,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+investment_analyst,bcom_ca,primary,ug,cuet_ug;ca_foundation,From careers.json (existing link).
+investment_analyst,ba_economics,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+investment_analyst,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+investment_analyst,ca_route,alternative,ug,ca_foundation,From careers.json (existing link).
+investment_analyst,cma_route,alternative,ug,icmai_foundation,From careers.json (existing link).
+investment_analyst,mcom_mfin,next_step,pg,cuet_pg,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+marketing_manager,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+marketing_manager,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+hr_manager,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+hr_manager,ba_psychology,alternative,ug,cuet_ug,From careers.json (existing link).
+hr_manager,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+economist,ba_economics,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+economist,bsc_stats,alternative,ug,cuet_ug,From careers.json (existing link).
+economist,phd_academic,alternative,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+actuary,actuarial_route,primary,ug,iai_acet,From careers.json (existing link).
+actuary,bsc_stats,alternative,ug,cuet_ug,From careers.json (existing link).
+management_consultant,mba_pgdm,primary,pg,cat;xat_cmat,From careers.json (existing link).
+management_consultant,bba,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+management_consultant,btech_cs,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+social_worker,bsw_msw,primary,ug,cuet_ug;tissnet,From careers.json (existing link).
+social_worker,ba_sociology,alternative,ug,cuet_ug,From careers.json (existing link).
+urban_planner,bplan,primary,ug,jee_main;cuet_pg;gate,From careers.json (existing link).
+urban_planner,barch,alternative,ug,jee_main;nata,From careers.json (existing link).
+urban_planner,btech_civil,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+development_sector_professional,ba_sociology,primary,ug,cuet_ug,From careers.json (existing link).
+development_sector_professional,bsw_msw,alternative,ug,cuet_ug;tissnet,From careers.json (existing link).
+development_sector_professional,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+development_sector_professional,mpa_ma_public_policy,next_step,pg,cuet_pg;tissnet,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+special_educator,bed_special,primary,ug,,From careers.json (existing link).
+professor_academic,phd_academic,primary,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+professor_academic,bed,alternative,ug,state_cet,From careers.json (existing link).
+professor_academic,ugc_net_jrf,next_step,pg,ugc_net;csir_net,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+defence_officer,nda_cds,primary,ug,nda_exam;upsc_cds_afcat,From careers.json (existing link).
+commercial_pilot,cpl_aviation,primary,ug,,From careers.json (existing link).
+chef_hospitality_manager,bhm_hospitality,primary,ug,nchm_jee,From careers.json (existing link).
+chef_hospitality_manager,mba_pgdm,next_step,pg,cat;xat_cmat,Added by this update; links an existing career to a new degree route. careers.json is unchanged.
+sports_coach,bsc_sports,primary,ug,,From careers.json (existing link).
+sports_coach,bpt,alternative,ug,state_cet,From careers.json (existing link).
+automobile_engineer,btech_automobile,primary,ug,jee_main;state_cet,From careers.json (existing link).
+automobile_engineer,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+performing_artist,ba_music,primary,ug,,From careers.json (existing link).
+performing_artist,ba_film,alternative,ug,cuet_ug,From careers.json (existing link).
+performing_artist,mfa,alternative,pg,,From careers.json (existing link).
+bank_officer,bcom_hons,primary,ug,cuet_ug,From careers.json (existing link).
+bank_officer,bcom_ca,alternative,ug,cuet_ug;ca_foundation,From careers.json (existing link).
+bank_officer,bba,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+financial_planner,bcom_hons,primary,ug,cuet_ug,From careers.json (existing link).
+financial_planner,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+financial_planner,ba_economics,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+tax_consultant_auditor,ca_route,primary,ug,ca_foundation,From careers.json (existing link).
+tax_consultant_auditor,cma_route,alternative,ug,icmai_foundation,From careers.json (existing link).
+tax_consultant_auditor,bcom_ca,alternative,ug,cuet_ug;ca_foundation,From careers.json (existing link).
+agri_business_manager,bsc_agriculture,primary,ug,cuet_ug;state_cet,From careers.json (existing link).
+agri_business_manager,bsc_ag_business,alternative,ug,cuet_ug,From careers.json (existing link).
+agri_business_manager,pgdm_agri,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+food_technologist,btech_food_tech,primary,ug,jee_main;state_cet,From careers.json (existing link).
+food_technologist,bsc_nutrition,alternative,ug,cuet_ug,From careers.json (existing link).
+food_technologist,bsc_life_sciences,alternative,ug,cuet_ug,From careers.json (existing link).
+broadcast_journalist,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+broadcast_journalist,ba_journalism_pg,alternative,pg,,From careers.json (existing link).
+broadcast_journalist,ma_mass_comm,alternative,pg,cuet_pg,From careers.json (existing link).
+content_creator_digital_media,ba_media,primary,ug,cuet_ug,From careers.json (existing link).
+content_creator_digital_media,ba_film,alternative,ug,cuet_ug,From careers.json (existing link).
+content_creator_digital_media,bba,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+data_analyst,bsc_stats,primary,ug,cuet_ug,From careers.json (existing link).
+data_analyst,bsc_data_ai,alternative,ug,jee_main;cuet_ug;state_cet,From careers.json (existing link).
+data_analyst,bca_mca,alternative,ug,,From careers.json (existing link).
+data_analyst,ba_economics,alternative,ug,cuet_ug;ipmat,From careers.json (existing link).
+industrial_designer,bdes,primary,ug,uceed;nid_dat,From careers.json (existing link).
+industrial_designer,mdes,alternative,pg,nid_dat;ceed,From careers.json (existing link).
+industrial_designer,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+school_counsellor,ba_psychology,primary,ug,cuet_ug,From careers.json (existing link).
+school_counsellor,ma_psychology,alternative,pg,cuet_pg,From careers.json (existing link).
+school_counsellor,bed,alternative,ug,state_cet,From careers.json (existing link).
+organisational_psychologist,ba_psychology,primary,ug,cuet_ug,From careers.json (existing link).
+organisational_psychologist,ma_psychology,alternative,pg,cuet_pg,From careers.json (existing link).
+organisational_psychologist,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+ayush_practitioner,bams_bhms,primary,ug,neet_ug,From careers.json (existing link).
+supply_chain_manager,bba,primary,ug,cuet_ug;ipmat,From careers.json (existing link).
+supply_chain_manager,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+supply_chain_manager,mba_pgdm,alternative,pg,cat;xat_cmat,From careers.json (existing link).
+education_technologist,bed,primary,ug,state_cet,From careers.json (existing link).
+education_technologist,ma_education,alternative,pg,cuet_pg,From careers.json (existing link).
+education_technologist,bsc_bed_integrated,alternative,ug,ncet_itep,From careers.json (existing link).
+forest_conservation_officer,bsc_forestry,primary,ug,cuet_ug,From careers.json (existing link).
+forest_conservation_officer,bsc_environmental,alternative,ug,cuet_ug,From careers.json (existing link).
+forest_conservation_officer,upsc_route,alternative,ug,upsc_cse,From careers.json (existing link).
+renewable_energy_engineer,btech_renewable,primary,ug,jee_main;state_cet,From careers.json (existing link).
+renewable_energy_engineer,btech_electrical,alternative,ug,jee_main;state_cet,From careers.json (existing link).
+renewable_energy_engineer,mtech_gate,alternative,pg,gate,From careers.json (existing link).
+medical_specialist,mbbs,primary,ug,neet_ug,From careers.json (existing link).
+medical_specialist,md_ms,alternative,pg,neet_pg,From careers.json (existing link).
+academic_researcher_phd,phd_research,primary,pg,gate;ugc_net;csir_net,From careers.json (existing link).
+academic_researcher_phd,ugc_net_jrf,alternative,pg,ugc_net;csir_net,From careers.json (existing link).
+academic_researcher_phd,bs_ms_science,alternative,ug,jee_advanced;iiser_iat,From careers.json (existing link).
+legal_researcher_clerk,llb,primary,ug,clat_ug;ailet,From careers.json (existing link).
+legal_researcher_clerk,ba_ballb_hons,alternative,ug,clat_ug;ailet,From careers.json (existing link).
+legal_researcher_clerk,llm,alternative,pg,clat_pg;ailet,From careers.json (existing link).
+technical_diploma_professional,poly_diploma,primary,ug,,From careers.json (existing link).
+technical_diploma_professional,iti_vocational,alternative,ug,,From careers.json (existing link).
+technical_diploma_professional,btech_mech,alternative,ug,jee_main;state_cet,From careers.json (existing link).

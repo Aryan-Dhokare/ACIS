@@ -174,3 +174,9 @@ export interface RoadmapSummary {
   progress: { done: number; total: number; percent: number };
 }
 export interface Roadmap extends RoadmapSummary { items: RoadmapItem[] }
+
+export interface MyDataSummary {
+  interests: { domain: string; level: number; created_at: string }[];
+  aptitude_results: { scores: Record<string, number>; created_at: string }[];
+  career_evidence: { career_id: number; source_type: string; direction: number; strength: number; created_at: string }[];
+}

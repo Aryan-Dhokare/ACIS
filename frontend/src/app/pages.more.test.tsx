@@ -352,6 +352,19 @@ describe("skills dashboard", () => {
     expect(await screen.findByText(/Your skill gaps are updated/)).toBeInTheDocument();
     expect(api.called("PUT /growth/skills")[0].body).toEqual({ skill_slug: "python", level: 4 });
   });
+  it("shows the skill readiness summary and charts when skills span multiple categories", async () => {
+    mockApi(routes({
+      "GET /growth/skills": [
+        { slug: "git", name: "Git & version control", level: 3, category: "technical" },
+        { slug: "design_thinking", name: "Design thinking", level: 2, category: "design" },
+        { slug: "statistics", name: "Statistics", level: 2, category: "math" },
+      ],
+    }));
+    render(<SkillsPage />);
+    expect(await screen.findByRole("img", { name: /Skill category radar chart/i })).toBeInTheDocument();
+    expect(await screen.findByRole("img", { name: /Your skill levels compared against required levels/i })).toBeInTheDocument();
+    expect(screen.getByRole("img", { name: /Skill readiness: 1 met, 0 in progress, 1 to start/i })).toBeInTheDocument();
+  });
   it("uses the career from the link when one is given", async () => {
     resetNav("career=ai_ml_engineer");
     const api = mockApi(routes({ "GET /careers/ai_ml_engineer/skill-gap": { career: "AI Engineer", skills: [] } }));
