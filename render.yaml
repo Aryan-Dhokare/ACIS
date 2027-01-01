@@ -8,7 +8,7 @@ databases:
     databaseName: acis
     user: acis
     plan: free
-    postgresVersion: "16"
+    postgresMajorVersion: "16"
     region: singapore
 
 services:
