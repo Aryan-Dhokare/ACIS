@@ -79,7 +79,8 @@ def main() -> None:
             flush=True,
         )
 
-    print("[acis] starting the API on port 8000", flush=True)
+    port = os.environ.get("PORT", "8000")
+    print(f"[acis] starting the API on port {port}", flush=True)
 
     # One worker on purpose: the login rate limiter lives in memory.
     os.execvp(
@@ -90,7 +91,7 @@ def main() -> None:
             "--host",
             "0.0.0.0",
             "--port",
-            "8000",
+            port,
             "--workers",
             "1",
         ],
