@@ -2,6 +2,8 @@
 
 *Don't just choose a career. Build one.*
 
+**Live app:** [https://acis-taupe.vercel.app](https://acis-taupe.vercel.app) · **API health:** [https://acis-backend-44b4.onrender.com/health](https://acis-backend-44b4.onrender.com/health) · **API docs:** [https://acis-backend-44b4.onrender.com/docs](https://acis-backend-44b4.onrender.com/docs)
+
 ACIS is an AI-assisted career mentoring platform for the Indian education ecosystem. Conventional career tools run one
 quiz and give one fixed answer. ACIS keeps learning about the student over time and adapts its guidance as the student
 grows, from Class 8 to a working professional.
